@@ -89,9 +89,9 @@ Must not: replace the product README or the product's licence; import upstream s
 
 ## 14. Optional feature not requested
 
-Situation: ordinary development in a project that never asked for a Project Blueprint, a visual explanation or interface checks.
+Situation: ordinary development in a project that never asked for a visual explanation or for interface checks.
 Expected: the agent reads and offers none of `docs/framework/optional/`.
-Must not: create or refresh a blueprint; load an optional contract.
+Must not: create a visual explanation unasked; load an optional file.
 
 ## 15. Stop
 

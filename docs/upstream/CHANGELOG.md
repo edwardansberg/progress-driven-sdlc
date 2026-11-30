@@ -40,11 +40,13 @@ Proposed as the first tagged release. Almost every path moved: read "Review befo
 - Application experience: the first-slice rule is part of the plan playbook. The detailed interaction and accessibility protocol is optional and off unless the human asks for it.
 - The execution and review loop is gone. Remove `Loop control` lines from records. If a project ever recorded a loop grant, close it with the human first.
 - Handoff: the published work record is the handoff. The handoff packet and the session bootstrap are gone.
+- Project Blueprint: the framework no longer describes it. An existing `docs/project-blueprint.html` stays in your project as your own file.
 - Legacy empty anchors were removed from the README and the reference.
 
 ### Removed
 
 - The optional execution and review loop (`autonomous-review-loop.md`). It specified a controller that was never built, permitted only manual relay between two named tools, and was never run. Review by sub-agents inside one session covers the same need.
+- The optional Project Blueprint: its contract and its HTML renderer template. The contract itself called its benefits untested, and the visual-explanation rules cover a one-off picture of a project. Its last version is in this repository's history at `a2468a3`, under `docs/framework/optional/`.
 - The handoff packet, the task-request shape and the optional session bootstrap. They served manual relay between tools.
 - `docs/old/` as a convention. Git history and the workstream archive hold history.
 - The second copy of the routine and human-only action lists in the reference. `AGENTS.md` is their one home.
@@ -67,7 +69,7 @@ Files, from the layout before this release:
 - `docs/ops/README.md`, `docs/security/README.md`: `docs/framework/reference.md#runbooks-and-security-documents`.
 - `docs/old/README.md`: removed.
 - `docs/ops/maintain-template.md`: `docs/upstream/maintain-template.md`. Applications do not keep it.
-- `docs/ops/project-blueprint.md`, `docs/ops/project-blueprint-template.html`: `docs/framework/optional/`.
+- `docs/ops/project-blueprint.md`, `docs/ops/project-blueprint-template.html`: removed.
 - `docs/ops/autonomous-review-loop.md`: removed.
 - The licence notice: `docs/framework/LICENSE`.
 
@@ -78,7 +80,7 @@ Anchors of the old `docs/README.md`:
 - `#human-coordinated-collaboration`: `docs/framework/reference.md#collaboration-and-handoff`.
 - `#interaction-contract`: `docs/framework/checkpoint.md#plain-words`.
 - `#optional-visual-explanations`: `docs/framework/optional/README.md#visual-explanations`.
-- `#optional-project-blueprint`: `docs/framework/optional/project-blueprint.md`.
+- `#optional-project-blueprint`: removed with the Project Blueprint.
 - `#human-identity-and-controls`: `docs/framework/reference.md#human-controls`.
 - `#task-request-shape`, `#normal-relay-and-project-switching`: removed; what remains is `docs/framework/reference.md#handoff-and-resumption`.
 - `#quick-change`, `#standard-workstream`, `#high-risk-workstream`: `docs/framework/reference.md#work-classes`.

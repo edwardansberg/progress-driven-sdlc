@@ -63,7 +63,7 @@ Classify the exact tree, including unexpected additions:
 - `README.md`: the landing page. What the framework is, the five steps, the kickoff prompt and links. No maintainer task and no project state.
 - `AGENTS.md`: the routine contract, with the upstream line at its end.
 - `docs/framework/`: reference, five playbooks, start page, adoption guide, human guide, workstream conventions and scaffold, checkpoint examples, the licence copy and `optional/`.
-- `docs/framework/optional/`: the optional index, the Project Blueprint contract with its neutral renderer template, and the interface checks. No generated `docs/project-blueprint.html`.
+- `docs/framework/optional/`: the optional index and the interface checks.
 - `docs/progress.md` and `docs/progress-agent.md`: neutral starter briefing and record with the matching revision `starter-1`. No workstream, scope, candidate, check or acceptance.
 - `docs/context.md`: starter structure with unknown facts explicit, the agreement not established, the framework source set and the adopted version `Not recorded yet`.
 - `docs/roadmap.md`, `docs/techdebt.md`: neutral structures without upstream commitments.

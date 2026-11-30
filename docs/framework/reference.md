@@ -152,4 +152,4 @@ Add automation or infrastructure only for a concrete requirement, a credible ris
 
 ## Optional features
 
-Off unless the human explicitly asks. The [optional index](optional/README.md) lists them: the Project Blueprint, visual explanations and interface checks. Routine work reads none of their files and offers none of them.
+Off unless the human explicitly asks. The [optional index](optional/README.md) lists them: visual explanations and interface checks. Routine work reads none of their files and offers none of them.
