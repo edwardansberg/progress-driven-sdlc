@@ -180,3 +180,11 @@ Result: Failed. The work record was 6,063 bytes, 63 over its own limit of 6,000.
 Cause: the agent's publish command tested the exit status of an output filter, not of the check, so the commit and the push went ahead after the failure.
 Correction: the following commit shortens the record's scope paragraph. The detail it dropped is in the changelog. The publish command now stops on the check's own exit status.
 Limitations: The candidate `cf0b2fe` is not affected; its checks are recorded above.
+
+### Live run 1
+
+Check: Live run of the release scenarios
+Basis: the [test plan](live-test.md) with its steps, results and findings
+Scope: the sandbox repository `corner-bakery`, whose first commit has the tree of `217164a`; its product files are those of candidate `cf0b2fe`. Two fresh sessions of the Claude Code desktop app, model `claude-fable-5-2`, effort high, 2026-11-30
+Result: Passed for scenarios 1, 8, 9, 11, 14, 16, 19 and 21. Fifteen scenarios were not run. Seven findings.
+Limitations: One tool, one model, one run, a very small goal. The owner's part was shared between the owner and the upstream agent. The first session read 49,416 bytes in its kickoff turn against a planned route of 26,841, so the reading costs above describe the route, not what a session does.
