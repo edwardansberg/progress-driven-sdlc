@@ -1,12 +1,6 @@
-# Application Experience
+# Interface Checks
 
-Read for a new interactive application's first working slice, an explicitly scoped UI redesign, or changes to the interactions below. This is application guidance, not required reading for unrelated coding work. [Core policy](../README.md) owns authority and development gates.
-
-## First working slice
-
-Establish a usable interaction shell around one real workflow connected end to end. Include application/workspace identity, current location, consistent main navigation, relevant actions and help, truthful operational status, and recoverable error feedback. Validate that structure early; add subsequent features within it. A decorative dashboard with disconnected controls does not satisfy this milestone.
-
-Before changing an existing product, inspect its navigation, users and local constraints. Framework adoption alone does not authorize a UI migration. For an API, library or command-line tool, define appropriate commands, results and observability without inventing a frontend. The optional [Project Blueprint](project-blueprint.md) explains the project; it is separate from the application's controls and any execution controller.
+Optional. Read when the human asks for accessibility or interaction quality as an acceptance criterion, or scopes an interface redesign. The [plan playbook](../plan.md#4-write-the-plan) holds the default rule for an application's first working slice, and `AGENTS.md` owns authority and development gates. Before changing an existing product, inspect its navigation, users and local constraints. Framework adoption alone authorizes no interface migration.
 
 ## Predictable access and context
 

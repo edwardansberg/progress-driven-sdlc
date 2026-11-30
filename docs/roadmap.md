@@ -2,7 +2,6 @@
 
 Status: Not initialized
 Authority: Human-confirmed direction; not implementation or release authorization
-Workflow: [Documentation Workflow](README.md)
 
 ## Current
 
@@ -20,8 +19,6 @@ No confirmed later outcome.
 
 No project commitments recorded.
 
-<a id="recently-delivered-or-parked"></a>
+## Recently Completed or Parked
 
-## Recently Completed, Delivered or Parked
-
-No project outcomes recorded. Distinguish accepted development from actual delivery; link pending delivery to its owner/record. Initialize only from this project’s evidence and human decisions.
+No project outcomes recorded. A completed outcome links its archive. This file does not say what is live; [release receipts](framework/release.md#release-receipts) do. Initialize only from this project's evidence and human decisions.
