@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-1
+State revision: build-2
 Status: Implementing
-Current gate: None. The owner asked for the field test and for control from this session.
-Next action: Agent: after each turn of a project session, inspect the project repository, add to the field notes, and let the session continue or start a fresh one. Owner: nothing, unless a reserved decision comes up.
+Current gate: None here. In the project, acceptance, merge and release wait for the owner's confirmation of the relayed kickoff.
+Next action: Owner: confirm the kickoff once in the project session. Agent: after each turn of a project session, inspect the project repository, add to the field notes, and let the session continue or start a fresh one.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -36,7 +36,7 @@ Human reference: repository owner, chat instructions of 2026-11-30.
 
 Human-facing scope: when the project reaches its final release, the owner gets a report: what worked, what blocked, and what to change in the framework, each with its evidence.
 
-- [ ] Start: the project's first session, with the owner's kickoff relayed by this session.
+- [x] Start: the project's first session, with the owner's kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
@@ -45,9 +45,10 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 ## Evidence and unresolved risks
 
-Nothing is observed yet beyond the setup, which the field notes describe.
+Observed 2026-11-30 at project commit `4243f11`: the first session set the project up as the start page says, built the first goal and stopped before acceptance. At its start it read 52,710 bytes of framework text in one go. The project agent has written fifteen notes of its own. Details are in the field notes.
 
-- The project session learns that another session relays the owner's kickoff. It may rightly ask the owner to confirm what the kickoff hands over.
+- The project session holds acceptance, merge and release until the owner confirms the relayed kickoff there. The authority page's two sentences on relayed agreements conflict.
+- Reading weight: the split of the reference did not reduce what a first session reads when it is handed a whole goal. The routine base of later sessions is still unmeasured.
 - This session knows the framework's history; the project sessions do not. The two views are recorded apart.
 - One tool and one model again.
 
