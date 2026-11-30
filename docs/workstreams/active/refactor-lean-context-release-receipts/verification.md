@@ -1,0 +1,62 @@
+# Verification
+
+Candidate: `7da07106ae868f48757e2a71928d1418314be41f`
+Base: `1c758e00475b8358e3ccec0d37b645bfc23b2a8c`
+Observation: 2026-11-30, authoring agent session, local checkout.
+
+## Checks
+
+Check: Local links and fragments
+Basis: release checks in [template maintenance](/docs/upstream/maintain-template.md#release-checks)
+Scope: 31 Markdown files of the candidate tree, 139 local links and fragments including root-relative links; fenced code excluded
+Result: Passed, 0 errors
+Limitations: External URLs were not fetched. Anchor slugs follow the GitHub rule as `check-links.py` implements it; rendering on the host was not inspected.
+
+Check: Stale references
+Basis: moved paths and anchors listed in the [changelog](/docs/upstream/CHANGELOG.md)
+Scope: maintained Markdown and HTML at the candidate, outside the changelog and this workspace
+Result: Passed. The remaining matches are intended: the loop contract's own `Loop control` lines and one anchor inside that contract.
+Limitations: Pattern search. A paraphrased stale instruction would not match.
+
+Check: Whitespace
+Basis: `git diff --check` against the base
+Scope: all staged changes of the candidate
+Result: Passed
+
+Check: Size budget
+Basis: limits in [template maintenance](/docs/upstream/maintain-template.md#size-budget)
+Scope: candidate, `wc -c`
+Result: Passed. `AGENTS.md` 6,089 of 6,500; reference 15,342 of 16,000; largest playbook 5,312 of 5,500; starter record plus context 3,226 of 4,000; root README 4,026 of 5,000.
+Limitations: The limits were set in this same workstream, with about ten percent headroom over the measured sizes.
+
+Check: Rule map
+Basis: every paragraph of `AGENTS.md`, `docs/README.md` and `docs/workstreams/README.md` at the base
+Scope: candidate
+Result: Passed after corrections. See [rule map](rule-map.md).
+Limitations: Performed by the agent that wrote the candidate. A second reader may judge a removal differently.
+
+Check: Scenario walk, static
+Basis: the 16 situations in [release scenarios](/docs/upstream/scenarios.md)
+Scope: candidate; for each situation, only the files a session would load from `AGENTS.md` onward
+Result: Passed after corrections. Scenarios 4, 7 and 11 exposed gaps in `AGENTS.md` (unknown check result, vague approval, where release state lives); all three were fixed before the candidate commit.
+Limitations: Static walk by the authoring agent. No live run, no fresh session and no second tool. It shows what the documents say, not what an agent does.
+
+Check: Neutral release tree
+Result: Skipped. Packaging is not authorized. The proposed starter record and briefing are in `starters/`; `docs/context.md` and `docs/roadmap.md` are already neutral in the candidate.
+
+Check: Token counts
+Result: Skipped. No tokenizer is installed. Bytes are reported below; at roughly four bytes per token the proportions carry over, the absolute numbers are estimates.
+
+## Reading cost
+
+Method: `wc -c` on the files that the rules require a session to read, at the base and at the candidate. Starter state files are used on both sides; a real project's record and context are larger on both sides by the same amount.
+
+- Session start. Base: `AGENTS.md`, core, record, context = 42,644 bytes. Candidate: `AGENTS.md`, record, context = 9,315 bytes. Change: minus 78 percent.
+- Starting a workstream. Base: plus workstream conventions and scaffold = 57,148. Candidate: plus plan playbook and scaffold = 15,396. Change: minus 73 percent.
+- Closeout. Base: plus workstream conventions = 53,453. Candidate: plus close, checkpoint and publish playbooks = 21,304. Change: minus 60 percent.
+- Everything an agent could be sent to in ordinary work. Candidate: `AGENTS.md`, reference, five playbooks, record, context = 43,136 bytes, about the size of the base's session start.
+- Sentences that are always loaded. Base: 403 in `AGENTS.md` plus core. Candidate: 78 in `AGENTS.md`.
+- Root README: 10,973 to 4,026 bytes.
+- All Markdown in the proposed release tree: 158,964 to 151,533 bytes. Total volume is nearly unchanged because the guide, scenarios and changelog are new; the gain is in what must be loaded, not in what exists.
+
+Size is not quality. Whether agents follow the shorter contract better is an inference that only use in real sessions can test.
