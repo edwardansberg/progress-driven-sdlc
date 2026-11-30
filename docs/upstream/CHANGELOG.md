@@ -4,22 +4,30 @@ Versions of the framework. An application records the version it adopted in its 
 
 ## Unreleased
 
-Proposed as the first tagged release. Paths and anchors moved; read "Review before updating".
+Proposed as the first tagged release. Almost every path moved: read "Review before updating" and use the "Moved" map.
 
 ### For agents
 
-- `AGENTS.md` is now the complete contract for routine work. `docs/README.md` became a reference that is read by section. Five playbooks in `docs/playbooks/` hold the procedures: plan, build, publish, checkpoint, close.
+- Everything the framework owns is in one folder, `docs/framework/`: the reference, five playbooks, the guides, the scaffold and the optional features. An application reads the folder and never edits it; an update replaces it. The project's own memory stays in `docs/`: the record, the briefing, context, roadmap and debt.
+- `AGENTS.md` is the complete contract for routine work. The reference is read by section, and one playbook per step holds the procedure: plan, build, publish, checkpoint, close.
+- The first session of a new project has its own page, `docs/framework/start.md`. The adoption guide covers existing projects and updates only.
 - New rule: tracked documents record decisions and revision-bound observations. They never state whether work is pushed, merged or deployed.
-- Release state lives in release receipts: by default an annotated `live-<date>` tag on the released commit. No commit announces a release.
+- Release state lives in release receipts: by default an annotated `live-<date>` tag on the released commit. No commit announces a release. Before a release, the agent names the rollback target.
+- Checkpoints are proportional. A new saved briefing is needed when the status, the result, the evidence or the human's next step changed. A small confirmation gets a line in the record. The pull request description is written once and points to the record.
 - The checkpoint message may end with a `Status now:` line that is not saved. The rest still equals the saved briefing.
+- Briefings use the human's language and plain words. The checkpoint playbook lists the words.
+- The work record and context have a size limit of 6,000 bytes each. Settled detail moves to the workspace.
+- After a context compaction or summary, the agent repeats the session-start steps.
+- Context names a review path: how the human tries a result.
 - Workstream records use root-relative links, so archiving needs no link rewriting.
 - Commit attribution is no longer tied to one tool; a project records its own policy in context.
 - Sub-agents are routine. The earlier rule allowed delegation only when it was "permitted"; that gate is gone. A sub-agent adds no authority, and its report is reported evidence.
 
 ### For humans
 
-- The README is a landing page with a shorter kickoff prompt. The new `docs/guide.md` explains the steps, what to say, the permissions and the vocabulary, and holds the adoption prompt.
-- The framework is licensed under MIT. A project keeps the notice as `docs/FRAMEWORK-LICENSE`; its own licence stays its own choice.
+- The README is a landing page with a shorter kickoff prompt. `docs/framework/guide.md` explains the steps, what to say, the permissions and the vocabulary, and holds the adoption prompt.
+- Your `docs/` folder holds your project's own files plus one folder with the rulebook.
+- The framework is licensed under MIT. The notice travels inside the folder as `docs/framework/LICENSE`; your product's own licence stays your choice.
 - Framework provenance moved from the product README to `docs/context.md`. The framework no longer requires anything in a product's README.
 
 ### Review before updating
@@ -27,13 +35,19 @@ Proposed as the first tagged release. Paths and anchors moved; read "Review befo
 - Default agreement: a draft pull request for the workstream branch is now routine. Deploying to a test environment is routine only when the agreement names that environment. An existing agreement is never widened by an update; these defaults apply to new agreements.
 - Kickoff prompt: it now asks the agent to show the plan before building. The previous prompt authorized direct execution.
 - Closeout: `progress.md`, the roadmap and the archived record no longer carry "delivery pending" wording. They state the accepted candidate and the release plan.
-- Statuses: `Completed` is the normal end. `Awaiting release approval` and `Released` remain valid for existing records and for projects that keep a workstream open through deployment.
+- Statuses: `Completed` is the normal end. The variation that kept a workstream open through deployment is gone, and with it `Awaiting release approval` and `Released` as current statuses. Existing records keep those words as written, and a workstream that is open under the older rules finishes under them. A human who wants to see live behavior first accepts the candidate for release; a failed live check is then a failed release.
+- Runbooks and security documents: their conventions moved into the reference. The framework ships no `docs/ops/README.md` and no `docs/security/README.md` any more; existing copies belong to the project.
+- Application experience: the first-slice rule is part of the plan playbook. The detailed interaction and accessibility protocol is optional and off unless the human asks for it.
 - The execution and review loop is gone. Remove `Loop control` lines from records. If a project ever recorded a loop grant, close it with the human first.
+- Handoff: the published work record is the handoff. The handoff packet and the session bootstrap are gone.
 - Legacy empty anchors were removed from the README and the reference.
 
 ### Removed
 
 - The optional execution and review loop (`autonomous-review-loop.md`). It specified a controller that was never built, permitted only manual relay between two named tools, and was never run. Review by sub-agents inside one session covers the same need.
+- The handoff packet, the task-request shape and the optional session bootstrap. They served manual relay between tools.
+- `docs/old/` as a convention. Git history and the workstream archive hold history.
+- The second copy of the routine and human-only action lists in the reference. `AGENTS.md` is their one home.
 - The source note with its tool-specific link, and the tool-specific references in the adoption guide.
 - The fictional exchange in the adoption guide; the checkpoint examples cover it.
 - The "sprint" definition and the name of the writing style. The rules themselves remain.
@@ -41,40 +55,54 @@ Proposed as the first tagged release. Paths and anchors moved; read "Review befo
 
 ### Moved
 
-From `docs/README.md`:
+Files, from the layout before this release:
+
+- `docs/README.md`: `docs/framework/reference.md`.
+- `docs/workstreams/README.md`: `docs/framework/workstreams.md`.
+- `docs/workstreams/WORKSTREAM_TEMPLATE.md`: `docs/framework/workstream-template.md`.
+- `docs/workstreams/archive/README.md`: removed; its rules are in `docs/framework/workstreams.md#layout`. Your archive stays where it is.
+- `docs/ops/adopt-framework.md`: `docs/framework/adopt.md`. The first session of a new project: `docs/framework/start.md`. Upstream keeps a signpost at the old path for prompts from older versions.
+- `docs/ops/application-experience.md`: `docs/framework/plan.md#4-write-the-plan` for the first slice, `docs/framework/optional/interface-checks.md` for the rest.
+- `docs/ops/checkpoint-examples.md`: `docs/framework/examples.md`.
+- `docs/ops/README.md`, `docs/security/README.md`: `docs/framework/reference.md#runbooks-and-security-documents`.
+- `docs/old/README.md`: removed.
+- `docs/ops/maintain-template.md`: `docs/upstream/maintain-template.md`. Applications do not keep it.
+- `docs/ops/project-blueprint.md`, `docs/ops/project-blueprint-template.html`: `docs/framework/optional/`.
+- `docs/ops/autonomous-review-loop.md`: removed.
+- The licence notice: `docs/framework/LICENSE`.
+
+Anchors of the old `docs/README.md`:
 
 - `#start-here`, `#documentation-layers`, `#document-map`: `AGENTS.md`.
-- `#instruction-authority-and-evidence`: `docs/README.md#sources-of-permission`.
-- `#human-coordinated-collaboration`: `docs/README.md#collaboration-and-handoff`.
-- `#interaction-contract`: `docs/README.md#communication`.
-- `#optional-visual-explanations`: `docs/optional/README.md#visual-explanations`.
-- `#optional-project-blueprint`: `docs/optional/project-blueprint.md`.
-- `#human-identity-and-controls`: `docs/README.md#human-controls`.
-- `#task-request-shape`, `#normal-relay-and-project-switching`: `docs/README.md#handoff-and-resumption`.
-- `#quick-change`, `#standard-workstream`, `#high-risk-workstream`: `docs/README.md#work-classes`.
-- `#executable-work-packages`: `docs/playbooks/plan.md` and `docs/playbooks/build.md`.
+- `#instruction-authority-and-evidence`: `docs/framework/reference.md#sources-of-permission`.
+- `#human-coordinated-collaboration`: `docs/framework/reference.md#collaboration-and-handoff`.
+- `#interaction-contract`: `docs/framework/checkpoint.md#plain-words`.
+- `#optional-visual-explanations`: `docs/framework/optional/README.md#visual-explanations`.
+- `#optional-project-blueprint`: `docs/framework/optional/project-blueprint.md`.
+- `#human-identity-and-controls`: `docs/framework/reference.md#human-controls`.
+- `#task-request-shape`, `#normal-relay-and-project-switching`: removed; what remains is `docs/framework/reference.md#handoff-and-resumption`.
+- `#quick-change`, `#standard-workstream`, `#high-risk-workstream`: `docs/framework/reference.md#work-classes`.
+- `#executable-work-packages`: `docs/framework/plan.md` and `docs/framework/build.md`.
 - `#optional-execution-and-review-loop`, `#run-authorization`, `#review-and-stopping-invariants`: removed with the loop.
-- `#publication-and-recovery`, `#review-publication`, `#commit-attribution`: `docs/playbooks/publish.md`.
-- `#workstream-statuses-and-gates`: `docs/README.md#statuses`.
-- `#verification-and-user-validation`: `docs/README.md#check-results` and `docs/playbooks/build.md`.
-- `#checkpoint-briefing`: `docs/playbooks/checkpoint.md`.
-- `#internal-review-and-delegation`: `docs/README.md#sub-agents-and-review`.
-- `#durable-documentation-rules`, `#automation-threshold`: `docs/README.md#documentation-rules`.
-- `#closing-and-archiving-a-workstream`: `docs/playbooks/close.md`.
-- `#source-note`: `docs/ops/adopt-framework.md#activating-updated-guidance`.
+- `#publication-and-recovery`, `#review-publication`, `#commit-attribution`: `docs/framework/publish.md`.
+- `#workstream-statuses-and-gates`: `docs/framework/reference.md#statuses`.
+- `#verification-and-user-validation`: `docs/framework/reference.md#check-results` and `docs/framework/build.md`.
+- `#checkpoint-briefing`: `docs/framework/checkpoint.md`.
+- `#internal-review-and-delegation`: `docs/framework/reference.md#sub-agents-and-review`.
+- `#durable-documentation-rules`, `#automation-threshold`: `docs/framework/reference.md#documentation-rules`.
+- `#closing-and-archiving-a-workstream`: `docs/framework/close.md`.
+- `#source-note`: `docs/framework/adopt.md#6-hand-back-and-activate`.
+- These keep their names in `docs/framework/reference.md`: `#standing-working-agreement`, `#approval-scope`, `#evidence-labels`, `#work-classes`, `#live-document-contracts`, `#handoff-and-resumption`.
 
-Unchanged anchors in `docs/README.md`: `#standing-working-agreement`, `#approval-scope`, `#evidence-labels`, `#work-classes`, `#live-document-contracts`, `#handoff-and-resumption`.
+Other anchors:
 
-Other paths:
-
-- `docs/workstreams/README.md#starting-a-workstream`: `docs/playbooks/plan.md`.
-- `docs/workstreams/README.md#before-archiving`: `docs/playbooks/close.md`.
-- `docs/workstreams/README.md#archive-convention`: `docs/workstreams/README.md#layout`.
-- `docs/ops/maintain-template.md`: `docs/upstream/maintain-template.md`. Applications do not keep it.
-- `docs/ops/project-blueprint.md`, `docs/ops/project-blueprint-template.html`: `docs/optional/`.
-- `docs/ops/autonomous-review-loop.md`: removed.
+- `docs/workstreams/README.md#starting-a-workstream`: `docs/framework/plan.md`.
+- `docs/workstreams/README.md#before-archiving`: `docs/framework/close.md`.
+- `docs/workstreams/README.md#archive-convention`: `docs/framework/workstreams.md#layout`.
+- `docs/ops/adopt-framework.md#optional-session-bootstrap`: removed.
+- `docs/ops/adopt-framework.md#activating-updated-guidance`: `docs/framework/adopt.md#6-hand-back-and-activate`.
 - `README.md#framework-provenance`: `docs/context.md#framework-provenance-and-local-decisions`.
-- `README.md#add-to-or-update-an-existing-project`: `docs/guide.md#adopt-or-update`.
+- `README.md#add-to-or-update-an-existing-project`: `docs/framework/guide.md#adopt-or-update`.
 
 ## Earlier history
 

@@ -1,12 +1,12 @@
 # Working With Your Agent
 
-A guide for the human. Your agent follows [AGENTS.md](../AGENTS.md); you do not need to read it. Unfamiliar word? See the [glossary](#glossary).
+A guide for the human. Your agent follows [AGENTS.md](../../AGENTS.md); you do not need to read it. Unfamiliar word? See the [glossary](#glossary).
 
 ## The five steps
 
 1. **Plan.** Tell the agent your goal and anything it must respect. It inspects the project and writes a plan. You approve it or say what to change.
 2. **Build.** The agent builds and checks the work on its own branch. It sends short progress notes that need no reply. It asks you only about choices that matter: how the product should behave, security, data, cost, or anything that cannot be undone.
-3. **Try.** The agent tells you what to try and what you should see. If your project has a test version, you try it there. You accept the result or describe the correction.
+3. **Try.** The agent tells you what to try and what you should see. It shows you the result in a way you can use: a preview it starts for you, a test version, or screenshots. You accept the result or describe the correction.
 4. **Close.** After you accept, the agent files the work in the project's history and asks whether to merge it into the main version.
 5. **Release.** When you say so, the merged version goes live. The agent checks it and marks the release.
 
@@ -41,13 +41,15 @@ The agent always asks you first before it would:
 - deploy to live, touch live data, delete or do anything irreversible;
 - spend money.
 
-To let the agent use a test version without asking each time, say: "You may deploy to the test environment `<name>` whenever a result is ready to try." Your choices are written in [docs/context.md](context.md#standing-working-agreement) and stay valid until you change them.
+To let the agent use a test version without asking each time, say: "You may deploy to the test environment `<name>` whenever a result is ready to try." Your choices are written in [docs/context.md](../context.md#standing-working-agreement) and stay valid until you change them.
 
 ## Where to look
 
-- [docs/progress.md](progress.md): the latest briefing, in plain language.
+- [docs/progress.md](../progress.md): the latest briefing, in plain language.
 - The pull request on your code host: every change the agent made for the current goal.
 - Tags named `live-…` on your code host: what has been released, and when.
+
+The other files in `docs/` are your project's memory; the agent keeps them. The folder `docs/framework/` is the rulebook. Apart from this guide you do not need to open it, and nobody edits it.
 
 The project files never say "uploaded", "merged" or "live". Those facts change after a file is saved, so the agent reads them from the code host and tells you in its message.
 
@@ -60,7 +62,7 @@ Adapt THIS existing repository to Progress-Driven SDLC.
 
 Source: https://github.com/edwardansberg/progress-driven-sdlc, at its latest
 release unless I name another revision. Pin the exact commit, read
-docs/ops/adopt-framework.md at that commit and follow it. Work out from
+docs/framework/adopt.md at that commit and follow it. Work out from
 evidence whether this is a first adoption, an update or an uncertain earlier
 adoption. Never guess an earlier version.
 

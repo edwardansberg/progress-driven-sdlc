@@ -27,14 +27,14 @@ The agent does routine work without asking: planning, building, checking, fixing
 ## Start a new project
 
 1. On this repository's page, choose **Use this template**, then **Create a new repository**. Leave **Include all branches** unchecked.
-2. Open the new repository with your coding agent.
+2. Open the new repository with your coding agent. Most agent apps let you connect your GitHub account and pick the repository. With an agent that runs on your own computer, download the repository first (tools call this "clone") and open that folder in the agent.
 3. Send this prompt with your goal filled in:
 
 ```text
 Read AGENTS.md and follow it. My first goal for this project is:
 <what you want to achieve, and anything the agent must respect>.
 
-This is the first session. Initialize the project as the adoption guide
+This is the first session. Initialize the project as docs/framework/start.md
 describes, then plan the goal and show me the plan before you build.
 Recommend a smaller solution if one meets the goal.
 
@@ -50,19 +50,19 @@ data, deleting or other irreversible actions, and spending money.
 
 Sending the prompt is what gives the permission; the text sitting in a repository gives none. Edit it first if you want less, for example no uploads. If you want the agent to build straight after planning, replace "show me the plan before you build" with "carry it through to a result I can review".
 
-The [guide](docs/guide.md) explains each term and what to say at each step.
+The [guide](docs/framework/guide.md) explains each term and what to say at each step.
 
 ## Add it to an existing project, or update
 
-Open your existing repository with your coding agent and send the [adoption prompt](docs/guide.md#adopt-or-update). The agent works out whether this is a first adoption or an update. It keeps your product files, rules and history, and stops for your review.
+Open your existing repository with your coding agent and send the [adoption prompt](docs/framework/guide.md#adopt-or-update). The agent works out whether this is a first adoption or an update. It keeps your product files, rules and history, and stops for your review.
 
 ## Learn more
 
-- [Guide for humans](docs/guide.md): the steps in plain language, what to say, a glossary.
-- [AGENTS.md](AGENTS.md): the rules your agent follows. [Reference](docs/README.md): the definitions behind them.
+- [Guide for humans](docs/framework/guide.md): the steps in plain language, what to say, a glossary.
+- [AGENTS.md](AGENTS.md): the rules your agent follows. [Reference](docs/framework/reference.md): the definitions behind them.
 - [Changelog](docs/upstream/CHANGELOG.md): versions, and what changes for existing projects.
 - [Maintaining this framework](docs/upstream/maintain-template.md): for contributors to this repository only.
 
 ## License
 
-[MIT](LICENSE). A project created from this template keeps that notice for the framework's documents. Your own product can use any licence you choose.
+[MIT](LICENSE). A project created from this template keeps the notice with the framework's documents, as `docs/framework/LICENSE`. Your own product can use any licence you choose.

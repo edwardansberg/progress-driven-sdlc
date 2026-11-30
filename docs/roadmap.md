@@ -21,4 +21,4 @@ No project commitments recorded.
 
 ## Recently Completed or Parked
 
-No project outcomes recorded. A completed outcome links its archive. This file does not say what is live; [release receipts](playbooks/close.md#release-receipts) do. Initialize only from this project's evidence and human decisions.
+No project outcomes recorded. A completed outcome links its archive. This file does not say what is live; [release receipts](framework/close.md#release-receipts) do. Initialize only from this project's evidence and human decisions.

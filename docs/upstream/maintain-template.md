@@ -2,32 +2,33 @@
 
 Scope: development of the upstream Progress-Driven SDLC repository only. Applications delete `docs/upstream/` at initialization and never import it. A solo adopter inherits no pull request requirement from this page. Verify the repository identity before you apply this procedure.
 
-## Product and development boundary
+## Product and upstream project
 
-The default branch is the product: reusable guidance and neutral starter memory. Topic branches carry framework work; do not develop on the default branch. Use reviewed pull requests. Commit and push follow the actual [standing agreement](../README.md#standing-working-agreement) and the [publish playbook](../playbooks/publish.md). Marking a pull request ready, review requests and merge need their own authority; implementation or a passing check grants none.
+The default branch is the product. On every branch, the files that a generated project keeps stay neutral: `AGENTS.md`, `docs/framework/` and the five starter files in `docs/`. They never hold the upstream project's own state.
 
-While you work, the branch's `docs/progress-agent.md` and `docs/progress.md` hold the real maintainer record and briefing, with supporting evidence in `docs/workstreams/active/<key>/`. Keep the proposed starter versions of those two files in the workspace. Do not add a second maintainer status system. When you resume a neutralized release candidate, read its pull request and the evidence checkpoint it pins: neutral starter state is not evidence that maintenance was accepted or finished.
+The upstream project's live files sit in `docs/upstream/` under the same names:
 
-## Preserve evidence, then package
+- `docs/upstream/progress-agent.md`: the work record.
+- `docs/upstream/progress.md`: the saved briefing.
+- `docs/upstream/workstreams/`: the `active/<key>/` workspaces and the `archive/`.
 
-1. Start from the inspected released default branch on an authorized topic branch. Read the complete candidate and any pending predecessor records. Record scope and human authority before implementation.
-2. Develop and verify within that scope. Commit and push coherent increments under the agreement. Do not turn a maintainer plan into product policy without a deliberate design decision.
-3. At the review point, publish the real record and its supporting evidence and keep them intact on the branch. Without publication authority, keep them local and report that limit. A development review candidate need not be a packaged release candidate.
-4. When packaging is authorized, first make sure the record and evidence are committed and reachable on the remote. Record the full checkpoint commit and the relevant paths in the pull request description or the packaging commit message. Prefer a normal merge commit so that the checkpoint stays reachable after the branch is deleted; with another merge strategy, first preserve a durable reference that the maintainer approves.
-5. In a following forward commit, restore neutral starter memory and remove the maintainer's active and archived bundles from the proposed release tree. This is packaging. It is not acceptance, not a terminal workstream outcome and not permission to destroy evidence. Never discard the only copy of live evidence for a clean-looking tree. The neutral starter briefing is not the maintainer's handoff briefing; that one stays in the evidence checkpoint.
-6. Inspect the complete pull request diff and the resulting tree against the inventory below, including files that the last edit did not touch. Run the release checks.
-7. The human reviews the exact final candidate. Merge only with explicit permission, required checks satisfied, no unresolved conflict and a resulting tree that is still neutral. Recheck after a base update. Verify the actual default-branch tree after the merge.
-8. Tag the release as described under Versions.
+Wherever `AGENTS.md` or a playbook names one of those files in `docs/`, upstream work uses the copy in `docs/upstream/`. Apart from the paths, upstream work follows the framework's own playbooks, closeout and archiving included. There is no packaging step and no second status system. Durable facts about this repository live on this page.
 
-If corrections are requested after neutralization, restore the checkpoint into the branch's records under the current request, continue there, and repeat steps 3 to 6. A historical approval is not new permission. Acceptance and packaging results live in the pull request and its commits, never in released starter memory.
+Topic branches carry framework work; do not develop on the default branch. Use reviewed pull requests. Commit and push follow the actual [standing agreement](../framework/reference.md#standing-working-agreement) and the [publish playbook](../framework/publish.md). Marking a pull request ready, review requests and merge need their own authority; implementation or a passing check grants none. Do not turn a maintainer plan into product policy without a deliberate design decision.
 
 ## Release checks
 
-- Links: every local link and fragment resolves, including root-relative links.
-- Stale references: no maintained file names a path or anchor that the changelog lists as moved.
-- Neutral state: the inventory below holds for the whole tree.
+Run `python docs/upstream/check.py` from the repository root. The pipeline in `.github/workflows/framework-check.yml` runs the same script on every pull request. It checks:
+
+- Links: every local link and fragment resolves, including root-relative links. Archived upstream records are skipped; they stay as written.
 - Budget: sizes are inside the limits below.
-- Scenarios: walk the [scenarios](scenarios.md) against the candidate.
+- Neutral state: the starter files hold no project state, `docs/` holds no unexpected entry, the two licence files are identical and no file uses a Markdown table.
+
+By hand:
+
+- Stale references: no maintained file names a path or anchor that the changelog lists as moved.
+- Inventory: classify the exact tree, including unexpected additions, against the list below.
+- Scenarios: walk the [scenarios](scenarios.md) against the candidate. Before a release, run them live in a fresh session of a project generated from the candidate.
 
 State what each check proves. These are document checks, not measured usability and not proof of agent behavior.
 
@@ -36,14 +37,17 @@ State what each check proves. These are document checks, not measured usability 
 Measure with `wc -c`. Limits in bytes:
 
 - `AGENTS.md`: 6,500.
-- `docs/README.md`: 16,000.
-- Each file in `docs/playbooks/`: 5,500.
+- `docs/framework/reference.md`: 16,000.
+- Each playbook, `plan`, `build`, `publish`, `checkpoint` and `close`: 5,500.
+- `docs/framework/start.md`: 2,500.
 - Starter `docs/progress-agent.md` plus `docs/context.md`: 4,000.
 - Root `README.md`: 5,000.
 
+The framework itself limits two live files in every project, this one included: the work record and context, 6,000 bytes each. That rule is in the [reference](../framework/reference.md#live-document-contracts).
+
 A change that would exceed a limit first removes or moves an equal amount, or raises the limit as an explicit, recorded design decision. Prefer removing a rule to compressing its wording; keep short, complete sentences. Before you delete a rule, name the scenario that would catch its loss, or add one.
 
-The routine base is `AGENTS.md` plus the record and context. A rule belongs there only if most sessions need it. A procedure belongs in a playbook, a definition in the reference, and anything used on request in `docs/optional/`.
+The routine base is `AGENTS.md` plus the record and context. A rule belongs there only if most sessions need it. A procedure belongs in a playbook, a definition in the reference, and anything used on request in `docs/framework/optional/`.
 
 ## Versions and changelog
 
@@ -55,20 +59,19 @@ Adopters pin a tag. The tag is this repository's release receipt.
 
 Classify the exact tree, including unexpected additions:
 
-- `LICENSE`: the framework's MIT licence. Generated and adopting projects keep it as `docs/FRAMEWORK-LICENSE`.
+- `LICENSE` and `docs/framework/LICENSE`: the framework's MIT licence, identical. A generated project deletes the root copy and keeps the one in the folder.
 - `README.md`: the landing page. What the framework is, the five steps, the kickoff prompt and links. No maintainer task and no project state.
-- `AGENTS.md`, `docs/README.md`, `docs/playbooks/`: reusable rules, reference and procedures.
-- `docs/guide.md`: the human guide with the adoption prompt and glossary.
+- `AGENTS.md`: the routine contract, with the upstream line at its end.
+- `docs/framework/`: reference, five playbooks, start page, adoption guide, human guide, workstream conventions and scaffold, checkpoint examples, the licence copy and `optional/`.
+- `docs/framework/optional/`: the optional index, the Project Blueprint contract with its neutral renderer template, and the interface checks. No generated `docs/project-blueprint.html`.
 - `docs/progress.md` and `docs/progress-agent.md`: neutral starter briefing and record with the matching revision `starter-1`. No workstream, scope, candidate, check or acceptance.
 - `docs/context.md`: starter structure with unknown facts explicit, the agreement not established, the framework source set and the adopted version `Not recorded yet`.
 - `docs/roadmap.md`, `docs/techdebt.md`: neutral structures without upstream commitments.
-- `docs/workstreams/`: scaffold, conventions and archive index only. No active or archived bundle.
-- `docs/ops/`: runbook index, adoption guide, application experience and fictional checkpoint examples. No project-specific deployment facts.
-- `docs/optional/`: optional index and the Project Blueprint contract with its neutral renderer template. No generated `docs/project-blueprint.html`.
-- `docs/security/`, `docs/old/`: reusable guidance only.
-- `docs/upstream/`: this procedure, the scenarios and the changelog.
+- `docs/ops/adopt-framework.md`: a signpost for prompts from older versions, and nothing else in `docs/ops/`.
+- `docs/upstream/`: this procedure, the scenarios, the changelog, the check script and the upstream project's own record, briefing and workstreams.
+- `.github/workflows/framework-check.yml`: this repository's pipeline. It is skipped in any other repository.
 
-Maintainer tasks, candidates, approvals, review reports and dated workstreams stay recoverable in commits and pull request evidence, not in the released tree.
+Nothing else exists under `docs/`. A project creates `docs/workstreams/`, its runbooks in `docs/ops/` and `docs/security/` when it has something to store.
 
 ## Commit attribution in this repository
 
@@ -78,7 +81,7 @@ Codex-created commits use the author `Codex <codex@local.invalid>`. Other agents
 
 These are recommended settings, not controls that this document enforces:
 
-- After a clean release is merged, the owner can enable **Template repository** and verify that **Use this template** is offered.
+- The owner can enable **Template repository** and verify that **Use this template** is offered.
 - Protect the default branch with a pull request requirement and block force pushes and deletion. Add required reviewers or checks only for a concrete need.
 - Changing repository settings needs its own permission.
 

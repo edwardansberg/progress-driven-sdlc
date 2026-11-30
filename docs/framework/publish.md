@@ -1,6 +1,6 @@
 # Publish
 
-Read before you commit, push or update a pull request. It applies to ordinary publication under the [standing agreement](../README.md#standing-working-agreement) or the current request. Publication is not acceptance.
+Read before you commit, push or update a pull request. It applies to ordinary publication under the [standing agreement](reference.md#standing-working-agreement) or the current request. Publication is not acceptance.
 
 ## 1. Verify the target
 
@@ -12,7 +12,7 @@ Inspect the working changes and the index. Stage the in-scope code, tests, confi
 
 ## 3. Commit coherent units
 
-Commit a meaningful verified increment: not one commit per edit, and not everything at the end of the session. Inspect the staged diff and the required checks first. Never bypass hooks or gates.
+Commit a meaningful verified increment: not one commit per edit, and not everything at the end of the session. A change to the work record alone travels with the next increment, unless a review point, a handoff or the end of the session comes first. Inspect the staged diff and the required checks first. Never bypass hooks or gates.
 
 A safe unfinished checkpoint is allowed where branch policy permits it. Its message states the failed or pending checks, and it claims no readiness.
 
@@ -29,9 +29,13 @@ Push normally, then verify that the remote branch contains the intended commits.
 
 Never force-push, rewrite shared history or create duplicate commits to retry.
 
-## 5. Keep the draft pull request current
+## 5. Keep one draft pull request
 
-Where the host supports pull requests and the agreement covers it, keep one draft pull request from the workstream branch to the default branch. Keep its description current: outcome, candidate commit, checks and known limits. For a repeated review, also name the base and the commit that was reviewed before. Marking it ready, requesting reviewers and merging need the human's authority.
+Where the host supports pull requests and the agreement covers it, keep one draft pull request from the workstream branch to the default branch.
+
+Write its description once: the outcome in a few sentences, what the human should look at, and that the work record on the branch holds the result under review, its checks and its limits. Change the description when the outcome or the scope changes. Do not copy check results into it; they have their home in the record.
+
+Marking it ready, requesting reviewers and merging need the human's authority.
 
 ## When to publish
 
@@ -39,4 +43,4 @@ After meaningful verified increments, before a planned handoff and before the se
 
 ## What records may say
 
-A record or briefing names a commit that already exists and that you inspected: the candidate. Commit the record afterwards and do not chase the hash of its own commit. Whether something is pushed, open or merged is never written into a tracked file; see [records and status](../README.md#records-and-status).
+A record or briefing names a commit that already exists and that you inspected: the candidate. Commit the record afterwards and do not chase the hash of its own commit. Whether something is pushed, open or merged is never written into a tracked file; see [records and status](reference.md#records-and-status).

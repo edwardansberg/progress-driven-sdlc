@@ -17,8 +17,9 @@ External services, persistence and migrations, authentication, authorization, pr
 ## Build, verification and release
 
 Commands and required checks: Not yet established. Inspect the actual configuration before use.
+Review path: Not yet established. It says how the human tries a result, for example a preview the agent starts, a test address or screenshots.
 Environments: Test and live environments and how each is deployed: Not yet established.
-Release receipts: Not yet confirmed. The default is an annotated `live-<YYYY-MM-DD>` tag on the released commit; see the [close playbook](playbooks/close.md#release-receipts).
+Release receipts: Not yet confirmed. The default is an annotated `live-<YYYY-MM-DD>` tag on the released commit; see the [close playbook](framework/close.md#release-receipts).
 Commit attribution: No project policy recorded; the agent tool's default applies.
 Organizational controls: None recorded.
 
@@ -32,7 +33,7 @@ Human authorization (reference and date): Not established.
 Repository and origin: Not established.
 Permitted development branches: Not established.
 Test environments the agent may deploy to: None named.
-Covered actions and exceptions: Not established. The [default coverage](README.md#standing-working-agreement) applies only after a real human instruction. Preserve any existing stricter or local-only instruction.
+Covered actions and exceptions: Not established. The [default coverage](../AGENTS.md#authority) applies only after a real human instruction. Preserve any existing stricter or local-only instruction.
 
 ## Framework provenance and local decisions
 

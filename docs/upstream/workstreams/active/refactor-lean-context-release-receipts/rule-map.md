@@ -70,3 +70,31 @@ The comparison found these missing; each was added before the candidate:
 - The tool-specific source note and references, and the fictional exchange in the adoption guide.
 - Upstream packaging clauses inside the core: they live only in template maintenance now.
 - All empty legacy anchors.
+
+## Round 4
+
+Paths: every file the framework owns moved into `docs/framework/`. The [changelog](/docs/upstream/CHANGELOG.md#moved) holds the complete old-to-new map. The sections above name files as they were at candidate `773b3e9`.
+
+Moved, with the rule kept:
+
+- Reference "Communication": dissolved. Language, plain words, exact numbers and draft labels are in the checkpoint playbook, "Plain words". "Do not open with a questionnaire" is in the plan playbook. "Store decisions, evidence and brief reasons, not transcripts" is in the reference, "Documentation rules". Grouping decisions and concrete review tasks were already in the build playbook.
+- Runbook and security starter pages: reference, "Runbooks and security documents".
+- Archive index page: workstream conventions, "Layout".
+- Application experience, first slice: plan playbook, step 4. The interaction and accessibility protocol: `optional/interface-checks.md`.
+- "Name the base and the previously reviewed commit for a repeated review": from the publish playbook to the build playbook, step 5, and the scaffold.
+- New-project initialization: from the adoption guide to the start page.
+- Routine and human-only action lists, quick-change exclusions: `AGENTS.md` only; the reference links there.
+
+Removed in round 4:
+
+- The handoff packet, the task-request shape and the session bootstrap, with "a local path is not another session's access" and "preparing a handoff permits neither sending it nor implementing it". Kept: save a resumable state before an interruption, reconcile on resume, carry nothing over on a project switch.
+- The variation that kept a workstream open through deployment, with `Awaiting release approval` and `Released` as current statuses. Replaced by acceptance for release.
+- `docs/old/` as a convention.
+- From `AGENTS.md`, for its size limit: "a build is not a deployment, an approved plan is not an implementation". The nearest statements are in the reference, "Approval scope" and "Evidence labels".
+- From the reference: "explain an unfamiliar concept on request, with an example", "presentation changes no authority and no status", "never hide a material risk behind a link". The checkpoint playbook's rules on explaining more, visible consequences and brevity cover them.
+- From the security page: the sentences that repeated the documentation rules on secrets and raw logs, and the high-risk list that the work classes already hold.
+- From the adoption guide: the three-way comparison of upstream versions, replaced by "compare the folder with the recorded version"; the before-image rule, kept only for directories without Git.
+- From template maintenance: the packaging procedure and the rule that maintainer history stays out of the released tree. Upstream now follows the framework's own close playbook under `docs/upstream/`.
+- From the publish playbook: "keep the description current: candidate commit, checks and known limits". The description is written once and points to the record.
+
+New rules in round 4, none of which existed at the base: size limits for the record and context; proportional checkpoints; the review path; the rollback target; repeating the session-start steps after a context summary; "an application never edits `docs/framework/`".

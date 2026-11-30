@@ -6,7 +6,7 @@ Last substantive update: Not yet initialized
 
 Authority: Accepted deferred recommendations; not implementation authorization
 
-Contract: [Workflow Reference](README.md#techdebtmd)
+Contract: [Workflow Reference](framework/reference.md#techdebtmd)
 
 ## Active Debt
 

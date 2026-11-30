@@ -1,14 +1,12 @@
 # Plan
 
-Read when you start a workstream, or re-plan one. Definitions are in the [reference](../README.md). A quick change needs none of this.
+Read when you start a workstream, or re-plan one. Definitions are in the [reference](reference.md). A quick change needs none of this.
 
 ## 1. Inspect before you create anything
 
 Inspect current authority, the repository, branch, HEAD, other worktrees and uncommitted work. Resume compatible work. Ask the human before you displace unrelated unfinished work.
 
-Before you propose building something, consider a process change, an existing capability, a smaller intervention, or not building at all. Do not manufacture baseline measurements.
-
-For a new interactive application or a scoped interface redesign, read [application experience](../ops/application-experience.md) before you plan the first slice.
+Start from the stated goal and infer reversible details from evidence; do not open with a questionnaire. Before you propose building something, consider a process change, an existing capability, a smaller intervention, or not building at all. Do not manufacture baseline measurements.
 
 ## 2. Name and branch
 
@@ -20,7 +18,7 @@ A project without Git needs no invented branch and no Git setup. Creating a bran
 
 ## 3. Record the workstream
 
-Fill the [scaffold](../workstreams/WORKSTREAM_TEMPLATE.md) into `docs/progress-agent.md`. Remove the prompts and sections you do not need. Create the workspace `docs/workstreams/active/<key>/` only when [supporting files](../workstreams/README.md#supporting-material) exist.
+Fill the [scaffold](workstream-template.md) into `docs/progress-agent.md`. Remove the prompts and sections you do not need. Create the workspace `docs/workstreams/active/<key>/` only when [supporting files](workstreams.md#supporting-material) exist.
 
 Record the human's request, the outcome it authorizes and whether it allows direct execution. Link the [standing agreement](../context.md#standing-working-agreement); do not copy it.
 
@@ -38,6 +36,10 @@ For the agent: dependencies, implementation slices, checks, recovery and publica
 - Where the approach is uncertain, name the alternative and the condition for switching or for consulting the human.
 - Investigate foreseeable blockers and business choices before the work that depends on them.
 - Scale the plan to the risk. A routine fix needs no branching analysis.
+
+For a new interactive application, plan the first slice as one real workflow that works end to end inside a usable shell: the user can see where they are, move around, see what is happening and recover from an error. A decorative screen with disconnected controls is not a first slice. Show status from real system evidence, label what is only a prototype, and build controls that have labels and work with a keyboard. An API, library or command-line tool gets commands, results and observability, not an invented frontend. Before changing an existing interface, inspect its navigation, users and constraints.
+
+If [context](../context.md) does not yet say how the human tries a result, settle it in this plan: a preview that you start for them, a test address, or screenshots. A human who cannot run commands still has to see the result before accepting it.
 
 For a consequential business, security, data, compatibility or cost choice, present the evidence and a recommendation before you cross that line. A recommendation, a roadmap entry or an unanswered question grants nothing.
 

@@ -26,15 +26,17 @@ Human only, unless the agreement or the current request names the action: a new 
 2. Read the [work record](docs/progress-agent.md) and the relevant parts of [context](docs/context.md). Compare them with what you inspected; the repository wins over stale prose. If you are not sure that you know every open constraint, read more before you act.
 3. Resume compatible authorized work. Ask before replacing unrelated unfinished work.
 
+After your context is compacted or summarized, repeat these steps.
+
 ## How work moves
 
 Planning, Awaiting plan approval, Implementing, Ready for user validation, Completed. Read one playbook when you enter its step:
 
-- Starting or re-planning a workstream: [plan](docs/playbooks/plan.md).
-- Implementing and checking: [build](docs/playbooks/build.md).
-- Committing, pushing or updating a pull request: [publish](docs/playbooks/publish.md).
-- Reporting to the human: [checkpoint](docs/playbooks/checkpoint.md).
-- After acceptance, to archive, merge and release: [close](docs/playbooks/close.md).
+- Starting or re-planning a workstream: [plan](docs/framework/plan.md).
+- Implementing and checking: [build](docs/framework/build.md).
+- Committing, pushing or updating a pull request: [publish](docs/framework/publish.md).
+- Reporting to the human: [checkpoint](docs/framework/checkpoint.md).
+- After acceptance, to archive, merge and release: [close](docs/framework/close.md).
 
 A small, clear, reversible, low-risk change needs no workstream: inspect, change, verify, report. This shortcut never covers data schemas or live data, security, billing, infrastructure, deployment, secrets, destructive work or external contracts.
 
@@ -42,9 +44,10 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 
 - Work in substantial stretches. Continue through implementation, checks, fixes and publication until the agreed review point, a missing material decision or a real limit. A commit, a passed check or a progress update is not a stopping point. Do not ask "should I continue?", and do not invent extra tasks.
 - Ask the human only for material decisions: business behavior, security, data, compatibility, cost or irreversible effects. Give options, consequences and a recommendation. Decide reversible technical details yourself from evidence.
-- Update the work record first, then the [briefing](docs/progress.md). Send the saved briefing as your checkpoint message.
+- Write to the human in their language, in plain words.
+- At a review point, decision or handoff, update the work record first, then the [briefing](docs/progress.md), and send the saved briefing. A reply that changes neither the status nor the human's next step needs a record line, not a new briefing.
 - Records state decisions and observations, each tied to a revision or date. Never write the current status of something Git or the host already tracks: pushed, pull request state, merged, deployed. Ask the tool when you need it.
-- Say what you verified and what you did not. Passed, Failed, Skipped and Pending are different results; an unknown result is Pending until you inspect it. A build is not a deployment, an approved plan is not an implementation, and a report from a sub-agent or another agent is not your own check.
+- Say what you verified and what you did not. Passed, Failed, Skipped and Pending are different results; an unknown result is Pending until you inspect it. Another agent's report is not your own check.
 - Never force-push, rewrite shared history, bypass hooks, or reset, stash, clean or overwrite changes that are not yours.
 - Never act as the human: do not click approvals or write acceptance for them. Stop means stop; pause means no new actions.
 - Keep secrets, raw production logs and unnecessary personal details out of every file and message.
@@ -52,18 +55,17 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 
 ## Where things live
 
-- [docs/progress-agent.md](docs/progress-agent.md): the one active work record. Scope, authority, plan, evidence, next action.
+- [docs/progress-agent.md](docs/progress-agent.md): the one active work record. Scope, authority, plan, evidence, next action. At most 6,000 bytes.
 - [docs/progress.md](docs/progress.md): the short briefing for the human, derived from the record.
 - [docs/context.md](docs/context.md): durable project facts, the working agreement and the framework version.
 - [docs/roadmap.md](docs/roadmap.md): human-confirmed direction. [docs/techdebt.md](docs/techdebt.md): accepted, postponed problems.
-- Release state: release receipts, by default `live-*` tags; see [close](docs/playbooks/close.md#release-receipts).
-- [docs/README.md](docs/README.md): reference. Read a section when you need a definition: agreement details, statuses, evidence labels, document contracts, human controls, sub-agents, handoff.
+- Release state: release receipts, by default `live-*` tags; see [close](docs/framework/close.md#release-receipts).
+- `docs/framework/`: the framework's own text. An application reads it and never edits it. Its [reference](docs/framework/reference.md) defines agreement details, statuses, evidence labels, document contracts, human controls, sub-agents and handoff; read the section you need.
 
 ## Read only when triggered
 
-- First session in a new project, adopting into an existing project, or a framework update: [adoption](docs/ops/adopt-framework.md).
-- A new interactive application or a scoped interface redesign: [application experience](docs/ops/application-experience.md).
-- Deployment, recovery or incidents: [runbooks](docs/ops/README.md). Trust boundaries and secrets: [security](docs/security/README.md).
+- First session in a new project: [start](docs/framework/start.md). Existing project or framework update: [adoption](docs/framework/adopt.md).
+- Deployment, recovery or incidents: the runbooks in `docs/ops/`. Trust boundaries and secrets: `docs/security/`.
 - Choosing direction or closing work: roadmap and debt.
-- Only when the human asks for one: [optional features](docs/optional/README.md). They are off otherwise.
-- Working on the upstream framework itself: [template maintenance](docs/upstream/maintain-template.md). Applications delete `docs/upstream/` and this line.
+- Only when the human asks: [optional features](docs/framework/optional/README.md), off otherwise.
+- In the upstream framework repository only: its record, briefing and workspaces are in `docs/upstream/`, and the files above are product starters. Read [template maintenance](docs/upstream/maintain-template.md). Applications delete `docs/upstream/` and this line.

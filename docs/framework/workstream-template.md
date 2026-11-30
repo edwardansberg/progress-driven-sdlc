@@ -2,7 +2,8 @@
 work and never overwrite unrelated unfinished work. Replace the prompts with
 evidence. Delete the sections and comments you do not need. Link to files
 outside the workspace with root-relative paths such as /docs/context.md, so
-that archiving needs no link rewriting. -->
+that archiving needs no link rewriting. Keep the record under 6,000 bytes:
+settled detail moves to the workspace. -->
 
 # Active workstream: [type]-[short-name]
 
@@ -40,14 +41,15 @@ Agent execution: [Next slice and action; later dependencies; assumptions and a c
 Chosen target behavior, Inference requiring validation, Open decision. Record
 results as Check / Basis / Scope / Result / Limitations, with the commit and
 environment in Scope. Add migration, rollout, recovery or specialist detail only
-when the risk needs it. Keep bulky evidence in the workspace.]
+when the risk needs it. Keep bulky and superseded evidence in the workspace.]
 
 ## Human review and next gate
 
-[The next human decision or review, the candidate commit it concerns, the
+[The next human decision or review, the candidate commit it concerns and, for a
+repeated review, the commit reviewed before; how the human tries the result; the
 evidence it needs and the next owner.]
 
-<!-- Add at closeout only, following /docs/playbooks/close.md:
+<!-- Add at closeout only, following /docs/framework/close.md:
 Development outcome: <accepted scope, candidate commit, human reference and date>
 Release plan: <environment, who releases, checks to run afterwards or their runbook; or "Nothing to deploy">
 Release receipts: <the project's convention, for example live-* tags>

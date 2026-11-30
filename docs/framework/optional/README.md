@@ -1,11 +1,12 @@
 # Optional Features
 
-Everything here is off unless the human explicitly asks for it. Routine work reads none of these files, updates none of them and does not offer them. Using a feature changes no authority: decisions still go into the [work record](../progress-agent.md).
+Everything here is off unless the human explicitly asks for it. Routine work reads none of these files, updates none of them and does not offer them. Using a feature changes no authority: decisions still go into the [work record](../../progress-agent.md).
 
 ## Features
 
 - [Project Blueprint](project-blueprint.md) with its [renderer template](project-blueprint-template.html): one persistent HTML page that explains the roadmap, the main components and the important flows. Create or refresh it only on an explicit request. It is a derived view and never an authority.
 - Visual explanations: the rules below.
+- [Interface checks](interface-checks.md): rules for navigation, status, keyboard and focus in an interactive application, with an acceptance protocol. Use them when the human asks for accessibility or interaction quality as an acceptance criterion, or scopes an interface redesign.
 
 ## Visual explanations
 
