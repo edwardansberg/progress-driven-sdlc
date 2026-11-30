@@ -1,6 +1,6 @@
 # Start a New Project
 
-Read in the first session of a repository that was generated from the template with **Use this template**, after the human's kickoff prompt. An existing project uses the [adoption guide](adopt.md) instead. Nothing on this page is permission; the human's prompt is.
+Read in the first session of a repository that was generated from the template with **Use this template**, after the human's kickoff prompt. An existing project uses the adoption guide, `docs/framework/adopt.md`, instead; do not open it here. Nothing on this page is permission; the human's prompt is.
 
 1. Inspect the repository, its origin and any existing files. Preserve what exists.
 2. Fill `docs/context.md` from evidence and from what the human states. Unknown facts stay unknown. Remove setup-only comments from the files you initialize.

@@ -1,9 +1,9 @@
 # Active workstream: refactor-lean-context-release-receipts
 
-State revision: candidate-4.5
-Status: Ready for user validation
-Current gate: Owner decides which findings of the live test to apply, then validates candidate `cf0b2fe50fd47543da39f8eb3b439c5c6c45b1d6` or its successor
-Next action: Owner chooses among the findings. Agent applies the chosen ones as round 5 and repeats the checks. Then the owner accepts the candidate or asks for changes.
+State revision: build-5
+Status: Implementing
+Current gate: None. The owner chose all seven findings of the live test, "All seven".
+Next action: Agent applies the seven corrections as round 5, repeats the checks, publishes and hands the new candidate over for review.
 Workspace: /docs/upstream/workstreams/active/refactor-lean-context-release-receipts/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/refactor-lean-context-release-receipts`
 Implementation base: `1c758e00475b8358e3ccec0d37b645bfc23b2a8c` (origin/main, merge of pull request 10)

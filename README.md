@@ -59,7 +59,7 @@ Open your existing repository with your coding agent and send the [adoption prom
 ## Learn more
 
 - [Guide for humans](docs/framework/guide.md): the steps in plain language, what to say, a glossary.
-- [AGENTS.md](AGENTS.md): the rules your agent follows. [Reference](docs/framework/reference.md): the definitions behind them.
+- [AGENTS.md](AGENTS.md): the rules your agent follows. The playbooks and definitions behind them are in `docs/framework/`.
 - [Changelog](docs/upstream/CHANGELOG.md): versions, and what changes for existing projects.
 - [Maintaining this framework](docs/upstream/maintain-template.md): for contributors to this repository only.
 

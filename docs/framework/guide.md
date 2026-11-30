@@ -22,7 +22,7 @@ A guide for the human. Your agent follows [AGENTS.md](../../AGENTS.md); you do n
 - Ask where things stand: "Where are we?"
 - Change permissions: "From now on you may also …" or "Do not upload anything; keep the work local."
 
-Praise or "sounds good" is not an approval. The agent waits for a clear answer.
+Praise or "sounds good" is not an approval. The agent waits for a clear answer. For accepting, merging and going live it offers no button: you type the word, so that none of them is given by reflex.
 
 ## Your permissions at a glance
 

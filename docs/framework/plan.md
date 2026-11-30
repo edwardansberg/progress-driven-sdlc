@@ -1,6 +1,6 @@
 # Plan
 
-Read when you start a workstream, or re-plan one. Definitions are in the [reference](reference.md). A quick change needs none of this.
+Read when you start a workstream, or re-plan one. A quick change needs none of this.
 
 ## 1. Inspect before you create anything
 
@@ -18,9 +18,9 @@ A project without Git needs no invented branch and no Git setup. Creating a bran
 
 ## 3. Record the workstream
 
-Fill the [scaffold](workstream-template.md) into `docs/progress-agent.md`. Remove the prompts and sections you do not need. Create the workspace `docs/workstreams/active/<key>/` only when [supporting files](workstreams.md#supporting-material) exist.
+Fill the [scaffold](workstream-template.md) into `docs/progress-agent.md`. Remove the prompts and sections you do not need. Create the workspace `docs/workstreams/active/<key>/` only when supporting files exist: investigations, evidence or one-off helpers.
 
-Record the human's request, the outcome it authorizes and whether it allows direct execution. Link the [standing agreement](../context.md#standing-working-agreement); do not copy it.
+Record the human's request, the outcome it authorizes and whether it allows direct execution. Link the standing agreement in `docs/context.md`; do not copy it.
 
 ## 4. Write the plan
 
@@ -39,7 +39,7 @@ For the agent: dependencies, implementation slices, checks, recovery and publica
 
 For a new interactive application, plan the first slice as one real workflow that works end to end inside a usable shell: the user can see where they are, move around, see what is happening and recover from an error. A decorative screen with disconnected controls is not a first slice. Show status from real system evidence, label what is only a prototype, and build controls that have labels and work with a keyboard. An API, library or command-line tool gets commands, results and observability, not an invented frontend. Before changing an existing interface, inspect its navigation, users and constraints.
 
-If [context](../context.md) does not yet say how the human tries a result, settle it in this plan: a preview that you start for them, a test address, or screenshots. A human who cannot run commands still has to see the result before accepting it.
+If context does not yet say how the human tries a result, settle it in this plan: a preview that you start for them, a test address, or screenshots. A human who cannot run commands still has to see the result before accepting it.
 
 For a consequential business, security, data, compatibility or cost choice, present the evidence and a recommendation before you cross that line. A recommendation, a roadmap entry or an unanswered question grants nothing.
 
@@ -48,6 +48,6 @@ For a consequential business, security, data, compatibility or cost choice, pres
 [Publish](publish.md) the plan on the workstream branch and open its draft pull request if the agreement covers that. Then send a [checkpoint](checkpoint.md).
 
 - Direct execution was requested: set Implementing and continue with [build](build.md).
-- Otherwise: set Awaiting plan approval and wait.
+- Otherwise: set Awaiting plan approval and wait. Open the build playbook when the approval arrives.
 
 Revising a technical plan inside the authorized scope is not a new approval gate. A change of scope still needs the human.

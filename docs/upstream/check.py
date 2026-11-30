@@ -75,23 +75,23 @@ for source in files:
 print(f'links: {len(files)} Markdown files, {checked} local links and fragments')
 
 # 2. Budget
-limits = {
-    'AGENTS.md': 6500,
-    'README.md': 5000,
-    'docs/framework/reference.md': 16000,
-    'docs/framework/plan.md': 5500,
-    'docs/framework/build.md': 5500,
-    'docs/framework/publish.md': 5500,
-    'docs/framework/checkpoint.md': 5500,
-    'docs/framework/close.md': 5500,
-    'docs/framework/start.md': 2500,
-    'docs/upstream/progress-agent.md': 6000,
-}
+playbooks = ['plan', 'build', 'publish', 'checkpoint', 'close', 'release']
+definitions = ['authority', 'statuses', 'evidence', 'documents', 'collaboration']
+limits = {'AGENTS.md': 7000, 'README.md': 5000, 'docs/framework/start.md': 2500,
+          'docs/upstream/progress-agent.md': 6000}
+limits.update({f'docs/framework/{name}.md': 5500 for name in playbooks})
+limits.update({f'docs/framework/{name}.md': 6000 for name in definitions})
 for name, limit in limits.items():
     actual = size(name)
     print(f'budget: {name} {actual} of {limit}')
     if actual > limit:
         errors.append(f'budget: {name} is {actual} bytes, limit {limit}')
+together = sum(size(f'docs/framework/{name}.md') for name in definitions)
+print(f'budget: the five definition files together {together} of 16000')
+if together > 16000:
+    errors.append(f'budget: the five definition files are {together} bytes together, limit 16000')
+if (root / 'docs/framework/reference.md').exists():
+    errors.append('neutral: docs/framework/reference.md exists; the definition files replaced it')
 starters = size('docs/progress-agent.md') + size('docs/context.md')
 print(f'budget: starter record plus context {starters} of 4000')
 if starters > 4000:

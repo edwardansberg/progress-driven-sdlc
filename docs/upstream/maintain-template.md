@@ -14,7 +14,7 @@ The upstream project's live files sit in `docs/upstream/` under the same names:
 
 Wherever `AGENTS.md` or a playbook names one of those files in `docs/`, upstream work uses the copy in `docs/upstream/`. Apart from the paths, upstream work follows the framework's own playbooks, closeout and archiving included. There is no packaging step and no second status system. Durable facts about this repository live on this page.
 
-Topic branches carry framework work; do not develop on the default branch. Use reviewed pull requests. Commit and push follow the actual [standing agreement](../framework/reference.md#standing-working-agreement) and the [publish playbook](../framework/publish.md). Marking a pull request ready, review requests and merge need their own authority; implementation or a passing check grants none. Do not turn a maintainer plan into product policy without a deliberate design decision.
+Topic branches carry framework work; do not develop on the default branch. Use reviewed pull requests. Commit and push follow the actual [standing agreement](../framework/authority.md#standing-working-agreement) and the [publish playbook](../framework/publish.md). Marking a pull request ready, review requests and merge need their own authority; implementation or a passing check grants none. Do not turn a maintainer plan into product policy without a deliberate design decision.
 
 ## Release checks
 
@@ -36,18 +36,24 @@ State what each check proves. These are document checks, not measured usability 
 
 Measure with `wc -c`. Limits in bytes:
 
-- `AGENTS.md`: 6,500.
-- `docs/framework/reference.md`: 16,000.
-- Each playbook, `plan`, `build`, `publish`, `checkpoint` and `close`: 5,500.
+- `AGENTS.md`: 7,000.
+- Each playbook, `plan`, `build`, `publish`, `checkpoint`, `close` and `release`: 5,500.
+- Each definition file, `authority`, `statuses`, `evidence`, `documents` and `collaboration`: 6,000. The five together: 16,000.
 - `docs/framework/start.md`: 2,500.
 - Starter `docs/progress-agent.md` plus `docs/context.md`: 4,000.
 - Root `README.md`: 5,000.
 
-The framework itself limits two live files in every project, this one included: the work record and context, 6,000 bytes each. That rule is in the [reference](../framework/reference.md#live-document-contracts).
+The framework itself limits two live files in every project, this one included: the work record and context, 6,000 bytes each. That rule is in the [document contracts](../framework/documents.md).
 
 A change that would exceed a limit first removes or moves an equal amount, or raises the limit as an explicit, recorded design decision. Prefer removing a rule to compressing its wording; keep short, complete sentences. Before you delete a rule, name the scenario that would catch its loss, or add one.
 
-The routine base is `AGENTS.md` plus the record and context. A rule belongs there only if most sessions need it. A procedure belongs in a playbook, a definition in the reference, and anything used on request in `docs/framework/optional/`.
+The routine base is `AGENTS.md` plus the record and context. A rule belongs there only if most sessions need it. A procedure belongs in a playbook, a definition in one of the definition files, and anything used on request in `docs/framework/optional/`.
+
+A link invites a read. In the first live test a sentence at the top of each playbook, "Definitions are in the reference", made a session read a whole file of 15,308 bytes that its step did not need, and two more links did the same. A file is the unit of reading: no session read a section. Therefore:
+
+- In `AGENTS.md` and the playbooks, link only what that step requires the agent to read.
+- Name anything else as a path in code style, with the condition for opening it.
+- Keep a file to one topic and small, so that a needed read stays cheap.
 
 ## Versions and changelog
 
@@ -62,7 +68,7 @@ Classify the exact tree, including unexpected additions:
 - `LICENSE` and `docs/framework/LICENSE`: the framework's MIT licence, identical. A generated project deletes the root copy and keeps the one in the folder.
 - `README.md`: the landing page. What the framework is, the five steps, the kickoff prompt and links. No maintainer task and no project state.
 - `AGENTS.md`: the routine contract, with the upstream line at its end.
-- `docs/framework/`: reference, five playbooks, start page, adoption guide, human guide, workstream conventions and scaffold, checkpoint examples, the licence copy and `optional/`.
+- `docs/framework/`: six playbooks, five definition files, start page, adoption guide, human guide, workstream conventions and scaffold, checkpoint examples, the licence copy and `optional/`.
 - `docs/framework/optional/`: the optional index and the interface checks.
 - `docs/progress.md` and `docs/progress-agent.md`: neutral starter briefing and record with the matching revision `starter-1`. No workstream, scope, candidate, check or acceptance.
 - `docs/context.md`: starter structure with unknown facts explicit, the agreement not established, the framework source set and the adopted version `Not recorded yet`.

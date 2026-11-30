@@ -19,6 +19,8 @@ Human reference for all of them: the repository owner, chat instructions of 2026
 
 10. The agent inspected the sandbox, found that no session had run and offered two ways to run the test. The owner chose: "Run it for me".
 
+11. After the results of live run 1 and its seven findings: "All seven".
+
 ## Owner decisions
 
 - Direct execution: yes, for the first review's suggestions and for round 4. No separate plan-approval wait.
@@ -31,6 +33,17 @@ Human reference for all of them: the repository owner, chat instructions of 2026
 - Round 4: apply every proposal of the agent's review, in one pass and not in batches.
 - Live test: a sandbox project with its own private GitHub repository and a local copy, created by the agent.
 - Live test driver: the agent starts the fresh session and answers in the owner's place. Inside the sandbox only, that covers plan approval, acceptance, the merge into the sandbox's main version and a release mark. The owner can open the session and take over at any time.
+
+- Round 5: apply all seven findings of live run 1.
+
+## Agent choices in round 5
+
+- The single reference becomes five definition files: `authority.md`, `statuses.md`, `evidence.md`, `documents.md` and `collaboration.md`. A file is the unit of reading, so each topic gets its own.
+- The close playbook is split: `close.md` for acceptance, closeout and merge, `release.md` for the release and its receipts. A closeout then does not load the release rules.
+- Links in `AGENTS.md` and the playbooks are kept only where the step requires the read. Everything else is named as a path in code style with its condition.
+- The size limit of `AGENTS.md` rises from 6,500 to 7,000 bytes. The split adds one playbook line and the names of five files to it, and removes a whole-file read of 15,308 bytes from the sessions that followed the old link. The limit was set in this workstream and is a design choice, not a measurement.
+- Documents after a release are routine upkeep on a documents-only branch: no acceptance of their own, merge on the human's word.
+- No reply button for a human-only action, and never two such decisions in one option.
 
 ## Agent choices for the sandbox
 

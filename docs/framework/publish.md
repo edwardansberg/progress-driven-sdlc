@@ -1,6 +1,6 @@
 # Publish
 
-Read before you commit, push or update a pull request. It applies to ordinary publication under the [standing agreement](reference.md#standing-working-agreement) or the current request. Publication is not acceptance.
+Read before you commit, push or update a pull request. It applies to ordinary publication under the standing agreement in `docs/context.md` or the current request. Publication is not acceptance.
 
 ## 1. Verify the target
 
@@ -12,11 +12,11 @@ Inspect the working changes and the index. Stage the in-scope code, tests, confi
 
 ## 3. Commit coherent units
 
-Commit a meaningful verified increment: not one commit per edit, and not everything at the end of the session. A change to the work record alone travels with the next increment, unless a review point, a handoff or the end of the session comes first. Inspect the staged diff and the required checks first. Never bypass hooks or gates.
+Commit a meaningful verified increment: not one commit per edit, and not everything at the end of the session. A change to the work record alone travels with the next increment, unless a review point, a handoff or the end of the session comes first. Run the required checks and inspect the staged diff first; stop when a check fails. Never bypass hooks or gates.
 
 A safe unfinished checkpoint is allowed where branch policy permits it. Its message states the failed or pending checks, and it claims no readiness.
 
-For attribution, follow the policy recorded in [context](../context.md); with none recorded, use the agent tool's own default. Preserve the configured committer, signing and credentials. Before the first push of a session, inspect the metadata with `git show -s --format=fuller HEAD`. Never rewrite another actor's attribution unless they ask.
+For attribution, follow the policy recorded in `docs/context.md`; with none recorded, use the agent tool's own default. Preserve the configured committer, signing and credentials. Before the first push of a session, inspect the metadata with `git show -s --format=fuller HEAD`. Never rewrite another actor's attribution unless they ask.
 
 ## 4. Push and confirm
 
@@ -43,4 +43,4 @@ After meaningful verified increments, before a planned handoff and before the se
 
 ## What records may say
 
-A record or briefing names a commit that already exists and that you inspected: the candidate. Commit the record afterwards and do not chase the hash of its own commit. Whether something is pushed, open or merged is never written into a tracked file; see [records and status](reference.md#records-and-status).
+A record or briefing names a commit that already exists and that you inspected: the candidate. Commit the record afterwards and do not chase the hash of its own commit. Whether something is pushed, open or merged is never written into a tracked file.

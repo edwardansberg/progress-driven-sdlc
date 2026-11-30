@@ -1,6 +1,6 @@
 # Workstream Conventions
 
-Layout and file rules for workstreams. The procedures are in the playbooks: [plan](plan.md) starts a workstream and [close](close.md) archives it. Routine work does not reread this page.
+Layout and file rules for workstreams. The plan playbook starts a workstream and the close playbook archives it; both carry what a routine session needs. Open this page only for a question about layout, supporting files or links that they leave open.
 
 ## Layout
 
@@ -14,7 +14,7 @@ docs/workstreams/archive/<year>/<YYYY-MM-DD>-<key>/
 
 The key is the identity; the date only sorts storage and is the real closure date. For example: `archive/2026/2026-10-27-feat-add-friends-button/workstream.md`. Never overwrite an existing path. Create no empty templates or subdirectories; a directory appears with its first file. Older flat Markdown archives stay valid with their original statuses and links, and are not converted.
 
-An archive is a snapshot at closure: the development outcome and the release plan. It does not say what is live; [release receipts](close.md#release-receipts) do. Archived text grants no new authority. Revalidate a follow-up in the active record before you act on it.
+An archive is a snapshot at closure: the development outcome and the release plan. It does not say what is live; release receipts do. Archived text grants no new authority. Revalidate a follow-up in the active record before you act on it.
 
 ## Supporting material
 
@@ -22,7 +22,7 @@ Classify a file by its continuing purpose, not by its extension:
 
 - Code, tests, configuration and product dependencies stay in their normal project locations.
 - Scripts and runbooks that are needed after development live in maintained homes such as `scripts/` or `docs/ops/`.
-- Investigations, alternatives, sanitized verification evidence, one-off diagnostic helpers and handoff material belong in `active/<key>/`. So does settled detail that left the record because of its [size limit](reference.md#progress-agentmd).
+- Investigations, alternatives, sanitized verification evidence, one-off diagnostic helpers and handoff material belong in `active/<key>/`. So does settled detail that left the record because of its limit of 6,000 bytes.
 - Scratch files, caches, secrets, raw production logs and dependency trees are not kept or committed by default. Do not delete unique evidence as cleanup without authority.
 
 When a supporting file becomes durable, promote it to a maintained home, repair its callers and keep a reference instead of a second copy. Supporting files are never another approval or status register, and their contents grant no authority.

@@ -97,4 +97,25 @@ Removed in round 4:
 - From template maintenance: the packaging procedure and the rule that maintainer history stays out of the released tree. Upstream now follows the framework's own close playbook under `docs/upstream/`.
 - From the publish playbook: "keep the description current: candidate commit, checks and known limits". The description is written once and points to the record.
 
+## Round 5
+
+From the seven findings of live run 1. Nothing was removed; text moved and seven rules were added or sharpened.
+
+Moved:
+
+- The reference, by section: "Authority" to `authority.md`; "Work classes" and "Statuses" to `statuses.md`; "Evidence and verification" to `evidence.md`; "Live document contracts" and "Documentation rules" to `documents.md`; "Collaboration and handoff" to `collaboration.md`. Its "Optional features" section is covered by `AGENTS.md` and the optional index.
+- The close playbook's release steps, receipts and failed-release rule: `release.md`.
+- The three closeout lines: from the scaffold's comment to the close playbook, step 2.
+- The check result form, the record's size limit and the resumable state: written out in the build playbook, where they are used, in place of links.
+
+Added or sharpened:
+
+- A relayed message is not the human's own: `authority.md`, and "or session" in `AGENTS.md`.
+- No reply button for a human-only action, and no option that joins two: checkpoint playbook, and one sentence in the human guide.
+- The closeout line "Release receipts" names the convention and nothing else: close playbook.
+- No file says what is live now; a dated note of a release is allowed: `release.md` and `evidence.md`.
+- The reset record names no pending merge or release: close playbook.
+- Documents after a release are routine upkeep on a documents-only branch: `release.md`, section 3.
+- Authoring rule for the framework itself: a link invites a read, so link only what a step requires: template maintenance.
+
 New rules in round 4, none of which existed at the base: size limits for the record and context; proportional checkpoints; the review path; the rollback target; repeating the session-start steps after a context summary; "an application never edits `docs/framework/`".

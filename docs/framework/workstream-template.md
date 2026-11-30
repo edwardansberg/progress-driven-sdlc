@@ -49,8 +49,6 @@ when the risk needs it. Keep bulky and superseded evidence in the workspace.]
 repeated review, the commit reviewed before; how the human tries the result; the
 evidence it needs and the next owner.]
 
-<!-- Add at closeout only, following /docs/framework/close.md:
-Development outcome: <accepted scope, candidate commit, human reference and date>
-Release plan: <environment, who releases, checks to run afterwards or their runbook; or "Nothing to deploy">
-Release receipts: <the project's convention, for example live-* tags>
-Write nothing here about whether the merge or the release has happened. -->
+<!-- At closeout, add the three closeout lines that /docs/framework/close.md
+lists: Development outcome, Release plan, Release receipts. Write nothing about
+whether a merge or a release has happened. -->

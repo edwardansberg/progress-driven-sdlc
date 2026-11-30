@@ -19,7 +19,7 @@ External services, persistence and migrations, authentication, authorization, pr
 Commands and required checks: Not yet established. Inspect the actual configuration before use.
 Review path: Not yet established. It says how the human tries a result, for example a preview the agent starts, a test address or screenshots.
 Environments: Test and live environments and how each is deployed: Not yet established.
-Release receipts: Not yet confirmed. The default is an annotated `live-<YYYY-MM-DD>` tag on the released commit; see the [close playbook](framework/close.md#release-receipts).
+Release receipts: Not yet confirmed. The default is an annotated `live-<YYYY-MM-DD>` tag on the released commit; see the [release playbook](framework/release.md#release-receipts).
 Commit attribution: No project policy recorded; the agent tool's default applies.
 Organizational controls: None recorded.
 

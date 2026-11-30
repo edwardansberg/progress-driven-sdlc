@@ -1,6 +1,6 @@
 # Interface Checks
 
-Optional. Read when the human asks for accessibility or interaction quality as an acceptance criterion, or scopes an interface redesign. The [plan playbook](../plan.md#4-write-the-plan) holds the default rule for an application's first working slice, and the [reference](../reference.md) owns authority and development gates. Before changing an existing product, inspect its navigation, users and local constraints. Framework adoption alone authorizes no interface migration.
+Optional. Read when the human asks for accessibility or interaction quality as an acceptance criterion, or scopes an interface redesign. The [plan playbook](../plan.md#4-write-the-plan) holds the default rule for an application's first working slice, and `AGENTS.md` owns authority and development gates. Before changing an existing product, inspect its navigation, users and local constraints. Framework adoption alone authorizes no interface migration.
 
 ## Predictable access and context
 
