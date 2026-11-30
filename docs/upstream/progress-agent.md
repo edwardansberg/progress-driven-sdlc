@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-3
+State revision: build-4
 Status: Implementing
 Current gate: None here. In the project, acceptance, merge and release wait for the owner's confirmation of the relayed kickoff.
-Next action: Owner: in the project session, confirm the kickoff and decide how to fill the gaps in the body data. Agent: after each turn of a project session, inspect the project repository, add to the field notes, and let the session continue or start a fresh one.
+Next action: Owner: send the role correction in the project session, and say here whether share-alike data is allowed. Agent: then try the first result as its owner and accept or return it. Agent: after each turn of a project session, inspect the project repository, add to the field notes, and let the session continue or start a fresh one.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -28,6 +28,7 @@ Human reference: repository owner, chat instructions of 2026-11-30.
 - The field test replaces the second sandbox run: "you will be going through the entire lifespan of the it project", "keep your notes and findings throughout the whole sdlc of this project".
 - Control stays in this session: "are you sure you can't do it yourself and control the flow from this session ... i am just afraid of you losing a context."
 - In the project the agent is the owner: "you are explicitly an owner of this project and is free to basically do anything about it." The project's agreement is in its own context file. The owner keeps: spending, irrecoverable deletion, downloads beyond the named ones, anything outside that repository, a change of purpose or licence, and the word for version 1.0.
+- Roles, 2026-12-01: the owner pointed out that this session is the owner of the project, "not the ai agent instance that is implementing it". The kickoff had passed the owner's powers to the building session. Once the owner has said so in the project session, this session gives the product decisions, the acceptance and the word to merge and to release there.
 - Framework changes: "feel free to make necessary adjustments to the framework itself if you face any really blocking issues"; otherwise one revision pass at the end.
 - Direct execution and few messages: "i will be here anytime you want a decision or approval, but i prefer that our interaction would be minimal".
 - Standing agreement for this repository: none is recorded. The agent publishes this branch and a draft pull request as it did for the last workstream, and told the owner so. Merge and version tags need the owner's word.

@@ -48,3 +48,11 @@ Findings from outside:
 1. A delegated owner still brings a product decision to the human: how to fill the gaps in the body data. One alternative touches a reserved item, share-alike data, so the question is right. The framework's form held: alternatives, consequences, a recommendation.
 2. The way to try the result is a set of commands. For this owner that is fine. For the reader the framework is made for, it is what scenario 21 warns about, and before the first release the project has no address to open. The review path in context names a preview by the agent; the briefing did not offer it.
 3. Two messages from the owner are now the whole cost of the relay: none would have been needed with a kickoff typed by the owner, or with a rule that says how a relayed hand-over takes effect.
+
+## Roles, 2026-12-01
+
+- The owner asked who the owner of the project is: this session, which the owner appointed, or the session that builds. The owner's words had named this session: "you are explicitly an owner of this project". The kickoff that this session wrote passed the owner's powers on to the building session.
+- Finding: the framework knows two roles, the human and the agent. Here there are three: the human, an agent that owns and tests, and an agent that builds. The framework has no word for the one in the middle, and the tester filled the gap in the wrong direction. The relay rule then showed the cost: the builder may not take the owner's decisions from the very session that the human had made the owner.
+- What it suggests: say how a human appoints someone to act for them toward the agent, another session or another person, and that this takes one message of the human in the agent's own session. Acceptance by someone other than the builder then comes back, and the project's note 6, "delegated acceptance has no form", loses its edge.
+- Proposed arrangement, pending the owner's message in the project session: this session is the owner and gives the product decisions, the acceptance and the word to merge and to release. The project session builds and hands its results over. The human keeps the reserved items.
+- The third check job of the project's pull request, which had waited in the host's queue, passed later: all three platforms pass at `0f7088a`.
