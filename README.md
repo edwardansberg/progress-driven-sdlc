@@ -62,3 +62,7 @@ Open your existing repository with your coding agent and send the [adoption prom
 - [AGENTS.md](AGENTS.md): the rules your agent follows. [Reference](docs/README.md): the definitions behind them.
 - [Changelog](docs/upstream/CHANGELOG.md): versions, and what changes for existing projects.
 - [Maintaining this framework](docs/upstream/maintain-template.md): for contributors to this repository only.
+
+## License
+
+[MIT](LICENSE). A project created from this template keeps that notice for the framework's documents. Your own product can use any licence you choose.

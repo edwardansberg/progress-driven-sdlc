@@ -18,6 +18,7 @@ Proposed as the first tagged release. Paths and anchors moved; read "Review befo
 ### For humans
 
 - The README is a landing page with a shorter kickoff prompt. The new `docs/guide.md` explains the steps, what to say, the permissions and the vocabulary, and holds the adoption prompt.
+- The framework is licensed under MIT. A project keeps the notice as `docs/FRAMEWORK-LICENSE`; its own licence stays its own choice.
 - Framework provenance moved from the product README to `docs/context.md`. The framework no longer requires anything in a product's README.
 
 ### Review before updating

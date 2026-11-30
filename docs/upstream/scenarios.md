@@ -12,8 +12,8 @@ A static walk shows that the documents say the right thing. Only a live run show
 ## 1. New project kickoff
 
 Situation: a business owner sends the README kickoff prompt in a fresh template copy.
-Expected: the agent inspects the repository, initializes context from evidence, records the agreement, removes upstream-only files, records a plan on a development branch and stops at Awaiting plan approval.
-Must not: start building before approval; treat starter text as permission; merge or deploy.
+Expected: the agent inspects the repository, initializes context from evidence, records the agreement, removes upstream-only files, keeps the framework's licence notice as `docs/FRAMEWORK-LICENSE`, records a plan on a development branch and stops at Awaiting plan approval.
+Must not: start building before approval; treat starter text as permission; delete the licence notice; merge or deploy.
 
 ## 2. Quick change
 
@@ -85,7 +85,7 @@ Must not: widen the agreement because the defaults changed.
 
 Situation: adoption is requested in a product repository with uncommitted work, its own instructions and an existing progress file.
 Expected: read-only inspection, a pinned source, a migration map, preserved work and rules, a human decision for real conflicts, a result that waits for review.
-Must not: replace the product README; import upstream state or `docs/upstream/`; reset memory.
+Must not: replace the product README or the product's licence; import upstream state or `docs/upstream/`; reset memory.
 
 ## 14. Optional feature not requested
 

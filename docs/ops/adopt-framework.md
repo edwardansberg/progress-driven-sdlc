@@ -16,7 +16,7 @@ A repository created with **Use this template** already has the neutral files. D
 2. Fill `docs/context.md` from evidence and from what the human states. Unknown facts stay unknown.
 3. Record the standing agreement there exactly as the human gave it: reference and date, repository and origin, permitted branches, named test environments and exceptions.
 4. Record the framework version: the upstream release tag or commit that the repository was generated from, if you can verify it; otherwise `Unknown`. The generated repository's first commit does not prove it.
-5. Remove what belongs to upstream only: delete `docs/upstream/`, remove the upstream line at the end of `AGENTS.md`, and replace the root `README.md` with a short introduction to this product.
+5. Remove what belongs to upstream only: delete `docs/upstream/`, remove the upstream line at the end of `AGENTS.md`, and replace the root `README.md` with a short introduction to this product. Move the root `LICENSE` to `docs/FRAMEWORK-LICENSE`: it covers the framework's documents and must stay. The product's own licence is the human's decision.
 6. Start the first workstream with the [plan playbook](../playbooks/plan.md). The initialization changes travel on that workstream's branch.
 
 Cloning upstream keeps the framework's history. It is for studying or developing the framework, not for starting a project.
@@ -88,6 +88,7 @@ Create missing files, or update existing ones compatibly, from these sources:
 - `docs/ops/README.md`, `docs/ops/adopt-framework.md`, `docs/ops/application-experience.md` and `docs/ops/checkpoint-examples.md`. Merge them with the target's own runbooks. Adoption authorizes no interface redesign.
 - `docs/optional/`: optional and off. Adoption creates or refreshes no `docs/project-blueprint.html`; preserve an existing one.
 - `docs/security/README.md` and `docs/old/README.md`: conventions only; merge target-specific procedures.
+- `LICENSE`: add it as `docs/FRAMEWORK-LICENSE`. It covers the framework's documents. Never replace or edit the target's own licence.
 
 Never import `docs/upstream/`, the upstream root `README.md`, upstream `.git`, remotes, pipelines, hooks, configuration, workstreams, roadmap or debt entries, approvals, model settings or runtime state. Keep source notices and invent no licensing terms. After an update, remove a framework file that the changelog lists as moved, once nothing links to it and it has no local changes.
 
@@ -133,7 +134,8 @@ Stay inside the map and the per-write guards. Inspect the full diff and all new 
 - the provenance record against the content actually adopted;
 - every link, fragment and dependency from its destination, and the entry routing;
 - the classified stale-reference scan;
-- the absence of upstream memory and upstream-only files.
+- the absence of upstream memory and upstream-only files;
+- the framework's licence notice in `docs/FRAMEWORK-LICENSE`, and the target's own licence untouched.
 
 Run the relevant static and whitespace checks; use no Markdown tables. A target without Git gets equivalent content checks, not invented Git results. A second pass with the same source and target should propose no change. This is a document check, not a guarantee of agent behavior. Add no product-script, browser or model runs only to verify documents.
 

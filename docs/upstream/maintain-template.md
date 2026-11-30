@@ -55,6 +55,7 @@ Adopters pin a tag. The tag is this repository's release receipt.
 
 Classify the exact tree, including unexpected additions:
 
+- `LICENSE`: the framework's MIT licence. Generated and adopting projects keep it as `docs/FRAMEWORK-LICENSE`.
 - `README.md`: the landing page. What the framework is, the five steps, the kickoff prompt and links. No maintainer task and no project state.
 - `AGENTS.md`, `docs/README.md`, `docs/playbooks/`: reusable rules, reference and procedures.
 - `docs/guide.md`: the human guide with the adoption prompt and glossary.
