@@ -15,6 +15,8 @@ Human reference for all of them: the repository owner, chat instructions of 2026
 7. A second look at the whole framework, with the agent's opinion as its user. The agent proposed five changes, five additions and six removals.
 8. "please apply everything you brought to the table. we are still experimenting and i don't think it's worth trying batches of small changes. it will take way too much time. after you're done, we will proceed with the next work. i think we should do something like a test sandbox project or something similar."
 
+9. After the agent offered two ways to set up the sandbox: "yes, private repo." The owner also asked whether an emailed pipeline failure was as designed; it was the failed run for record commit `0a72a5d`, described in the verification notes.
+
 ## Owner decisions
 
 - Direct execution: yes, for the first review's suggestions and for round 4. No separate plan-approval wait.
@@ -25,6 +27,13 @@ Human reference for all of them: the repository owner, chat instructions of 2026
 - Review loop: removed. The validity review found no controller or validator in the repository or its history, no recorded run, a transport that the contract's own source notes limit to manual relay, and a protocol fixed to two named tools.
 - Sub-agent toggle: removed. The repository and its history contain no literal toggle or record field. The only restriction was the delegation rule, "only when useful and permitted", with the single-agent wording around it; both were rewritten so that sub-agents are routine. The owner confirmed that this rule was the toggle meant.
 - Round 4: apply every proposal of the agent's review, in one pass and not in batches.
+- Live test: a sandbox project with its own private GitHub repository and a local copy, created by the agent. The owner runs a fresh session there as the human.
+
+## Agent choices for the sandbox
+
+- Name: `corner-bakery`, with an empty description. A product name, so that neither the folder nor the remote address tells a fresh session that it is a test. The test plan in this workspace is the only place that says so.
+- Source: the tree of `217164a`, exported without history into one initial commit, the way **Use this template** would copy a default branch.
+- The session is started by the owner, not by this session: only the human's own message can establish the working agreement there.
 
 ## Agent choices in round 4
 
