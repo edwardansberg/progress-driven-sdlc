@@ -139,6 +139,8 @@ Limits: one tool, one model, one run, on a very small goal. The owner gave plan 
 
 ### Findings for the framework
 
+The owner chose to apply all seven. They went in with candidate `b3ccad6`; none of them has been tested in a live run yet.
+
 1. Weight. Links in the playbooks worked as orders to read. "Definitions are in the reference" at the top of a playbook led to a read of the whole reference, 15,308 bytes, and the links to the examples and to the workstream conventions led to two more reads. "Read the section you need" does not happen with a tool that reads files. Proposal: split the reference into a few short files by topic, and word the links in the playbooks so that they do not invite a read.
 2. Relayed messages. The framework does not say how to treat a message that comes through another session of the same human. The session did the right thing unprompted: it took the starting session's brief as the kickoff and wrote the channel down, used relayed facts as unconfirmed, and refused a relayed merge. Proposal: say so in the rules.
 3. Approval by button. The tool lets the agent offer reply buttons. "Accept the result" was clicked by reflex, and "Accept and merge" joined two decisions. Proposal: no button for acceptance, merge, release or deletion, and never two human-only decisions in one option.

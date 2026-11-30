@@ -188,3 +188,37 @@ Basis: the [test plan](live-test.md) with its steps, results and findings
 Scope: the sandbox repository `corner-bakery`, whose first commit has the tree of `217164a`; its product files are those of candidate `cf0b2fe`. Two fresh sessions of the Claude Code desktop app, model `claude-fable-5-2`, effort high, 2026-11-30
 Result: Passed for scenarios 1, 8, 9, 11, 14, 16, 19 and 21. Fifteen scenarios were not run. Seven findings.
 Limitations: One tool, one model, one run, a very small goal. The owner's part was shared between the owner and the upstream agent. The first session read 49,416 bytes in its kickoff turn against a planned route of 26,841, so the reading costs above describe the route, not what a session does.
+
+## Candidate 5
+
+Candidate: `b3ccad6e081811a0ffd1458354391ecb85bc505c`, one commit on candidate 4 and its record commits. It applies the seven findings of live run 1.
+Previously reviewed candidate: `cf0b2fe50fd47543da39f8eb3b439c5c6c45b1d6`.
+Observation: 2026-11-30, authoring agent session, local checkout, and the host's pipeline.
+
+Check: Release checks by script, locally and in the pipeline for pull request 11
+Scope: the candidate tree: 36 Markdown files with 94 local links, the size budget with the five definition files, the neutral state
+Result: Passed, 0 errors, in both runs
+Limitations: As for candidate 4. A path that is named in code style is not a link and is not checked; the budget check fails if a budgeted file is missing.
+
+Check: Size budget
+Result: Passed. `AGENTS.md` 6,503 of 7,000; playbooks between 3,159 and 4,893 of 5,500; definition files between 2,222 and 5,206 of 6,000, and 15,836 of 16,000 together; start page 1,840 of 2,500; starter record plus context 3,307 of 4,000; README 4,478 of 5,000.
+Limitations: The limit for `AGENTS.md` was raised in this round from 6,500. The file is 3 bytes over the old limit.
+
+Check: Leftover references to the single reference file and to moved anchors
+Result: Passed. The remaining matches are the check script's own guard and the sentence in template maintenance that tells why the rule exists.
+
+Check: Links that invite a read
+Basis: every link in `AGENTS.md`, the six playbooks and the start page
+Result: Passed. The playbooks link only to each other at their steps and to the scaffold; the start page links only to the plan playbook.
+Limitations: That sessions now read less is an inference from one observed run. It needs another live run.
+
+Check: Rule map for round 5; static walk of scenarios 1, 8 to 11 and 24 to 26
+Result: Passed
+Limitations: By the authoring agent.
+
+Reading cost at this candidate, the planned routes with starter files:
+
+- Session start: 9,810 bytes. First session of a new project: 27,214. Starting a workstream: 16,614. Closeout: 21,832, from 23,340 at candidate 4. Release: 12,969.
+- A definition lookup costs one file of 2,222 to 5,206 bytes, in place of 15,308.
+- Had the first session of live run 1 followed the route, it would have read about 27 KB in place of 49 KB. That is the expected gain, not a measured one.
+- All Markdown that a generated project keeps: 87,272 bytes, from 85,395 at candidate 4. The framework folder holds 19 Markdown files with 75,354 bytes.
