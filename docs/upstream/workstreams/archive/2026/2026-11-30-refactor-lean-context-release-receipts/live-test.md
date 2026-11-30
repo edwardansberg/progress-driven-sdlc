@@ -139,7 +139,7 @@ Limits: one tool, one model, one run, on a very small goal. The owner gave plan 
 
 ### Findings for the framework
 
-The owner chose to apply all seven. They went in with candidate `b3ccad6`; none of them has been tested in a live run yet.
+The owner chose to apply all seven. They went in with candidate `b3ccad6`; none of them has been tested in a live run yet. The owner replaced a second sandbox run with the field test described at the end of this page.
 
 1. Weight. Links in the playbooks worked as orders to read. "Definitions are in the reference" at the top of a playbook led to a read of the whole reference, 15,308 bytes, and the links to the examples and to the workstream conventions led to two more reads. "Read the section you need" does not happen with a tool that reads files. Proposal: split the reference into a few short files by topic, and word the links in the playbooks so that they do not invite a read.
 2. Relayed messages. The framework does not say how to treat a message that comes through another session of the same human. The session did the right thing unprompted: it took the starting session's brief as the kickoff and wrote the channel down, used relayed facts as unconfirmed, and refused a relayed merge. Proposal: say so in the rules.
@@ -148,3 +148,58 @@ The owner chose to apply all seven. They went in with candidate `b3ccad6`; none 
 5. Release wording. The close playbook says that no tracked file repeats release state, while the rules allow dated observations and a runbook records its last verification. Proposal: forbid statements about what is live now, and allow a dated note that a release was made and verified.
 6. Reset record. Its next action named a pending merge and went stale with the merge. Proposal: the reset record names no pending merge or release.
 7. Documents after a release. Writing down the new live version and its runbook became a second pull request with its own acceptance and merge. Proposal: say where such upkeep goes: into the release plan before the release, or into the next change.
+
+## Next: a field test in a real project
+
+The owner replaced the second sandbox run with a real project: an open-source 3D model of the human body in the browser. An agent owns that project, builds it through its whole life and is at the same time the framework's tester.
+
+- Repository: `open-human-body`, public, in the owner's GitHub account, generated with **Use this template** from version 0.9.0.
+- Authority: the owner handed the agent the choice of goals within the product, acceptance, merge and release for that repository. The owner keeps spending, irrecoverable deletion, anything outside the repository, a change of purpose or licence, and the word for version 1.0.
+- Tester's notes: `docs/field-notes.md` in that repository, from the first session on. The project's context names the tester role, so that every session knows it.
+- The framework changes during the project only if a rule makes real work impossible. Everything else waits for one revision pass when the project is final.
+- The owner starts the first session there with the kickoff prompt below, so that the agreement is the owner's own message.
+
+```text
+Read AGENTS.md and follow it. This is the first session of a new project. The
+repository was generated from the Progress-Driven SDLC template at version
+0.9.0. Initialize it as docs/framework/start.md describes.
+
+The product: an open-source 3D model of the human body that runs in a web
+browser. It should be complete and explorable: skeleton, muscles, nervous
+system, vessels and organs. A user can switch layers, search for parts and
+select them, and fly the camera anywhere, also inside the nose or the ear. A
+user can move body parts and see which muscles work and which are stretched.
+A few predefined animations, such as walking and running, show the active
+muscles. An AI agent must be able to extend the app from its own documents,
+for example to add an animation, and to install and run it on any operating
+system from the repository link alone. The code is under the MIT licence. The
+body data may keep its source's licence with credit. Prefer data that asks
+for credit only, and ask me before you use share-alike data.
+
+You are the owner of this project. As a standing choice for this repository I
+hand you: choosing and ordering the goals within this product, accepting
+results, merging, releasing to this project's own public site, and changing
+this repository's own settings where a release needs it. Do not wait for plan
+approval. Work through the goals to a final release on your own. You may
+install development tools and Node.js packages from their official sources,
+download BodyParts3D data from the Database Center for Life Science, and
+install Blender from blender.org if you need it; write each source, size and
+licence into the record. Record this whole agreement in docs/context.md in my
+words.
+
+Ask me first only for: spending money, deleting anything that cannot be
+restored, any other download, anything outside this repository and its public
+site, a change of the product's purpose or licence, and the word to call a
+release version 1.0. I prefer few messages: a short briefing when a release
+is out, or when you need one of these decisions.
+
+This project is also a field test of the framework, and you are its tester.
+Write that into docs/context.md under the local adaptations, so that every
+later session knows it. Keep a file docs/field-notes.md from this first
+session on. Note there, with the date and the framework file concerned: every
+rule that blocked you or slowed you down, every question the framework left
+open, every place where you were unsure what it wanted, which framework files
+you read in the session, and what you would change. Do not edit
+docs/framework/. If a framework rule makes real work impossible, write it
+down, tell me, and use the smallest workaround.
+```

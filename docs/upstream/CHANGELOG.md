@@ -2,9 +2,9 @@
 
 Versions of the framework. An application records the version it adopted in its `docs/context.md`. Each entry says what changes for an existing project, so an update can be planned from this page.
 
-## Unreleased
+## 0.9.0
 
-Proposed as the first tagged release. Almost every path moved: read "Review before updating" and use the "Moved" map.
+The first tagged version. It is experimental: its rules ran in one small live test, the corrections from that test have not run yet, and a field test in a real project follows. Almost every path moved: read "Review before updating" and use the "Moved" map.
 
 ### For agents
 

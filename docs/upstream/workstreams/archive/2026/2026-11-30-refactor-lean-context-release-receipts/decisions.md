@@ -1,6 +1,6 @@
 # Decisions
 
-The wording and reasons behind the decision lines in the [work record](/docs/upstream/progress-agent.md). This detail left the record on 2026-11-30, when the record got a size limit.
+The wording and reasons behind the decision lines in the [work record](workstream.md). This detail left the record on 2026-11-30, when the record got a size limit.
 
 Human reference for all of them: the repository owner, chat instructions of 2026-11-30.
 
@@ -21,6 +21,9 @@ Human reference for all of them: the repository owner, chat instructions of 2026
 
 11. After the results of live run 1 and its seven findings: "All seven".
 
+12. After candidate 5, the owner asked for the second live run on a real project and not on a throwaway: an open-source 3D model of the human body, built by the agent on its own as the framework's field tester, with notes kept through the whole life of the project. The owner asked for the agent's opinion first. The terms are not settled: the licence of the body data, who gives acceptance, merge and release, and whether the framework is released before the project starts.
+13. The agent explained that open body data keeps its own licence, credit or share-alike, and the owner answered "alright, sounds good to me". The agent then asked two things: whether the owner hands it acceptance, merge and release for that project, and whether the framework is released first as version 0.9 or the project is built from the unreleased result. The owner: "yes, on both. you are explicitly an owner of this project and is free to basically do anything about it." The owner added that they stay available for a decision or an approval and prefer minimal interaction.
+
 ## Owner decisions
 
 - Direct execution: yes, for the first review's suggestions and for round 4. No separate plan-approval wait.
@@ -35,6 +38,8 @@ Human reference for all of them: the repository owner, chat instructions of 2026
 - Live test driver: the agent starts the fresh session and answers in the owner's place. Inside the sandbox only, that covers plan approval, acceptance, the merge into the sandbox's main version and a release mark. The owner can open the session and take over at any time.
 
 - Round 5: apply all seven findings of live run 1.
+- Acceptance and release: the owner accepted candidate `b3ccad6` for release as version 0.9.0, with request 13. The agent reads that yes as covering the acceptance, the merge of pull request 11 and the version tag, because its question had named those three as what a release needs. An experimental version: the corrections of round 5 have not run in a live session.
+- Field test: the second live run is a real project, an open-source 3D model of the human body. The agent owns that project and is the framework's tester in it. The owner keeps spending, irrecoverable deletion, anything outside that repository, a change of purpose or licence, and the word for version 1.0; these limits are the agent's own proposal, which the owner's yes covered. The framework changes during the project only if a rule makes real work impossible; everything else waits for one revision pass at the end.
 
 ## Agent choices in round 5
 
