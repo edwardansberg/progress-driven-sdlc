@@ -60,3 +60,22 @@ Method: `wc -c` on the files that the rules require a session to read, at the ba
 - All Markdown in the proposed release tree: 158,964 to 151,533 bytes. Total volume is nearly unchanged because the guide, scenarios and changelog are new; the gain is in what must be loaded, not in what exists.
 
 Size is not quality. Whether agents follow the shorter contract better is an inference that only use in real sessions can test.
+
+## Candidate 2
+
+Candidate: `7c3eeaef677f4acb048633a7e50c0acc97676daa`, which adds the MIT licence file and its references to `7da0710`.
+Observation: 2026-11-30, authoring agent session, local checkout.
+
+Check: Local links and fragments
+Scope: 33 Markdown files and 154 links at this candidate, this workspace included
+Result: Passed, 0 errors
+
+Check: Whitespace
+Scope: the staged licence change
+Result: Passed
+
+Check: Size budget
+Scope: root README, the only budgeted file that changed
+Result: Passed, 4,190 of 5,000 bytes
+
+The other checks above were not repeated. The change adds one file and a few sentences about keeping the licence notice, and touches nothing that those checks cover. The copyright holder's name in `LICENSE` is an agent default and awaits the owner's confirmation.

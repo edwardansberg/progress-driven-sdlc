@@ -1,9 +1,9 @@
 # Active workstream: refactor-lean-context-release-receipts
 
-State revision: candidate-1
+State revision: candidate-2
 Status: Ready for user validation
-Current gate: Owner review of candidate `7da07106ae868f48757e2a71928d1418314be41f`
-Next action: Owner reviews the candidate, chooses a licence and decides on publication. Agent then applies corrections or publishes as instructed.
+Current gate: Owner review of candidate `7c3eeaef677f4acb048633a7e50c0acc97676daa`
+Next action: Owner reviews the candidate through its draft pull request and confirms the copyright line. Agent then applies corrections.
 Workspace: /docs/workstreams/active/refactor-lean-context-release-receipts/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/refactor-lean-context-release-receipts`
 Implementation base: `1c758e00475b8358e3ccec0d37b645bfc23b2a8c` (origin/main, merge of pull request 10)
@@ -22,8 +22,9 @@ Included:
 - Optional features (review loop, Project Blueprint, visual explanations) in one optional directory, with their fields removed from starters.
 - Default agreement aligned with the practiced flow: draft pull request updates and named test environments are routine; merge and live deployment stay human-only.
 - Provider-neutral commit attribution; root-relative links in workstream records so archiving needs no link rewriting.
+- The MIT licence that the owner chose, with its notice kept in generated and adopting projects.
 
-Excluded: choosing a licence (owner decision), pushing, pull request actions, merge, neutral release packaging, tags, repository settings, rewriting the optional loop and blueprint contracts beyond link and gate fixes, and any application or tooling code.
+Excluded: marking the pull request ready, merge, neutral release packaging, tags, repository settings, rewriting the optional loop and blueprint contracts beyond link and gate fixes, and any application or tooling code.
 
 ## Decisions and authorization
 
@@ -31,10 +32,11 @@ Human reference: repository owner, chat instructions of 2026-11-30. First: revie
 
 - Direct execution: Yes, for the review's suggestions. No separate plan-approval wait.
 - Covered actions: a new branch, implementation, checks, in-scope fixes, document updates and local commits on that branch.
-- Not covered: push, pull request, merge, packaging, tags or releases, repository settings. Ask before each.
+- Publication: the owner authorized a push of this branch and a draft pull request on 2026-11-30 ("mit (with attribution), push + draft pr").
+- Not covered: marking the pull request ready, merge, packaging, tags or releases, repository settings. Ask before each.
 - Standing agreement: none is recorded for this session in [context](/docs/context.md#standing-working-agreement); the scope above is the whole grant.
-- Open decision: licence. No licence file was added. The agent recommends MIT No Attribution, because template text is copied into every generated repository and an attribution clause would follow it there. This is a practical recommendation, not legal advice; the owner chooses.
-- Open decision: publication of this branch.
+- Decision: the licence is MIT, chosen by the owner on 2026-11-30. The agent had recommended MIT No Attribution because the notice follows the template into every generated repository; the owner chose attribution. The notice therefore travels as `docs/FRAMEWORK-LICENSE`.
+- Open decision: the copyright line in `LICENSE`. As a default the agent wrote the repository owner's public GitHub name and the year 2026. The owner confirms or corrects it.
 
 Changes of default behavior that need the owner's explicit review, each described in the [changelog](/docs/upstream/CHANGELOG.md#review-before-updating):
 
@@ -68,6 +70,8 @@ Results for candidate `7da0710`, observed 2026-11-30 in the local checkout. Deta
 - Check: neutral release tree. Result: Skipped; packaging is not authorized.
 - Check: token counts. Result: Skipped; no tokenizer installed. Bytes are reported.
 
+Results for candidate `7c3eeae`, which adds the licence and its references: links Passed for 33 Markdown files and 154 links; whitespace Passed; root README 4,190 of 5,000 bytes. The other checks were not repeated and keep their scope `7da0710`; the licence change touches nothing that they cover.
+
 Verified current behavior: required reading at session start fell from 42,644 to 9,315 bytes; at workstream start from 57,148 to 15,396; at closeout from 53,453 to 21,304. Always-loaded sentences fell from 403 to 78. Total Markdown is nearly unchanged (158,964 to 151,533 bytes) because the guide, scenarios and changelog are new.
 
 Unresolved risks:
@@ -80,4 +84,4 @@ Unresolved risks:
 
 ## Human review and next gate
 
-Candidate: `7da07106ae868f48757e2a71928d1418314be41f` on `claude/refactor-lean-context-release-receipts`. The owner reviews it, with attention to the four default changes above, then decides the licence and the publication. Corrections return this work to Implementing. Acceptance, packaging, merge and the first version tag are separate later decisions.
+Candidate: `7c3eeaef677f4acb048633a7e50c0acc97676daa` on `claude/refactor-lean-context-release-receipts`. The owner confirms the copyright line and reviews the candidate, with attention to the four default changes above. Corrections return this work to Implementing. Acceptance, packaging, merge and the first version tag are separate later decisions.
