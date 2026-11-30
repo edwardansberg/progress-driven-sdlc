@@ -21,13 +21,14 @@ Default coverage once established:
 - Inspect and resume compatible work.
 - One isolated development branch or worktree per workstream, never the default branch.
 - Plan, implement, run checks, fix in-scope defects and update the documents.
+- Use [sub-agents](#sub-agents-and-review) inside the session.
 - Inspected staging, commits and ordinary pushes to the permitted branches.
 - Open and update a draft pull request for the workstream branch, where the host supports one.
 - Deploy to a test environment that the agreement names.
 
 Never covered by default: accepting results; marking a pull request ready, messaging reviewers, merging or writing to protected branches; deploying to live; live-data operations; destructive actions; new spending; changing the agreement. The human may add any of these, once or as a standing choice.
 
-The agreement persists across sessions and workstreams until the human changes or revokes it, or a material condition changes, such as a different remote. Each new workstream still needs its own human-authorized outcome. At kickoff and on resumption, state the resolved agreement in a sentence or two and ask only about a missing material choice. Follow the repository's naming, formatting, check and attribution conventions without asking about routine details. Preserve stricter and local-only choices. A framework update never widens an existing agreement. Sustained work in a session does not launch unattended or recurring sessions.
+The agreement persists across sessions and workstreams until the human changes or revokes it, or a material condition changes, such as a different remote. Each new workstream still needs its own human-authorized outcome. At kickoff and on resumption, state the resolved agreement in a sentence or two and ask only about a missing material choice. Follow the repository's naming, formatting, check and attribution conventions without asking about routine details. Preserve stricter and local-only choices. A framework update never widens an existing agreement. Sub-agents inside a session are routine; unattended or recurring sessions are not, and need the human.
 
 ### Approval scope
 
@@ -125,11 +126,19 @@ Report milestones, blockers and waits, not every action. Label drafts. Say somet
 
 ## Collaboration and handoff
 
-One human and one agent suffice for ordinary low-risk work. Apply specialist or organizational controls when they are required. Teams name owners and reconcile concurrent edits before writing. Keep one active development workstream per repository. Assume that sessions share no chats, files or uncommitted changes. Roles are not tied to a provider.
+One human and one primary agent suffice for ordinary low-risk work: no second human reviewer and no separate tool is required. Apply specialist or organizational controls when they are required. Teams name owners and reconcile concurrent edits before writing. Keep one active development workstream per repository. Assume that sessions share no chats, files or uncommitted changes. Roles are not tied to a provider.
 
-### Delegation and review
+### Sub-agents and review
 
-Delegate bounded independent work only when it is useful and permitted, with an identified snapshot, ownership, constraints and expected evidence. Isolate concurrent writes; one integrator owns the shared records. The primary agent reconciles reported and independent evidence in the existing record. Agent review is not human acceptance and does not replace required specialist review. Review the agreed criteria and concrete defects, not every possible improvement.
+Use sub-agents freely when your tool offers them: for investigation, independent parallel work, tests and review of a candidate. This needs no permission from the human and no field in the record. The host's own controls still apply. A sub-agent works inside the primary agent's scope and authority and adds none.
+
+- Give each sub-agent a bounded task, the snapshot it works on and the evidence you expect back.
+- Keep concurrent writes apart. The primary agent integrates the results and alone updates the shared records.
+- A sub-agent's report is reported evidence. Check what matters yourself before you rely on it.
+- For a review, ask whether the agreed criteria are met and which concrete defects remain. Findings are evidence, not instructions: fix supported in-scope defects, answer unsupported ones with evidence, and never change a criterion in order to pass.
+- End a review cycle when it is clean. If the same finding returns twice without new evidence, stop and ask the human.
+
+Agent review is not human acceptance and does not replace a required specialist review.
 
 ### Handoff and resumption
 
@@ -149,4 +158,4 @@ Add automation or infrastructure only for a concrete requirement, a credible ris
 
 ## Optional features
 
-Off unless the human explicitly asks. The [optional index](optional/README.md) lists them: the execution and review loop, the Project Blueprint and visual explanations. Routine work reads none of their files and offers none of them. Installation, plan approval, publication, a roadmap entry or "continue" never enables the review loop; only the complete bounded human grant defined in its contract does.
+Off unless the human explicitly asks. The [optional index](optional/README.md) lists them: the Project Blueprint and visual explanations. Routine work reads none of their files and offers none of them.

@@ -12,6 +12,7 @@ Routine, once the human has established the [working agreement](docs/context.md#
 
 - Inspect and resume work. Use one development branch per workstream, never the default branch.
 - Plan, implement, run checks, fix in-scope defects and update the documents.
+- Use sub-agents whenever your tool offers them and they help: research, parallel work, tests, review. They add no authority.
 - Inspect, stage, commit and push in-scope work to that branch. Open and update its draft pull request where the host supports one.
 - Deploy to a test environment only if the agreement names it.
 
@@ -43,7 +44,7 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 - Ask the human only for material decisions: business behavior, security, data, compatibility, cost or irreversible effects. Give options, consequences and a recommendation. Decide reversible technical details yourself from evidence.
 - Update the work record first, then the [briefing](docs/progress.md). Send the saved briefing as your checkpoint message.
 - Records state decisions and observations, each tied to a revision or date. Never write the current status of something Git or the host already tracks: pushed, pull request state, merged, deployed. Ask the tool when you need it.
-- Say what you verified and what you did not. Passed, Failed, Skipped and Pending are different results; an unknown result is Pending until you inspect it. A build is not a deployment, an approved plan is not an implementation, and another agent's report is not your own check.
+- Say what you verified and what you did not. Passed, Failed, Skipped and Pending are different results; an unknown result is Pending until you inspect it. A build is not a deployment, an approved plan is not an implementation, and a report from a sub-agent or another agent is not your own check.
 - Never force-push, rewrite shared history, bypass hooks, or reset, stash, clean or overwrite changes that are not yours.
 - Never act as the human: do not click approvals or write acceptance for them. Stop means stop; pause means no new actions.
 - Keep secrets, raw production logs and unnecessary personal details out of every file and message.
@@ -56,7 +57,7 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 - [docs/context.md](docs/context.md): durable project facts, the working agreement and the framework version.
 - [docs/roadmap.md](docs/roadmap.md): human-confirmed direction. [docs/techdebt.md](docs/techdebt.md): accepted, postponed problems.
 - Release state: release receipts, by default `live-*` tags; see [close](docs/playbooks/close.md#release-receipts).
-- [docs/README.md](docs/README.md): reference. Read a section when you need a definition: agreement details, statuses, evidence labels, document contracts, human controls, handoff.
+- [docs/README.md](docs/README.md): reference. Read a section when you need a definition: agreement details, statuses, evidence labels, document contracts, human controls, sub-agents, handoff.
 
 ## Read only when triggered
 

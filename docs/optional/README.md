@@ -5,7 +5,6 @@ Everything here is off unless the human explicitly asks for it. Routine work rea
 ## Features
 
 - [Project Blueprint](project-blueprint.md) with its [renderer template](project-blueprint-template.html): one persistent HTML page that explains the roadmap, the main components and the important flows. Create or refresh it only on an explicit request. It is a derived view and never an authority.
-- [Execution and review loop](autonomous-review-loop.md): a specification for bounded exchanges between an executing agent and a reviewing assistant. No controller is included. It stays Off without the complete bounded human grant that the contract defines, and it is written for one specific pair of tools.
 - Visual explanations: the rules below.
 
 ## Visual explanations

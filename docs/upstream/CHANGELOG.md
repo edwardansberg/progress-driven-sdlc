@@ -14,6 +14,7 @@ Proposed as the first tagged release. Paths and anchors moved; read "Review befo
 - The checkpoint message may end with a `Status now:` line that is not saved. The rest still equals the saved briefing.
 - Workstream records use root-relative links, so archiving needs no link rewriting.
 - Commit attribution is no longer tied to one tool; a project records its own policy in context.
+- Sub-agents are routine. The earlier rule allowed delegation only when it was "permitted"; that gate is gone. A sub-agent adds no authority, and its report is reported evidence.
 
 ### For humans
 
@@ -27,11 +28,12 @@ Proposed as the first tagged release. Paths and anchors moved; read "Review befo
 - Kickoff prompt: it now asks the agent to show the plan before building. The previous prompt authorized direct execution.
 - Closeout: `progress.md`, the roadmap and the archived record no longer carry "delivery pending" wording. They state the accepted candidate and the release plan.
 - Statuses: `Completed` is the normal end. `Awaiting release approval` and `Released` remain valid for existing records and for projects that keep a workstream open through deployment.
-- Starter records no longer contain `Loop control` lines. They appear only while a loop grant exists.
+- The execution and review loop is gone. Remove `Loop control` lines from records. If a project ever recorded a loop grant, close it with the human first.
 - Legacy empty anchors were removed from the README and the reference.
 
 ### Removed
 
+- The optional execution and review loop (`autonomous-review-loop.md`). It specified a controller that was never built, permitted only manual relay between two named tools, and was never run. Review by sub-agents inside one session covers the same need.
 - The source note with its tool-specific link, and the tool-specific references in the adoption guide.
 - The fictional exchange in the adoption guide; the checkpoint examples cover it.
 - The "sprint" definition and the name of the writing style. The rules themselves remain.
@@ -51,12 +53,12 @@ From `docs/README.md`:
 - `#task-request-shape`, `#normal-relay-and-project-switching`: `docs/README.md#handoff-and-resumption`.
 - `#quick-change`, `#standard-workstream`, `#high-risk-workstream`: `docs/README.md#work-classes`.
 - `#executable-work-packages`: `docs/playbooks/plan.md` and `docs/playbooks/build.md`.
-- `#optional-execution-and-review-loop`, `#run-authorization`, `#review-and-stopping-invariants`: `docs/optional/autonomous-review-loop.md`.
+- `#optional-execution-and-review-loop`, `#run-authorization`, `#review-and-stopping-invariants`: removed with the loop.
 - `#publication-and-recovery`, `#review-publication`, `#commit-attribution`: `docs/playbooks/publish.md`.
 - `#workstream-statuses-and-gates`: `docs/README.md#statuses`.
 - `#verification-and-user-validation`: `docs/README.md#check-results` and `docs/playbooks/build.md`.
 - `#checkpoint-briefing`: `docs/playbooks/checkpoint.md`.
-- `#internal-review-and-delegation`: `docs/README.md#delegation-and-review`.
+- `#internal-review-and-delegation`: `docs/README.md#sub-agents-and-review`.
 - `#durable-documentation-rules`, `#automation-threshold`: `docs/README.md#documentation-rules`.
 - `#closing-and-archiving-a-workstream`: `docs/playbooks/close.md`.
 - `#source-note`: `docs/ops/adopt-framework.md#activating-updated-guidance`.
@@ -69,7 +71,8 @@ Other paths:
 - `docs/workstreams/README.md#before-archiving`: `docs/playbooks/close.md`.
 - `docs/workstreams/README.md#archive-convention`: `docs/workstreams/README.md#layout`.
 - `docs/ops/maintain-template.md`: `docs/upstream/maintain-template.md`. Applications do not keep it.
-- `docs/ops/autonomous-review-loop.md`, `docs/ops/project-blueprint.md`, `docs/ops/project-blueprint-template.html`: `docs/optional/`.
+- `docs/ops/project-blueprint.md`, `docs/ops/project-blueprint-template.html`: `docs/optional/`.
+- `docs/ops/autonomous-review-loop.md`: removed.
 - `README.md#framework-provenance`: `docs/context.md#framework-provenance-and-local-decisions`.
 - `README.md#add-to-or-update-an-existing-project`: `docs/guide.md#adopt-or-update`.
 

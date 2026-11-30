@@ -6,7 +6,7 @@ Read for a new interactive application's first working slice, an explicitly scop
 
 Establish a usable interaction shell around one real workflow connected end to end. Include application/workspace identity, current location, consistent main navigation, relevant actions and help, truthful operational status, and recoverable error feedback. Validate that structure early; add subsequent features within it. A decorative dashboard with disconnected controls does not satisfy this milestone.
 
-Before changing an existing product, inspect its navigation, users and local constraints. Framework adoption alone does not authorize a UI migration. For an API, library or command-line tool, define appropriate commands, results and observability without inventing a frontend. The optional [Project Blueprint](../optional/project-blueprint.md) explains the project; it is separate from the application's controls and any execution controller.
+Before changing an existing product, inspect its navigation, users and local constraints. Framework adoption alone does not authorize a UI migration. For an API, library or command-line tool, define appropriate commands, results and observability without inventing a frontend. The optional [Project Blueprint](../optional/project-blueprint.md) explains the project; it is separate from the application's controls.
 
 ## Predictable access and context
 

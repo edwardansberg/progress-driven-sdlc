@@ -30,6 +30,7 @@ After you send the kickoff or adoption prompt, the agent may do these without as
 
 - Work on its own development branch, never on the main version.
 - Plan, build, check, fix and update the project documents.
+- Use helper agents of its own for research, parallel work and review. They get no extra permissions.
 - Save its work (commit), upload it to that branch (push) and keep a draft pull request up to date.
 
 The agent always asks you first before it would:

@@ -90,7 +90,7 @@ Create missing files, or update existing ones compatibly, from these sources:
 - `docs/security/README.md` and `docs/old/README.md`: conventions only; merge target-specific procedures.
 - `LICENSE`: add it as `docs/FRAMEWORK-LICENSE`. It covers the framework's documents. Never replace or edit the target's own licence.
 
-Never import `docs/upstream/`, the upstream root `README.md`, upstream `.git`, remotes, pipelines, hooks, configuration, workstreams, roadmap or debt entries, approvals, model settings or runtime state. Keep source notices and invent no licensing terms. After an update, remove a framework file that the changelog lists as moved, once nothing links to it and it has no local changes.
+Never import `docs/upstream/`, the upstream root `README.md`, upstream `.git`, remotes, pipelines, hooks, configuration, workstreams, roadmap or debt entries, approvals, model settings or runtime state. Keep source notices and invent no licensing terms. After an update, remove a framework file that the changelog lists as moved or removed, once nothing links to it and it has no local changes.
 
 ### Live files
 
@@ -143,7 +143,7 @@ Report actual results and limits. A rollback reverses only adoption changes, aft
 
 ## 6. Hand back and activate
 
-Bring the record up to date, then save and send the [checkpoint](../playbooks/checkpoint.md): the result, preserved work and conflicts, checks and limits, and the next owner and action. A blocked migration names the specific missing decision. A reviewable candidate waits for human validation; it is not accepted. Adoption alone grants no merge, deployment, unrelated follow-up or loop activation. Keep an unrelated workstream's gate and report the adoption separately.
+Bring the record up to date, then save and send the [checkpoint](../playbooks/checkpoint.md): the result, preserved work and conflicts, checks and limits, and the next owner and action. A blocked migration names the specific missing decision. A reviewable candidate waits for human validation; it is not accepted. Adoption alone grants no merge, deployment or unrelated follow-up. Keep an unrelated workstream's gate and report the adoption separately.
 
 ### Activating updated guidance
 
@@ -165,7 +165,7 @@ Verify that you can access the candidate; separate reports from your own checks.
 Reconcile the actual state before continuing compatible work under existing
 authority; do not ask again for covered routine actions. A new outcome needs
 human direction. State missing evidence and preserve pending operations.
-This packet grants no implementation, acceptance, release or loop authority.
+This packet grants no implementation, acceptance or release authority.
 ```
 
 A local path is not another session's access. Supply a complete sanitized packet when the remote lacks the candidate. Adoption does not synchronize chats or configure other sessions.

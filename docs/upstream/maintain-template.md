@@ -64,7 +64,7 @@ Classify the exact tree, including unexpected additions:
 - `docs/roadmap.md`, `docs/techdebt.md`: neutral structures without upstream commitments.
 - `docs/workstreams/`: scaffold, conventions and archive index only. No active or archived bundle.
 - `docs/ops/`: runbook index, adoption guide, application experience and fictional checkpoint examples. No project-specific deployment facts.
-- `docs/optional/`: optional index, Project Blueprint contract with its neutral renderer template, and the loop specification. No generated `docs/project-blueprint.html`.
+- `docs/optional/`: optional index and the Project Blueprint contract with its neutral renderer template. No generated `docs/project-blueprint.html`.
 - `docs/security/`, `docs/old/`: reusable guidance only.
 - `docs/upstream/`: this procedure, the scenarios and the changelog.
 
