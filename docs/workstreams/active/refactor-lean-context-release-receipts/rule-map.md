@@ -16,13 +16,13 @@ Where each part of the base (`1c758e0`) went in the candidate (`7da0710`). The a
 - Work Classes: reference "Work classes"; the quick-change path is also in `AGENTS.md`.
 - Executable work packages: planning rules in the plan playbook, execution rules in the build playbook, the stretch rule in `AGENTS.md`.
 - Approval Scope, Standing working agreement: reference, same headings; summary in `AGENTS.md`.
-- Optional Execution and Review Loop: reference "Optional features"; gate text in the loop contract.
+- Optional Execution and Review Loop: removed at `773b3e9`, with its contract. Its review rules that apply without a controller moved to reference "Sub-agents and review".
 - Publication and recovery, Commit Attribution: publish playbook.
 - Workstream Statuses and Gates: reference "Statuses".
 - Verification and User Validation: reference "Check results"; build playbook steps 3 to 5.
 - Checkpoint briefing: checkpoint playbook.
 - Live Document Contracts: reference, same heading.
-- Internal Review and Delegation: reference "Delegation and review".
+- Internal Review and Delegation: reference "Sub-agents and review", without the permission gate.
 - Durable Documentation Rules, Automation Threshold: reference "Documentation rules".
 - Closing and Archiving a Workstream: close playbook.
 - Source Note: adoption guide, "Activating updated guidance".
@@ -61,6 +61,8 @@ The comparison found these missing; each was added before the candidate:
 
 ## Removed
 
+- The execution and review loop, at `773b3e9`: the 26 KB contract, its gate sentences and its record fields. Kept from it: review against fixed criteria, findings are evidence and not instructions, never change a criterion to pass, stop when a finding repeats without new evidence, review is not acceptance.
+- The condition "only when useful and permitted" on delegation, at `773b3e9`. Sub-agents are routine; the integrity rules remain.
 - "Reuse versioned context only while it remains available and unchanged": no session-level effect that the reconcile step does not already give.
 - The "sprint" definition: the word is no longer used.
 - The name of the writing style: the rules remain in "Communication".

@@ -79,3 +79,41 @@ Scope: root README, the only budgeted file that changed
 Result: Passed, 4,190 of 5,000 bytes
 
 The other checks above were not repeated. The change adds one file and a few sentences about keeping the licence notice, and touches nothing that those checks cover. At this observation the copyright holder's name in `LICENSE` was an agent default; the owner confirmed it later on 2026-11-30.
+
+## Candidate 3
+
+Candidate: `773b3e945a02d31ee42c82246d606918955a9a5a`, which removes the execution and review loop and the permission gate on delegation.
+Observation: 2026-11-30, authoring agent session, local checkout.
+
+Check: Validity review of the loop contract
+Basis: the contract at `7c3eeae` and the complete repository history
+Scope: all commits reachable from any branch
+Result: Not operable. The history holds no controller, validator or console, only Markdown, one HTML template and link-check helpers. No record shows the loop enabled, paused or run. The contract's own source notes allow manual relay only, and its message protocol names two specific tools.
+Limitations: History search by pattern. A run that was never recorded in the repository would not appear.
+
+Check: Search for a sub-agent toggle
+Basis: the owner's description of a toggle that is off by default
+Scope: the current tree and all history, for toggle-like fields and for delegation wording
+Result: No literal toggle or record field exists. The restriction was the delegation rule, "only when useful and permitted". An older record's loop line listed "delegation" among the things not granted.
+Limitations: Covers this repository only, not downstream projects or tool settings.
+
+Check: Local links and fragments
+Scope: 32 Markdown files and 142 links at this candidate
+Result: Passed, 0 errors
+
+Check: Leftover wording for loop, controller and delegation
+Scope: maintained files outside the changelog and this workspace
+Result: Passed. One intended match remains in scenario 17.
+
+Check: Whitespace
+Result: Passed
+
+Check: Size budget
+Result: Passed. `AGENTS.md` 6,247 of 6,500; reference 15,904 of 16,000; other budgeted files unchanged.
+
+Check: Scenario walk, static
+Scope: scenario 14 as revised and the new scenario 17
+Result: Passed
+Limitations: As before, a static walk by the authoring agent.
+
+Reading cost at this candidate: session start 9,473 bytes; workstream start 15,554; closeout 21,462. All Markdown in the proposed release tree: 127,768 bytes, from 158,964 at the base.
