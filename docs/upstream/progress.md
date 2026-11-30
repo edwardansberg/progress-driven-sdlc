@@ -1,0 +1,3 @@
+Everything from my review is applied, and the result is ready for your review. The framework's own text now lives in one folder, `docs/framework/`, a new project starts from a one-page guide, and this repository's own work record moved to `docs/upstream/`, so the starter files stay clean and the packaging step is gone. The checks passed, and for the first time the code host ran them as well; no live session has tried the new rules yet, which is what your sandbox project would do. Please review the result, above all the two choices I made without your answer: the Project Blueprint is removed and a pipeline is added, each as its own commit that can be undone alone.
+
+Source: [work record](/docs/upstream/progress-agent.md), candidate-4.
