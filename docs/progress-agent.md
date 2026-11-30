@@ -1,9 +1,9 @@
 # Active workstream: refactor-lean-context-release-receipts
 
-State revision: candidate-2
+State revision: candidate-2.1
 Status: Ready for user validation
 Current gate: Owner review of candidate `7c3eeaef677f4acb048633a7e50c0acc97676daa`
-Next action: Owner reviews the candidate through its draft pull request and confirms the copyright line. Agent then applies corrections.
+Next action: Owner reviews the candidate through its draft pull request, then accepts it or describes corrections. Agent then applies corrections.
 Workspace: /docs/workstreams/active/refactor-lean-context-release-receipts/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/refactor-lean-context-release-receipts`
 Implementation base: `1c758e00475b8358e3ccec0d37b645bfc23b2a8c` (origin/main, merge of pull request 10)
@@ -36,7 +36,7 @@ Human reference: repository owner, chat instructions of 2026-11-30. First: revie
 - Not covered: marking the pull request ready, merge, packaging, tags or releases, repository settings. Ask before each.
 - Standing agreement: none is recorded for this session in [context](/docs/context.md#standing-working-agreement); the scope above is the whole grant.
 - Decision: the licence is MIT, chosen by the owner on 2026-11-30. The agent had recommended MIT No Attribution because the notice follows the template into every generated repository; the owner chose attribution. The notice therefore travels as `docs/FRAMEWORK-LICENSE`.
-- Open decision: the copyright line in `LICENSE`. As a default the agent wrote the repository owner's public GitHub name and the year 2026. The owner confirms or corrects it.
+- Decision: the copyright line in `LICENSE` keeps the repository owner's public GitHub name and the year 2026. The agent wrote it as a default; the owner confirmed it on 2026-11-30 ("Yes, keep it").
 
 Changes of default behavior that need the owner's explicit review, each described in the [changelog](/docs/upstream/CHANGELOG.md#review-before-updating):
 
@@ -84,4 +84,4 @@ Unresolved risks:
 
 ## Human review and next gate
 
-Candidate: `7c3eeaef677f4acb048633a7e50c0acc97676daa` on `claude/refactor-lean-context-release-receipts`. The owner confirms the copyright line and reviews the candidate, with attention to the four default changes above. Corrections return this work to Implementing. Acceptance, packaging, merge and the first version tag are separate later decisions.
+Candidate: `7c3eeaef677f4acb048633a7e50c0acc97676daa` on `claude/refactor-lean-context-release-receipts`. The owner reviews the candidate, with attention to the four default changes above. No decision is open. Corrections return this work to Implementing. Acceptance, packaging, merge and the first version tag are separate later decisions.

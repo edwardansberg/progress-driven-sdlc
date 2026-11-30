@@ -78,4 +78,4 @@ Check: Size budget
 Scope: root README, the only budgeted file that changed
 Result: Passed, 4,190 of 5,000 bytes
 
-The other checks above were not repeated. The change adds one file and a few sentences about keeping the licence notice, and touches nothing that those checks cover. The copyright holder's name in `LICENSE` is an agent default and awaits the owner's confirmation.
+The other checks above were not repeated. The change adds one file and a few sentences about keeping the licence notice, and touches nothing that those checks cover. At this observation the copyright holder's name in `LICENSE` was an agent default; the owner confirmed it later on 2026-11-30.
