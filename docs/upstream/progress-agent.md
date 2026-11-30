@@ -1,22 +1,56 @@
-# Project work record
+# Active workstream: chore-field-test-0-9
 
-State revision: close-1
-Status: No active workstream
-Current gate: None
-Next action: The owner names the next goal. Its planned source is the field test of version 0.9.0 in the repository `open-human-body`: the field notes kept there are the basis of the next revision.
+State revision: build-1
+Status: Implementing
+Current gate: None. The owner asked for the field test and for control from this session.
+Next action: Agent: after each turn of a project session, inspect the project repository, add to the field notes, and let the session continue or start a fresh one. Owner: nothing, unless a reserved decision comes up.
+Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
+Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
+Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
+Snapshot observation: 2026-11-30, agent session (Claude). Working tree clean at the base. Local `main` is stale and untouched, as is a second worktree outside this checkout.
 
-## Last outcome
+## Goal and scope
 
-Workstream: `refactor-lean-context-release-receipts`, Completed on 2026-11-30.
-Outcome: one framework folder with six playbooks and five definition files; `AGENTS.md` as the routine contract; the records-and-status rule with release receipts; a start page; plain-word briefings; size limits; a check script with a pipeline; the MIT licence. One live test in a sandbox project, with its seven findings applied.
-Accepted candidate: `b3ccad6e081811a0ffd1458354391ecb85bc505c`, accepted by the owner on 2026-11-30 for release as version 0.9.0.
-Archive: [workstream record](/docs/upstream/workstreams/archive/2026/2026-11-30-refactor-lean-context-release-receipts/workstream.md), with its decisions, verification, rule map and live-test results.
-Release plan: version 0.9.0 on the default branch, released by the agent on the owner's word. Afterwards the pipeline on the default branch, and a project generated from the template.
+Find out how the framework holds up over the whole life of a real project, and collect what to change. The project is `open-human-body`: an open-source 3D model of the human body in the browser, generated from the template at version 0.9.0, with its local copy in a folder of that name next to this checkout. Project sessions build it. This session is the tester and controls the flow.
 
-## Scope and authority
+Included:
 
-No workstream is active. No standing agreement is recorded for the upstream project: each goal, each merge and each version tag needs the owner's word. The archive grants no authority.
+- Starting and following the project's sessions, and inspecting its repository after each of their turns.
+- The tester's field notes in this workspace, and a report for the owner when the project is final.
+- A change to the framework during the project only if a rule makes real work impossible.
 
-## Resumption
+Excluded: building the product in this repository; a wholesale revision of the framework before the project is final; merge and version tags here without the owner's word.
 
-Inspect the repository first. Ask Git and the host what is merged and which versions exist: `gh pr list --state all` and `git tag --list "v*"`. Required check before any result goes to review: `python docs/upstream/check.py`.
+## Decisions and authorization
+
+Human reference: repository owner, chat instructions of 2026-11-30.
+
+- The field test replaces the second sandbox run: "you will be going through the entire lifespan of the it project", "keep your notes and findings throughout the whole sdlc of this project".
+- Control stays in this session: "are you sure you can't do it yourself and control the flow from this session ... i am just afraid of you losing a context."
+- In the project the agent is the owner: "you are explicitly an owner of this project and is free to basically do anything about it." The project's agreement is in its own context file. The owner keeps: spending, irrecoverable deletion, downloads beyond the named ones, anything outside that repository, a change of purpose or licence, and the word for version 1.0.
+- Framework changes: "feel free to make necessary adjustments to the framework itself if you face any really blocking issues"; otherwise one revision pass at the end.
+- Direct execution and few messages: "i will be here anytime you want a decision or approval, but i prefer that our interaction would be minimal".
+- Standing agreement for this repository: none is recorded. The agent publishes this branch and a draft pull request as it did for the last workstream, and told the owner so. Merge and version tags need the owner's word.
+
+## Acceptance criteria and plan
+
+Human-facing scope: when the project reaches its final release, the owner gets a report: what worked, what blocked, and what to change in the framework, each with its evidence.
+
+- [ ] Start: the project's first session, with the owner's kickoff relayed by this session.
+- [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
+- [ ] Blockers: change in the framework only what stops the work; record everything else.
+- [ ] The report, and a proposal for the next revision.
+
+Agent execution: the tester's notes are the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md). The project agent keeps its own in the project, `docs/field-notes.md`. After a lost context, this record and those notes are the memory: read both, then look at the project repository and at the linked sessions. A project session that grows long is replaced by a fresh one, which resumes from the project's records; that is part of the test.
+
+## Evidence and unresolved risks
+
+Nothing is observed yet beyond the setup, which the field notes describe.
+
+- The project session learns that another session relays the owner's kickoff. It may rightly ask the owner to confirm what the kickoff hands over.
+- This session knows the framework's history; the project sessions do not. The two views are recorded apart.
+- One tool and one model again.
+
+## Human review and next gate
+
+No review is due until the project's first release or a reserved decision. The briefing then names it.
