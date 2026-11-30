@@ -14,7 +14,7 @@ Snapshot observation: 2026-11-30, agent session (Claude). Working tree clean at 
 Make the framework lighter to load, easier to navigate and free of the stale-status race at merge and deployment, without losing what works: the standing agreement, long autonomous work stretches, detail-first records and the short decision briefing.
 
 - Rounds 1 to 3, candidates `7da0710`, `7c3eeae` and `773b3e9`: the records-and-status rule with release receipts; `AGENTS.md` as the routine contract with a reference and five playbooks; a landing-page README and a human guide; the MIT licence; removal of the review loop; sub-agents as a routine capability.
-- Round 4, everything from the agent's review of 2026-11-30: one folder for the framework's own text; a one-page start for new projects; the upstream project's record under `docs/upstream/`; size limits for the record and context; proportional checkpoints; plain words and the human's language; a review path and a rollback target; a rule for lost context; a maintained check script with a pipeline; removal of duplicate lists, the handoff packet, the open-through-release variation, `docs/old/`, the default-path application experience page and the Project Blueprint.
+- Round 4, everything from the agent's review of 2026-11-30: one folder for the framework's own text; a one-page start for new projects; the upstream project's record under `docs/upstream/`; size limits for the record and context; proportional checkpoints; plain words; a review path and a rollback target; a rule for lost context; a check script with a pipeline; and the removals that the changelog lists.
 
 Excluded: marking the pull request ready, merge, tags, repository settings and application code.
 

@@ -171,3 +171,12 @@ Reading cost at this candidate, `wc -c`, with starter state files:
 - All Markdown that a generated project keeps: 85,395 bytes. All Markdown in the tree without the upstream project's record and workspace: 117,202, from 127,768 at candidate 3 and 158,964 at the base.
 
 Routine reading grew by three to nine percent against candidate 3. The rules for proportional checkpoints, plain words, the first slice and the review path added about 2,900 bytes across `AGENTS.md` and the five playbooks.
+
+### Record commit after candidate 4
+
+Check: Release checks by script on the record commit `0a72a5d`
+Scope: the tree of `0a72a5d`, which changes only the upstream record, the briefing and this file
+Result: Failed. The work record was 6,063 bytes, 63 over its own limit of 6,000. Nothing else failed.
+Cause: the agent's publish command tested the exit status of an output filter, not of the check, so the commit and the push went ahead after the failure.
+Correction: the following commit shortens the record's scope paragraph. The detail it dropped is in the changelog. The publish command now stops on the check's own exit status.
+Limitations: The candidate `cf0b2fe` is not affected; its checks are recorded above.
