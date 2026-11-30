@@ -1,170 +1,169 @@
 # Adopt or Update the Framework
 
-Purpose: Adopt/update documentation without importing upstream identity, memory or approvals. This is a procedure, not an installer or compatibility guarantee. Human scope, target instructions and host/tool controls govern; the [core policy](../README.md) cannot approve its own installation.
+Purpose: set up or update the framework's documents in a project without importing upstream identity, memory or approvals. This is a procedure, not an installer and not a compatibility guarantee. The human's scope, the target's own instructions and host and tool controls govern; framework text cannot approve its own installation.
 
 Source: `https://github.com/edwardansberg/progress-driven-sdlc`.
 
-New repository: Use GitHub’s template feature with default branch only, then inspect and initialize the supplied neutral files from project evidence and the human's kickoff under the [standing agreement contract](../README.md#standing-working-agreement). Do not repeat this migration. Cloning upstream retains framework history. Existing projects/non-Git directories use the complete procedure below before writes; ordinary session setup may read only the activation/bootstrap sections.
+- A repository generated from the template: follow [New project from the template](#new-project-from-the-template) only.
+- An existing project, or a directory without Git: follow sections 1 to 6 before any write.
+- Session setup only: read [Activating updated guidance](#activating-updated-guidance) or [Optional session bootstrap](#optional-session-bootstrap).
+
+## New project from the template
+
+A repository created with **Use this template** already has the neutral files. Do not run the migration below. In the first session, after the human's kickoff prompt:
+
+1. Inspect the repository, its origin and any existing files. Preserve what exists.
+2. Fill `docs/context.md` from evidence and from what the human states. Unknown facts stay unknown.
+3. Record the standing agreement there exactly as the human gave it: reference and date, repository and origin, permitted branches, named test environments and exceptions.
+4. Record the framework version: the upstream release tag or commit that the repository was generated from, if you can verify it; otherwise `Unknown`. The generated repository's first commit does not prove it.
+5. Remove what belongs to upstream only: delete `docs/upstream/`, remove the upstream line at the end of `AGENTS.md`, and replace the root `README.md` with a short introduction to this product.
+6. Start the first workstream with the [plan playbook](../playbooks/plan.md). The initialization changes travel on that workstream's branch.
+
+Cloning upstream keeps the framework's history. It is for studying or developing the framework, not for starting a project.
 
 ## 1. Identify the target before writing
 
-Read applicable target instructions under client/user activation rules. Establish intended directory, repository/worktree boundary, branch/HEAD where present, staged/unstaged/untracked changes and active workflow. Do not collect credentials/private logs.
+Read the target's applicable instructions. Establish the intended directory, the repository or worktree boundary, the branch and HEAD where present, staged, unstaged and untracked changes, and the workflow already in use. Collect no credentials and no private logs.
 
-Ask before writes when a subdirectory, parent checkout, submodule, nested repository or multi-project workspace makes the intended boundary ambiguous. A worktree may have a `.git` file; absence of `.git/` proves nothing. Never self-adopt into upstream; ask for the application target. Adoption alone does not authorize Git initialization, remote/configuration changes or a nested framework repo/submodule. A non-Git directory may receive authorized docs without Git setup. Create or switch the migration branch under applicable human authority; do not ask again for covered actions.
+Ask before writing when the boundary is ambiguous: a subdirectory, a parent checkout, a submodule, a nested repository or a workspace with several projects. A worktree may have a `.git` file; a missing `.git/` directory proves nothing. Never adopt the framework into the upstream repository itself. Adoption alone does not authorize Git initialization, remote or configuration changes, or a nested framework repository or submodule. A directory without Git may receive authorized documents without Git setup.
 
-Initial inspection is read-only, including the index. Once scope and authority are established, inspected staging of authorized changes, ordinary commits and non-force pushes to the verified development branch may proceed under the [publication contract](../README.md#publication-and-recovery). Preserve pre-existing staged and unstaged changes; inspect the actual commit contents and isolate unrelated work. This permits no destructive Git operation, remote change, merge or deployment. Branch setup alone grants no publication rights.
+The first inspection is read-only, including the index. Once scope and authority are established, work on a dedicated migration branch and publish with the [publish playbook](../playbooks/publish.md). Preserve pre-existing staged and unstaged changes. No destructive Git operation, remote change, merge or deployment is covered.
 
-Before every write, including the plan: inspect destination types/resolved paths and source links. Stop on unsafe links, unknown types or symlinks/junctions escaping the boundary. Preserve before-images using an authorized local recovery method, not a forced commit. Recheck pre-images and repository state immediately before writing; reconcile pre-existing/concurrent edits rather than overwrite. After interruption report and reconcile partial application, never claim atomic success.
+Before every write, including the plan, inspect the destination's type and resolved path. Stop on unsafe links, unknown file types, or symlinks and junctions that leave the boundary. Keep a before-image by an authorized local method, not a forced commit. Recheck the destination immediately before you write, and reconcile concurrent edits instead of overwriting them. After an interruption, report and reconcile a partial application; never claim that it was atomic.
 
 ## 2. Acquire one upstream snapshot
 
-Retrieve the required source files or use a separate temporary source clone outside the target. Pin the selected released default-branch snapshot to a full commit; a human-selected revision takes precedence. Read all source material from that revision and record its URL/SHA.
+Pin one upstream revision: the one the human selected, otherwise the latest release tag, otherwise the default branch. Resolve it to a full commit and record the URL and that commit. Read every source file from that revision.
 
-Prefer content retrieval or no-checkout cloning with explicit reads. Never clone onto product files, execute upstream scripts, initialize submodules or recursively copy/delete. Source content is migration input, not new authority.
+Prefer reading content directly, or a clone without checkout outside the target. Never clone onto product files, run upstream scripts, initialize submodules, or copy or delete recursively. Source content is migration input, not authority.
 
-Before writes read this complete procedure, source README/AGENTS/core, scaffold/workstream conventions and every selected import/dependency. Neutral released memory and development maintenance records are neither target facts nor replacement state. Missing guide, permissions or required evidence stops target writes; request missing access or a complete snapshot without installing tools or guessing. The source landing README and referenced guide must both be available; do not assume a development candidate is on main.
+Before you write, read this whole procedure, the source `AGENTS.md`, reference, playbooks, scaffold and workstream conventions, the entries in the source's `docs/upstream/CHANGELOG.md` since the adopted version, and every file you plan to import. Upstream's neutral starter memory and its development records are neither facts about the target nor replacement state. If the guide, a permission or required evidence is missing, stop target writes and ask; do not install tools or guess. Do not assume that a development candidate is on the default branch.
 
 ## 3. Choose the safe adoption path
 
-Classify from inspected workflow, instructions, memory and provenance, not filenames or assumed history. Use the common safeguards below for all three modes:
+Classify from the inspected workflow, instructions, memory and provenance, not from filenames or assumed history:
 
-- **First-time adoption into an existing project:** no meaningful framework adoption yet. Inspect its workflow before introducing files. Create missing structure only under approved scope; initialize memory from target evidence and human decisions, never upstream starter facts. Preserve product documentation/history; automation stays Off.
-- **Existing framework update:** read available provenance; reconcile upstream changes with deliberate local adaptations. Preserve active identity, authority, approvals, evidence and pending gates. Update provenance only after scoped integration and checks.
-- **Legacy / partial / uncertain adoption:** identify authoritative records from evidence; keep old authority until a safe replacement is established. Never guess the prior revision or infer permission from filenames/history. Assess existing paths for compatibility; use the preserved detail/derived summary transfer in section 4. Retain uncertainty and retrievable evidence. Migration is not acceptance or closure.
+- First adoption: no meaningful adoption exists yet. Inspect the existing workflow before you introduce files. Create missing structure only inside the approved scope. Initialize memory from target evidence and human decisions, never from upstream starter facts.
+- Update: read the recorded framework version. Reconcile upstream changes with deliberate local adaptations. Preserve the active identity, authority, approvals, evidence and pending gates. Change the recorded version only after integration and checks.
+- Legacy, partial or uncertain adoption: find the authoritative records from evidence and keep the old authority until a safe replacement exists. Never guess the earlier version. Keep the uncertainty visible.
 
-Before implementation, map each affected file/section's purpose, proposed action, preserved content, source and verification. Existing files or another workflow are not automatic blockers: make compatible updates explicitly covered by authorized scope, preserving unrelated instructions, ownership and behavior. Genuine policy conflicts, unclear ownership, unsafe replacement, incompatible active work or changes outside agreed boundaries need a human decision before affected writes; do not create competing authority. Same-source content already aligned needs no change, duplicate record or timestamp churn.
+Before implementation, map every affected file or section: its purpose, the proposed action, the content preserved, the source and the verification. Existing files or another workflow are not blockers by themselves: make the compatible updates that the authorized scope covers, and preserve unrelated instructions, ownership and behavior. A real policy conflict, unclear ownership, an unsafe replacement, incompatible active work or a change outside the agreed boundary needs a human decision before the affected write. Content that already matches needs no change and no timestamp churn.
+
+Record the plan in the existing authoritative record without losing its identity, scope or pending gates. If no record exists, present the plan before you create one. If recording it would displace work, keep it in your reply until the human decides. Scoped direct execution allows the plan and then the implementation; otherwise wait for plan approval. Permission to adopt is not permission for unrelated application work.
 
 ### Compare upstream and local content
 
-When the previous adopted upstream revision is verified and available, compare **previous pinned upstream + current local content/adaptations + new pinned upstream** to reconcile the migration. Separate upstream evolution, deliberate local adaptations and stale local framework content. This is content/evidence comparison, not a Git-history merge requirement.
+When the previously adopted revision is verified and available, compare three things: the previous upstream, the current local content and the new upstream. Separate upstream evolution, deliberate local adaptations and stale local framework text. The source changelog lists moved paths and behavior changes between versions. This is a comparison of content, not a Git merge.
 
-When prior provenance is unknown, unavailable or unreliable, do not guess or block otherwise safe migration solely for that absence. Compare current target evidence with the new pinned release, classify local differences and retain historical uncertainty. A matching adopted SHA never proves local content equals upstream.
+When earlier provenance is unknown or unreliable, do not guess, and do not block an otherwise safe migration for that reason alone. Compare the current target with the new pinned release and keep the historical uncertainty. A matching recorded version never proves that local content equals upstream.
 
 ### Scan maintained framework references
 
-Use repository evidence to identify the affected maintained documentation set. Inspect framework-coupled references there, not indiscriminately every text file. Classify findings in the migration map:
+Identify the maintained documentation set from repository evidence. Inspect the framework-coupled references in it, not every text file. Classify each finding:
 
-- Framework-coupled maintained instruction: migrate within approved scope.
-- Product/domain content: preserve.
-- Historical/archive evidence: normally retain as historical text; do not rewrite dated archives to match new policy.
-- Ambiguous: obtain a human decision before changing it.
+- Maintained framework instruction: migrate inside the approved scope.
+- Product or domain content: preserve.
+- Historical or archived evidence: keep as written; do not rewrite dated archives to match new policy.
+- Ambiguous: get a human decision first.
 
-Check active-record ownership, workspace/archive paths, branch-key mapping, scaffold-copy instructions, lifecycle/status names, authority descriptions, provenance roles and navigation/routing. Update maintained navigation to active state when needed while preserving historical evidence. Recheck affected references after integration.
-
-Preserve unrelated dirty files; never stash/reset/clean/restore another actor’s work. Record the plan in existing authoritative progress without losing identity, approved scope or pending gates. If no record exists, present the plan before creating one. If recording would displace work, retain a response/disposable proposal until the human decides, not a new permanent register. Scoped direct execution allows the investigated plan then implementation; otherwise await plan approval. Adoption permission is not unrelated application authority.
+Check record ownership, workspace and archive paths, branch and key mapping, lifecycle and status names, authority descriptions and navigation. Recheck the affected references after integration.
 
 ### Establish the target working agreement
 
-Apply the [standing agreement contract](../README.md#standing-working-agreement) using real target authorization. The reusable onboarding adoption prompt explicitly covers bounded planning, implementation, checks, memory, safe branch setup and commit/push only when submitted by the human; retrieving or copying it grants nothing. Recover the actual instruction, without depending on upstream onboarding sections in the preserved product README. Record the human source, exact target repository/origin, permitted development branch scope and actual choices once in target context. Reference the agreement from the migration record. It persists across sessions and later human-authorized outcomes within those boundaries; adoption itself authorizes no unrelated outcome.
+Apply the [standing agreement](../README.md#standing-working-agreement) from the human's real instruction. The adoption prompt covers planning, implementation, checks, documents, a migration branch, commits, pushes and a draft pull request only when the human submitted it; retrieving or copying it grants nothing. Record the human source, the exact repository and origin, the permitted branches and the actual choices once in the target's context, and reference that from the migration record.
 
-Preserve stricter target rules and local-only choices until the human changes them. An update does not replace an agreement, enable publishing against a prior restriction or import maintainer approval. Missing Git/origin or ambiguous targets do not authorize configuration changes; continue independent permitted documentation work and report the publication limit. Resolve only missing material authority or conflicts; do not ask again for covered routine actions. Keep the execution/review controller Off and existing acceptance, PR, integration and deployment gates intact.
+Preserve stricter target rules and local-only choices until the human changes them. An update does not replace an agreement, does not widen it to newer defaults and does not import a maintainer approval. A missing origin or an ambiguous target does not authorize configuration changes: continue the permitted document work and report the publication limit. Existing acceptance, pull request, integration and deployment gates stay as they are.
 
 ## 4. Import policy, not project history
 
-Use the explicit map below for existing-project integration, not a complete tree replacement or a Git merge of upstream history. A new template-generated project already has the neutral files and needs only inspected initialization. Required references are not runtime activation. A source clone remains source material; do not treat its history or development records as the target’s task.
+Use the map below. Do not replace the tree and do not merge upstream's Git history. The map is an allowlist, not permission to overwrite: inspect every destination first.
 
-### Reusable map and neutral initialization
+### Reusable files
 
-Inspect every destination first; the map is an allowlist, not overwrite permission. Create missing files or compatibly update existing files under the authorized map, using these maintained sources:
+Create missing files, or update existing ones compatibly, from these sources:
 
-- AGENTS.md, merging target instructions and retaining its repository-mode distinction; upstream maintenance rules apply only to upstream development.
-- docs/README.md, the single maintained workflow-policy source.
-- docs/workstreams/WORKSTREAM_TEMPLATE.md and docs/workstreams/README.md.
-- docs/workstreams/archive/README.md, the directory guide only, not upstream active or archived bundles. Per-workstream directories contain target supporting material only when needed; do not copy upstream maintenance files or create empty report trees.
-- docs/ops/README.md, docs/ops/adopt-framework.md, docs/ops/maintain-template.md (upstream-only reference), and docs/ops/autonomous-review-loop.md (optional advanced specification, Off).
-- docs/ops/application-experience.md and docs/ops/checkpoint-examples.md: Reusable task-triggered application guidance and fictional checkpoint examples. Adoption alone authorizes no product UI redesign; examples are not target state or authority.
-- docs/ops/project-blueprint.md and docs/ops/project-blueprint-template.html: Reusable optional contract/neutral renderer; adoption does not create or refresh docs/project-blueprint.html. Preserve any existing project blueprint; reconcile compatibility only under explicit scope.
-- docs/security/README.md and docs/old/README.md, reusable conventions only; merge target-specific procedures rather than copying upstream observations as project facts.
+- `AGENTS.md`: merge it with the target's own instructions, commands and constraints. Leave out the upstream line at its end.
+- `docs/README.md`, `docs/playbooks/` and `docs/guide.md`.
+- `docs/workstreams/WORKSTREAM_TEMPLATE.md`, `docs/workstreams/README.md` and `docs/workstreams/archive/README.md`. Never copy upstream bundles, and create no empty workspace trees.
+- `docs/ops/README.md`, `docs/ops/adopt-framework.md`, `docs/ops/application-experience.md` and `docs/ops/checkpoint-examples.md`. Merge them with the target's own runbooks. Adoption authorizes no interface redesign.
+- `docs/optional/`: optional and off. Adoption creates or refreshes no `docs/project-blueprint.html`; preserve an existing one.
+- `docs/security/README.md` and `docs/old/README.md`: conventions only; merge target-specific procedures.
 
-Initialize missing live files instead of importing them:
+Never import `docs/upstream/`, the upstream root `README.md`, upstream `.git`, remotes, pipelines, hooks, configuration, workstreams, roadmap or debt entries, approvals, model settings or runtime state. Keep source notices and invent no licensing terms. After an update, remove a framework file that the changelog lists as moved, once nothing links to it and it has no local changes.
 
-- docs/context.md: Target purpose, boundaries, verified repository facts, detailed adoption mapping, durable local decisions and the actual standing agreement above. Neutral/unused starters retain the enabled commit/push convention but no established human agreement, repository/origin or branch grant. Link the root README provenance summary rather than maintaining independent current source/revision values. Unknown facts stay unknown.
-- docs/roadmap.md: Only the target human’s confirmed direction; otherwise no confirmed commitments.
-- docs/techdebt.md: Only target-accepted postponed items; otherwise no accepted deferred debt.
-- docs/progress-agent.md: The target’s one authoritative record. With authorized adoption underway, instantiate the sole scaffold for that actual adoption, with its own identity/authority and pending human validation. If preparing unused starter documents and no effort is active, record No active workstream, no current gate/authority, human next-task selection, and Loop Off. Never invent project identity or approvals.
-- docs/progress.md: Derive the human [checkpoint briefing](../README.md#checkpoint-briefing) from that detailed record; identify its source/workstream/revision and reuse the saved text for the development checkpoint/handoff. No separate summary template or status ledger. An unused starter invites the first goal; an established project retains its last outcome and pending delivery.
+### Live files
 
-Existing live documents are preserved and deliberately migrated, never neutralized. An older single progress.md can transfer its authoritative content to progress-agent.md only under an approved migration map: preserve identity, decisions, pending gates, evidence and retrievable history, then write the source-identified summary. An existing progress-agent.md permits compatible authorized updates; conflicting records or uncertain authority require resolution before the affected transfer. Keep the records synchronized detail-first; disclose disagreement before consequential action.
+Initialize a missing live file; never import one:
 
-Map existing workspace paths and branch/identity before moving support files. Preserve authority in the detailed record; supporting material is not a second register. Leave existing branches/workspaces and flat archives intact unless an approved map requires change. Resolve collisions before writes. Promote durable scripts/runbooks to stable maintained locations and repair callers; never archive executable dependencies accidentally.
+- `docs/context.md`: the target's purpose, boundaries, verified facts, the actual agreement and the provenance record below. Unknown facts stay unknown.
+- `docs/roadmap.md`: only direction that the target's human confirmed.
+- `docs/techdebt.md`: only postponed items that the target's human accepted.
+- `docs/progress-agent.md`: the target's one authoritative record. With adoption under way, fill the scaffold for the adoption itself, with its own identity, authority and a pending human validation. Never invent identity or approvals.
+- `docs/progress.md`: the briefing derived from that record with the [checkpoint playbook](../playbooks/checkpoint.md).
 
-Apply the new development/delivery split only under actual scope: migration neither accepts development nor reassigns an existing hosted-validation gate. Preserve old terminal statuses and delivery evidence. Choose the project's existing approved delivery record/owner when relevant; do not create a ledger. Detailed closeout follows [workstream conventions](../workstreams/README.md#before-archiving) only at that trigger. Same-revision updates with aligned content need no workspace move, field churn or historical rewrite.
+Remove setup-only comments once a file is initialized. Existing live documents are preserved and migrated deliberately, never neutralized. An older single `progress.md` that held authority moves its content to `progress-agent.md` only under an approved map: preserve identity, decisions, pending gates, evidence and retrievable history, then write the derived briefing. Conflicting records or uncertain authority need resolution before that transfer.
 
-Preserve the product root README, target memory, runbooks and archives. Under the approved map, add/update the near-top Framework provenance block and directly correct narrowly identified stale framework-coupled statements in the README or other product docs. For example, after a detail/summary migration, correct an instruction calling progress.md authoritative or telling users to copy the scaffold over it. Preserve surrounding product/domain prose byte-for-byte where practical; this permits no broad cleanup or rewrite. Use a compatibility note only when direct correction is unauthorized, unsafe, or deliberately declined by the human. If the distinction is ambiguous or materially changes product documentation beyond framework routing, stop for human resolution. Never replace product content with the upstream starter README. If that heading already has another purpose or competing values, resolve the conflict before writing. Import no upstream `.git`, remotes, CI/hooks/configuration, active/closed workstreams, roadmap/debt commitments, approvals, model settings or runtime state. New template generation receives neutral structures directly; adoption initializes only missing memory from target evidence. Keep source provenance/notices without inventing licensing terms or treating historical tool observations as target behavior.
+Map existing workspace paths, branches and identities before you move a supporting file. Leave existing branches, workspaces and flat archives as they are unless the approved map requires a change. Promote durable scripts and runbooks to maintained locations and repair their callers; never archive something that runs.
 
-Merge entry guidance with target commands, scope constraints and attribution policy. Resolve applicable overrides: AGENTS.md may not be the selected entry point. Never remove overrides or change personal/global settings to force adoption; conflicting/ineffective routing needs human resolution.
+Apply the closeout and release rules only to work inside the actual scope: migration neither accepts development nor moves an existing hosted-validation gate. Keep old terminal statuses and delivery evidence as written. When the project already has a release or deployment record, name it in context as the receipt convention instead of introducing tags.
 
-Use standard paths when absent or compatible with the authorized update. Retain an already-approved mapped layout; seek a decision only when a new layout or conflict exceeds existing authority. Resolve links/dependencies from each destination, including fragments. Core/workstream guidance links to the adoption guide; loop activation links there too. These operational links must work without upstream onboarding headings in the product README; the provenance link uses the deliberately added Framework provenance block. For older sources, map root setup links to guide sections under the approved map; the second pass must recognize mapped destinations. Migrate historical navigation only under an explicit plan, never by replacing product README.
+### Product documents
 
-Use the [live contracts](../README.md#live-document-contracts) and target evidence, retain unknowns, remove setup-only comments after initialization and store commands once in runbooks. With no unrelated active effort, use the scaffold for the actual adoption and derive the summary; finish at Ready for user validation, not accepted. With compatible active work, record evidence without changing its identity/gate. Roadmap/debt require real target decisions.
+Preserve the product's root README, memory, runbooks and archives. Under the approved map, correct narrowly identified stale framework statements in product documents, for example an instruction that calls `progress.md` authoritative. Keep the surrounding prose unchanged. If a correction is unauthorized, unsafe or declined, add a short compatibility note instead. Stop for the human when a change would go beyond framework routing.
+
+Resolve entry-point overrides: `AGENTS.md` may not be the file that the client loads. Never remove an override or change personal or global settings to force adoption; routing that conflicts or does not work needs the human.
+
+Use the standard paths when they are free or compatible, and keep an approved mapped layout. Resolve every link from its actual destination, fragments included.
 
 ### Record framework provenance
 
-The root README's Framework provenance block is the canonical human-visible source URL, adopted revision and Local adaptations summary. During initialization or adoption, record the exact verified released upstream commit actually adopted; if it cannot be established, use `Unknown`, never a guessed SHA or the generated repository's first commit. Neutral starter placeholders are Not recorded yet and Not assessed yet, not observations.
+`docs/context.md` holds the one provenance record, under "Framework provenance and local decisions":
 
-Local adaptations means intentional project-specific additions, overrides, routing, safeguards or other differences in framework use. For example, AGENTS.md may add project-specific profile-calculation-guide routing. Active workstreams, pending human validation, release/deployment status, product facts, blockers and project memory merely because it exists are not adaptations.
+- Source: the upstream URL.
+- Adopted version: the release tag or full commit that was actually integrated and checked. Write `Unknown` when it cannot be established; never a guess, never the generated repository's first commit and never a target that was only fetched.
+- Local adaptations: intentional project-specific differences in how the framework is used, such as extra routing in `AGENTS.md`. Active work, pending validation, release state and ordinary product facts are not adaptations.
 
-Migrate an existing `Local deviations:` provenance field deliberately: retain verified framework adaptations under `Local adaptations:`, but remove ordinary state from this summary. Preserve that state in its proper existing authoritative record; if unique evidence exists only in the old field, reconcile it there before removing it. Resolve ambiguous classifications with the human. Do not rename unrelated plan/workstream deviations.
-
-Keep a concise Local adaptations summary or a link to detailed mapping/design decisions in context. Keep migration plans, checks and historical pinned evidence in the existing workstream. Replace older independent current revision fields with a reference to this block under the approved map; preserve their historical evidence. Do not maintain two current authoritative copies. A selected upgrade target is not yet the adopted revision: update the block after the scoped integration and checks, disclose retained adaptations, and keep unfinished or mixed-version work explicit in the workstream without claiming a completed upgrade. Adopted revision identifies the released framework actually integrated and checked, not a merely fetched target or acceptance of application work. Historical provenance that cannot be established remains Unknown.
-
-New applications retain the block and workflow-policy link when replacing the starter introduction. Existing applications retain product prose apart from the scoped provenance block and approved narrow framework-reference corrections. On a same-revision pass, compare actual content and adaptations; do not infer alignment from a matching SHA alone or rewrite unchanged provenance.
-
-Fresh adoption keeps automation Off. Governing changes during an active loop require a human-controlled pause and approved re-bootstrap; do not silently rewrite/revoke the grant.
+Update the version only after the scoped integration and its checks. Keep unfinished or mixed-version work explicit in the workstream. A project that still has a "Framework provenance" block in its README moves the values to context under the approved map and removes the block. An older `Local deviations` field becomes `Local adaptations`, after any ordinary state in it has moved to its proper record. Keep one current copy.
 
 ## 5. Verify before handing back
 
-Stay within the inspected map and per-write guards. Inspect the full diff/new and untracked files; verify preserved rules/authority/active work/product files/Git state, README provenance against actual adopted content and evidence (with no competing current revision field), destination links/anchors/dependencies, entry routing, the classified stale-framework-reference scan and absence of upstream memory. Use relevant static/whitespace checks; no Markdown tables. Non-Git targets need equivalent content checks, not invented HEAD/Git results.
+Stay inside the map and the per-write guards. Inspect the full diff and all new and untracked files. Verify:
 
-Compare a second pass at the same source/target: it should propose no changes. This is a document-level check, not a guarantee of agent behavior. Do not add product-script, browser or model-evaluation runs merely to verify documentation. Authorized commits/pushes follow the core [publication and recovery contract](../README.md#publication-and-recovery), including inspected hooks/CI effects and remote confirmation; source retrieval alone grants no such actions.
+- the preserved rules, authority, active work, product files and Git state;
+- the provenance record against the content actually adopted;
+- every link, fragment and dependency from its destination, and the entry routing;
+- the classified stale-reference scan;
+- the absence of upstream memory and upstream-only files.
 
-Report actual results/limits. Rollback reverses only adoption changes after inspecting intervening work. Failure does not authorize broad cleanup, source/recovery deletion or tidy-up commits.
+Run the relevant static and whitespace checks; use no Markdown tables. A target without Git gets equivalent content checks, not invented Git results. A second pass with the same source and target should propose no change. This is a document check, not a guarantee of agent behavior. Add no product-script, browser or model runs only to verify documents.
 
-## 6. Handoff and activation
+Report actual results and limits. A rollback reverses only adoption changes, after you inspect later work. A failure does not authorize broad cleanup or tidy-up commits.
 
-Reconcile detail, then save and reuse the exact [checkpoint briefing](../README.md#checkpoint-briefing): result, preserved work/conflicts, checks/limits, actual publication and next owner/action. Follow its unsaved/stale-briefing recovery rules when needed. Blocked migration needs the specific missing decision; a reviewable candidate awaits human validation, not acceptance/release. Perform publication already covered by the target agreement without a new approval wait; adoption alone grants no PR, deployment, unrelated follow-up or loop activation. Preserve an unrelated workstream’s gate and report adoption separately within its permitted record. Acceptance/archive follow target rules.
+## 6. Hand back and activate
+
+Bring the record up to date, then save and send the [checkpoint](../playbooks/checkpoint.md): the result, preserved work and conflicts, checks and limits, and the next owner and action. A blocked migration names the specific missing decision. A reviewable candidate waits for human validation; it is not accepted. Adoption alone grants no merge, deployment, unrelated follow-up or loop activation. Keep an unrelated workstream's gate and report the adoption separately.
 
 ### Activating updated guidance
 
-Explicitly read changed applicable guidance. A link is not a read; an edit is not proof the client refreshed injected instructions. Discovery/reload behavior differs by client. Follow its documented reload/new-session process when relevant, preserve the handoff first and never restart another session or change global settings automatically.
-
-A read-only setup check can identify the intended project, accessible instruction sources and plan/delivery boundaries. Keep unobservable client checks pending for the human. Neither a summary nor this document proves automatic loading, compliance or enforcement. Consult the [client-specific reference](../README.md#source-note) when needed.
-
-<a id="portable-web-bootstrap"></a>
+Read changed guidance explicitly. A link is not a read, and an edit does not prove that the client refreshed its loaded instructions. Discovery and reload differ by client: follow the client's documented process, for example a new session. Preserve the handoff first, and never restart another session or change global settings automatically. Keep client behavior that you cannot observe as Pending for the human. Stored guidance proves neither loading nor compliance.
 
 ### Optional session bootstrap
 
-Use only when adding/transferring to another session or reviewer; solo use needs none. Fill from observed target state and supply the actual evidence:
+Use this only when you add or transfer to another session or reviewer; solo use needs none. Fill it from observed state and supply the actual evidence:
 
 ```text
-Repository/snapshot: <target and full commit or complete bundle/base>.
-Task/workstream: <objective/scope>. Authority: <human reference or read-only>.
-Standing agreement: <target context reference, repository/origin/branch scope,
-and any stricter or local-only choices>. Saved briefing: <exact checkpoint>.
-Read applicable entry instructions and the target's core policy at this snapshot.
-Follow Start Here's task triggers: recover authority and unresolved constraints
-from detailed progress plus global/affected context. Read summary, roadmap/debt,
-scaffold, adoption or loop detail only at their stated triggers.
-Respect an approved mapped layout. No inherited cross-project approvals.
-Verify candidate access; distinguish reports from independent checks.
-Reconcile actual state before continuing compatible work under existing valid
+Repository/snapshot: <target and full commit, or complete bundle and base>.
+Task/workstream: <objective and scope>. Authority: <human reference, or read-only>.
+Standing agreement: <context reference, repository, origin, branch scope,
+stricter or local-only choices>. Saved briefing: <exact checkpoint text>.
+Read AGENTS.md at this snapshot, then the work record and relevant context.
+Read playbooks and reference sections only at their triggers.
+Respect an approved mapped layout. Carry over no approvals from other projects.
+Verify that you can access the candidate; separate reports from your own checks.
+Reconcile the actual state before continuing compatible work under existing
 authority; do not ask again for covered routine actions. A new outcome needs
 human direction. State missing evidence and preserve pending operations.
-Save and reuse the exact checkpoint briefing for a development handoff; label
-unsaved briefings and failed publication accurately. This packet grants no new
-implementation, acceptance, delivery or loop authority.
+This packet grants no implementation, acceptance, release or loop authority.
 ```
 
-A local path is not another session’s access. Supply a complete sanitized packet when remote references lack the candidate. Adoption neither synchronizes chats nor configures other sessions. Legacy Web-bootstrap links refer to this provider-neutral ordinary setup; the separate loop wire protocol is unchanged.
-
-### Fictional exchange
-
-Human: “What should a retry do?”
-
-Agent: “I recommend returning the original task. It prevents accidental duplicates, but callers must reuse a request identifier. Creating another task supports intentional repeats but also repeats accidents. Choose the behavior to investigate; neither choice authorizes implementation yet.”
-
-This is an example, not evidence or authorization.
-
-## Tool-specific references
-
-Consult [Git clone documentation](https://git-scm.com/docs/git-clone) for source-acquisition options; use the canonical [source note](../README.md#source-note) for client-specific instruction-discovery guidance. This guide adds no new tool-capability or fresh-session test claim. Source reads and document checks do not demonstrate live adoption or universal compatibility.
+A local path is not another session's access. Supply a complete sanitized packet when the remote lacks the candidate. Adoption does not synchronize chats or configure other sessions.

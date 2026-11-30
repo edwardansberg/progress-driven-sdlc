@@ -1,65 +1,54 @@
-<!-- Sole workstream scaffold: use only after inspecting existing state.
-Resume compatible work; do not overwrite unresolved unrelated work.
-Replace prompts with evidence and remove unused optional sections/comments.
-Standard/high-risk work awaits approval unless scoped direct execution is recorded.
-Relative links must be adapted when this record is instantiated or archived. -->
+<!-- The one workstream scaffold. Inspect existing state first; resume compatible
+work and never overwrite unrelated unfinished work. Replace the prompts with
+evidence. Delete the sections and comments you do not need. Link to files
+outside the workspace with root-relative paths such as /docs/context.md, so
+that archiving needs no link rewriting. -->
 
 # Active workstream: [type]-[short-name]
 
-State revision: [plan/candidate revision]
+State revision: [plan or candidate revision, for example plan-1]
 Status: Planning
 Current gate: Investigation and plan
 Next action: [owner and action]
-Workspace: [docs/workstreams/active/[key]/; omit until supporting files are needed]
-Loop control: Off
-Repository / branch: [identity; branch contains the key]
+Workspace: [/docs/workstreams/active/[key]/; omit until supporting files exist]
+Repository / branch: [identity; the branch name contains the key]
 Implementation base: [full inspected revision]
-Snapshot observation: [date/source/actor, HEAD or complete artifact, relevant dirty/pre-existing work]
+Snapshot observation: [date, source and actor; HEAD or complete artifact; uncommitted and pre-existing work]
 
 ## Goal and scope
 
 [Outcome, included changes and material exclusions.]
 
-## Decisions and Authorization
+## Decisions and authorization
 
-[Human reference/date, scope/revision, direct execution or pending/partial approval.
-Link the standing agreement in context; record this outcome's scope and exceptions,
-not another copy of policy. Separate proposals from decisions. Identify covered
-publication targets and missing authority. Add loop grant details only for an
-explicitly requested grant, using the existing full loop contract and a Delivery
-Permissions section for its named actions. Ordinary work needs no empty section.]
+[Human reference and date; the scope or revision approved; direct execution, or
+pending or partial approval. Link the standing agreement in /docs/context.md and
+record only this outcome's scope and exceptions. Separate proposals from
+decisions. Name any action that still needs authority.]
 
 ## Acceptance criteria and plan
 
-Human-facing scope: [Meaningful outcomes, material choices, constraints, observable acceptance criteria and human review boundaries.]
+Human-facing scope: [Outcomes, material choices, constraints, observable acceptance criteria and review points.]
 
-- [ ] [Coherent outcome package through implementation, checks, corrections, documentation and authorized publication; completion evidence and fixed criteria.]
+- [ ] [One coherent package: implementation, checks, corrections, documents and publication; the evidence that completes it.]
 
-Agent execution: [Precise next slice/action; likely later dependencies and integration points; material assumptions and cheap early tests; conditional alternatives and triggers for changing approach or consulting the human; recovery/publication checkpoints. Scale detail to risk and refine from evidence. Internal increments and in-scope plan revisions are not new approval gates.]
+Agent execution: [Next slice and action; later dependencies; assumptions and a cheap early test for each; alternatives and the trigger for switching or consulting the human; recovery and publication points.]
 
 ## Evidence and unresolved risks
 
-[Important sources and snapshot scope. Distinguish Verified current behavior,
-Chosen target behavior, Inference requiring validation and Open decision as needed.
-Record relevant results using Check / Basis / Scope / Result / Limitations.
-Add migration, rollout, recovery, observability or specialist detail only when
-actual risk or project rules require it. Keep supporting evidence in the workspace,
-not another authority record.]
+[Important sources and their revision. Label claims: Verified current behavior,
+Chosen target behavior, Inference requiring validation, Open decision. Record
+results as Check / Basis / Scope / Result / Limitations, with the commit and
+environment in Scope. Add migration, rollout, recovery or specialist detail only
+when the risk needs it. Keep bulky evidence in the workspace.]
 
 ## Human review and next gate
 
-[Next meaningful human decision/review boundary, needed evidence, identified
-candidate and next owner. Use the core checkpoint format for the human cover;
-complete relay material remains accessible, including relevant
-untracked work. A local path is not another session’s access. Update detail first,
-then save its complete progress.md briefing, including choices, and reuse it
-unchanged as the final checkpoint message. Identify candidate publication separately from later record
-delivery; disclose local-only work without chasing a future containing hash.]
+[The next human decision or review, the candidate commit it concerns, the
+evidence it needs and the next owner.]
 
-<!-- Add at closeout, not as routine paperwork:
-Development outcome: <accepted scope/candidate and human reference>
-Delivery at closeout: <not required, pending, reported deployed, verified deployed,
-failed or rolled back; factual scope/environment>
-Delivery owner / record: <existing approved durable home, or unresolved gate>
-Post-deployment checks: <assigned obligations/runbook when relevant>
-Follow docs/workstreams/README.md before archiving the bundle. -->
+<!-- Add at closeout only, following /docs/playbooks/close.md:
+Development outcome: <accepted scope, candidate commit, human reference and date>
+Release plan: <environment, who releases, checks to run afterwards or their runbook; or "Nothing to deploy">
+Release receipts: <the project's convention, for example live-* tags>
+Write nothing here about whether the merge or the release has happened. -->

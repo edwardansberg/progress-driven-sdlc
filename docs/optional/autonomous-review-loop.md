@@ -1,6 +1,6 @@
 # Optional Execution and Review Loop
 
-Specified target behavior only: no controller/live transport supplied. The [core gate](../README.md#optional-execution-and-review-loop) leaves this Off without a complete bounded human grant. Read this full contract before grant proposal, implementation, activation, operation, resumption or review; reading grants no execution. Active progress means docs/progress-agent.md, with docs/progress.md its derived human view.
+Specified target behavior only: no controller/live transport supplied. Off by default, as the [reference](../README.md#optional-features) states: installation, plan approval, publication, a roadmap entry and “continue” do not enable it; only a complete bounded human grant does. Read this full contract before grant proposal, implementation, activation, operation, resumption or review; reading grants no execution. Active progress means docs/progress-agent.md, with docs/progress.md its derived human view.
 
 This optional integration is specifically Codex/ChatGPT Web. Its typed provider literals are not the ordinary framework’s role requirements; wire-protocol generalization is outside this contract. Document checks do not prove delivery, loading, enforcement or stop behavior.
 
@@ -19,13 +19,13 @@ Neither assistant may broaden/renew/extend grants, change criteria to pass, or e
 
 ## Review publication
 
-A grant may separately allow commit/push to an isolated review branch before human validation, solely for review, not acceptance/release. Initial-loop exclusions remain default/release-branch writes, force push/history rewrite, tags, merge, deployment, live migrations and production promotion. Broader delivery needs a separate human decision outside the loop. Apply the core [publication guards](../README.md#review-publication) separately before staging, commit and push.
+A grant may separately allow commit/push to an isolated review branch before human validation, solely for review, not acceptance/release. Initial-loop exclusions remain default/release-branch writes, force push/history rewrite, tags, merge, deployment, live migrations and production promotion. Broader delivery needs a separate human decision outside the loop. Apply the core [publication guards](../playbooks/publish.md) separately before staging, commit and push.
 
 ## Run controls and human provenance
 
-Apply core [human-origin controls](../README.md#human-identity-and-controls). Independent console requirements below are mandatory: agent-writable files/hashes/labels/shared secrets are not human-origin proof. If one agent can alter all controls, disclose cooperative control, not adversarial isolation.
+Apply core [human-origin controls](../README.md#human-controls). Independent console requirements below are mandatory: agent-writable files/hashes/labels/shared secrets are not human-origin proof. If one agent can alter all controls, disclose cooperative control, not adversarial isolation.
 
-Keep Off/Enabled/Paused and step/reason in existing metadata, separate from workstream status:
+Keep Off/Enabled/Paused and step/reason in `Loop control` and `Loop step/reason` lines of the work record's metadata, separate from workstream status. Add those lines when a grant is recorded; a record without them means Off:
 
 - Status reports run/step/candidate/grant, remaining limits, outstanding request and checkpoint without changing state.
 - Pause stops new work/side effects at the next controlled boundary and reports in-flight work.
@@ -46,7 +46,7 @@ Follow [transport requirements](#transport-selection): automated ChatGPT interac
 
 ## Transport Selection
 
-Ordinary collaboration uses the [core handoff](../README.md#normal-relay-and-project-switching) without this loop. Before a loop route, separately verify capability, service permission and reliability for the intended repository/account/conversation. A visible tool, general browser support or consent does not establish the others. Recheck [dated sources](#source-observations) before implementation/activation.
+Ordinary collaboration uses the [core handoff](../README.md#handoff-and-resumption) without this loop. Before a loop route, separately verify capability, service permission and reliability for the intended repository/account/conversation. A visible tool, general browser support or consent does not establish the others. Recheck [dated sources](#source-observations) before implementation/activation.
 
 Manual route: Codex prepares the bounded request; the human shares it in the intended ChatGPT Web conversation and returns the complete response to the coordinator. Confirm destination/data boundary and preserve agent origin both ways; relay is not human approval. Removing manual forwarding requires a supported, permitted integration with verified controls.
 
@@ -122,7 +122,7 @@ Target only: a small foreground coordinator with one controlled execution adapte
 1. Preflight: reconcile repository/policy revision, grant provenance, user changes, branch/remote, scope/criteria, bounded commands, transport/destination, costs and controls. Acquire one writer lock. Required unknowns keep Off. Bound test effects/credentials; do not auto-accept host approval prompts.
 2. Implement: dispatch approved scope through the controlled adapter, preserving pre-existing work and expected checkout state. No unguarded alternative publication/control path; if unavoidable, disclose cooperative control and keep consequential actions at direct human checkpoints.
 3. Verify: required checks in approved environments, complete diff and relevant untracked files, actual outcomes. Lost wait/session leaves completion unknown; inspect/reconnect before retry. Required failures block publication unless a human changes that requirement outside the run.
-4. Publish: recheck [publication guards](../README.md#review-publication) and this guide’s [restrictions](#review-publication) separately before staging/commit/push. Exclude unrelated staged work; record candidate after commit. Push only to granted ref, verify exact remote object and reviewer visibility. Dispatch/moving branches prove nothing.
+4. Publish: recheck [publication guards](../playbooks/publish.md) and this guide’s [restrictions](#review-publication) separately before staging/commit/push. Exclude unrelated staged work; record candidate after commit. Push only to granted ref, verify exact remote object and reviewer visibility. Dispatch/moving branches prove nothing.
 5. Request: persist candidate-bound logical request and send-attempt intent before dispatch; reserve the round, one outstanding review only. Reserving the last round forbids another request but permits its completion within remaining time/spending bounds. Preserve agent origin.
 6. Wait: bounded backoff within original wall-clock deadline, including human/connector waits. Proposed delays 5, 15, then 30 seconds capped by remaining time; no tight polling/blind sends. Replies after expiry are evidence, not authority.
 7. Validate: outside-model validation against outstanding run/request/round, issued attempt, exact candidate, required evidence and fixed scope; reconcile findings using the protocol procedure.
@@ -170,6 +170,6 @@ Rechecked 2026-09-06 by Codex through read-only official page access. These are 
 
 - [Built-in browser guide](https://help.openai.com/en/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app): Documents desktop browser support, separate browser state, and website/account permission boundaries. It does not establish a permitted or reliable automated feedback relay to this Web conversation.
 - [Europe Terms of Use](https://openai.com/policies/eu-terms-of-use/), page updated January 16, 2026: Restricts automated/programmatic extraction of data or output and misrepresenting generated output as human. No applicable relay exception was verified in this investigation. Applicable account/service terms still need establishing; technical browser access is insufficient permission.
-- [Codex instruction discovery](https://developers.openai.com/codex/guides/agents-md), redirecting to [ChatGPT Learn](https://learn.chatgpt.com/docs/agent-configuration/agents-md): Describes instruction-chain construction per run and reloading through a new run when guidance is stale. Reading a file is not evidence of fresh-session loading; preserve the handoff and follow [activation guidance](adopt-framework.md#activating-updated-guidance).
+- [Codex instruction discovery](https://developers.openai.com/codex/guides/agents-md), redirecting to [ChatGPT Learn](https://learn.chatgpt.com/docs/agent-configuration/agents-md): Describes instruction-chain construction per run and reloading through a new run when guidance is stale. Reading a file is not evidence of fresh-session loading; preserve the handoff and follow [activation guidance](../ops/adopt-framework.md#activating-updated-guidance).
 - [Non-interactive Codex](https://developers.openai.com/codex/noninteractive), redirecting to [ChatGPT Learn](https://learn.chatgpt.com/docs/non-interactive-mode): Documents scripted execution, JSONL events, structured final output, and explicit sandbox/approval choices. It is a possible local executor; it neither accesses this Web chat nor supplies human provenance.
 - [Codex app-server](https://developers.openai.com/codex/app-server), redirecting to [ChatGPT Learn](https://learn.chatgpt.com/docs/app-server): Documents local stdio JSON-RPC, streamed events, client approval requests, and turn cancellation via `turn/interrupt`. WebSocket transport is marked experimental. These are candidate building blocks for an operator interface, not measured interruption or secure human approval in this installation. Its Codex reviewer is not ChatGPT Web.
