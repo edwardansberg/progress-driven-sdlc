@@ -1,9 +1,9 @@
 # Active workstream: refactor-lean-context-release-receipts
 
-State revision: candidate-4.3
+State revision: candidate-4.4
 Status: Ready for user validation
 Current gate: Owner validation of candidate `cf0b2fe50fd47543da39f8eb3b439c5c6c45b1d6`, starting with a live test in the sandbox
-Next action: Agent drives the live test in the owner's place, records the results and proposes corrections. Owner accepts the candidate or asks for changes.
+Next action: Owner gives acceptance, merge and release in the sandbox session; agent supplies facts, inspects and records. Then owner accepts the candidate or asks for changes.
 Workspace: /docs/upstream/workstreams/active/refactor-lean-context-release-receipts/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/refactor-lean-context-release-receipts`
 Implementation base: `1c758e00475b8358e3ccec0d37b645bfc23b2a8c` (origin/main, merge of pull request 10)
