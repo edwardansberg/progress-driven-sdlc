@@ -95,7 +95,7 @@ Check: Search for a sub-agent toggle
 Basis: the owner's description of a toggle that is off by default
 Scope: the current tree and all history, for toggle-like fields and for delegation wording
 Result: No literal toggle or record field exists. The restriction was the delegation rule, "only when useful and permitted". An older record's loop line listed "delegation" among the things not granted.
-Limitations: Covers this repository only, not downstream projects or tool settings.
+Limitations: Covers this repository only, not downstream projects or tool settings. The owner confirmed later on 2026-11-30 that the delegation rule was the toggle meant.
 
 Check: Local links and fragments
 Scope: 32 Markdown files and 142 links at this candidate

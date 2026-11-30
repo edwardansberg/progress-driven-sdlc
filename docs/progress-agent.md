@@ -1,6 +1,6 @@
 # Active workstream: refactor-lean-context-release-receipts
 
-State revision: candidate-3
+State revision: candidate-3.1
 Status: Ready for user validation
 Current gate: Owner review of candidate `773b3e945a02d31ee42c82246d606918955a9a5a`
 Next action: Owner reviews the candidate through its draft pull request, then accepts it or describes corrections. Agent then applies corrections.
@@ -38,7 +38,7 @@ Human reference: repository owner, chat instructions of 2026-11-30. First: revie
 - Standing agreement: none is recorded for this session in [context](/docs/context.md#standing-working-agreement); the scope above is the whole grant.
 - Decision: the licence is MIT, chosen by the owner on 2026-11-30. The agent had recommended MIT No Attribution because the notice follows the template into every generated repository; the owner chose attribution. The notice therefore travels as `docs/FRAMEWORK-LICENSE`.
 - Decision: remove the execution and review loop. The owner asked on 2026-11-30 for a validity review and judged removal safe. The review found no controller or validator in the repository or its history, no recorded run, a transport that the contract's own source notes limit to manual relay, and a protocol fixed to two named tools.
-- Decision: remove the sub-agent toggle. Owner, 2026-11-30. The repository and its history contain no literal toggle or record field. The only restriction was the delegation rule, "only when useful and permitted", with the single-agent wording around it; both were rewritten so that sub-agents are routine. Open point: a toggle outside this repository, for example in a downstream project or a tool setting, is not addressed.
+- Decision: remove the sub-agent toggle. Owner, 2026-11-30. The repository and its history contain no literal toggle or record field. The only restriction was the delegation rule, "only when useful and permitted", with the single-agent wording around it; both were rewritten so that sub-agents are routine. The owner confirmed on 2026-11-30 that this rule was the toggle meant ("Yes, that's it").
 - Decision: the copyright line in `LICENSE` keeps the repository owner's public GitHub name and the year 2026. The agent wrote it as a default; the owner confirmed it on 2026-11-30 ("Yes, keep it").
 
 Changes of default behavior that need the owner's explicit review, each described in the [changelog](/docs/upstream/CHANGELOG.md#review-before-updating):
@@ -91,4 +91,4 @@ Unresolved risks:
 
 ## Human review and next gate
 
-Candidate: `773b3e945a02d31ee42c82246d606918955a9a5a` on `claude/refactor-lean-context-release-receipts`. The owner reviews the candidate, with attention to the five default changes above. One point is open: whether the sub-agent change covers the toggle that the owner meant. Corrections return this work to Implementing. Acceptance, packaging, merge and the first version tag are separate later decisions.
+Candidate: `773b3e945a02d31ee42c82246d606918955a9a5a` on `claude/refactor-lean-context-release-receipts`. The owner reviews the candidate, with attention to the five default changes above. No decision is open. The owner has said that a live test waits until the adjustments are finished. Corrections return this work to Implementing. Acceptance, packaging, merge and the first version tag are separate later decisions.
