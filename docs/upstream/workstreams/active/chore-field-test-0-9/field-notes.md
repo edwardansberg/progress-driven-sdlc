@@ -56,3 +56,23 @@ Findings from outside:
 - What it suggests: say how a human appoints someone to act for them toward the agent, another session or another person, and that this takes one message of the human in the agent's own session. Acceptance by someone other than the builder then comes back, and the project's note 6, "delegated acceptance has no form", loses its edge.
 - Proposed arrangement, pending the owner's message in the project session: this session is the owner and gives the product decisions, the acceptance and the word to merge and to release. The project session builds and hands its results over. The human keeps the reserved items.
 - The third check job of the project's pull request, which had waited in the host's queue, passed later: all three platforms pass at `0f7088a`.
+
+## The owner's first acceptance, 2026-12-01
+
+The human sent the role correction in the project session, approved share-alike data in this session ("yes, i approve share-alike"), and asked for a best-effort product: "if you don't find anything open-source, please proceed with manual implementation".
+
+The builder recorded the correction in the human's words, changed its gate to "Acceptance by the owner session" and handed the result over to this session. Project commit `654abf2`; the result itself is still `70d200a`. Its field notes grew to 22.
+
+What this session did as the owner:
+
+- It tried the result from a fresh clone of the branch on Windows. `npm install` took 16 seconds, `npm run check` passed with 62 tests, and the app ran with `npm run dev`. Layers switched; the left femur was found by search and selected; a click in the view selected the left temporal bone; "Inside the nose" and "Inside the ear" put the camera inside. The page names the data source and its licence. The README's promise that nothing else is downloaded held: the built model, 14 MB, is in the repository.
+- It answered the handover with five separate decisions in one message: acceptance of `70d200a`, the word to merge, the word to release version 0.1.0, the roadmap with one inserted goal, "Complete body", and how to fill the gaps: real shapes from share-alike data where they exist, hand-made and marked as schematic where they do not.
+
+Findings from the owner's side:
+
+1. Where a delegate reads the briefing. The tool passed on only the first 400 characters of the builder's report. The rest was in the session's transcript and in the published `docs/progress.md`. The builder's note 21 says the same from its side.
+2. Three words for one small result. Acceptance, merge and release are separate decisions, and the checkpoint playbook forbids joining two in one option. The owner gave them as three statements in one message. The framework should say that this is allowed.
+3. Reserved decisions reach the wrong session. The human gave the word for share-alike data to the owner session. The builder's rules ask for the human's kept items from the human directly, its note 18. That costs one more message from the human in the builder's session. A delegate rule should say whether the delegate may carry such a word.
+4. The way to try the result was a set of commands, and for an owner that is an agent this was the right form: under a minute from clone to a running app.
+5. Context at its limit. The builder's context stands at 5,975 of 6,000 bytes, of which 2,300 are the two quoted agreements; its notes 5 and 20. "In the human's words" and the size limit collide.
+6. A check that the host cancelled, the builder's note 22: none of Passed, Failed, Skipped and Pending fits a job that the host cancelled in its queue.
