@@ -1,13 +1,13 @@
 # Active workstream: refactor-lean-context-release-receipts
 
-State revision: candidate-4.2
+State revision: candidate-4.3
 Status: Ready for user validation
 Current gate: Owner validation of candidate `cf0b2fe50fd47543da39f8eb3b439c5c6c45b1d6`, starting with a live test in the sandbox
-Next action: Owner runs the live test and tells the agent. Agent then inspects the sandbox, records the results and proposes corrections. Owner accepts the candidate or asks for changes.
+Next action: Agent drives the live test in the owner's place, records the results and proposes corrections. Owner accepts the candidate or asks for changes.
 Workspace: /docs/upstream/workstreams/active/refactor-lean-context-release-receipts/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/refactor-lean-context-release-receipts`
 Implementation base: `1c758e00475b8358e3ccec0d37b645bfc23b2a8c` (origin/main, merge of pull request 10)
-Snapshot observation: 2026-11-30, agent session (Claude). Working tree clean at the candidate. Local `main` is stale and untouched; a second worktree outside this checkout is untouched.
+Snapshot observation: 2026-11-30, agent session (Claude). Working tree clean. Local `main` is stale and untouched, as is a second worktree outside this checkout.
 
 ## Goal and scope
 
@@ -27,7 +27,7 @@ Human reference: repository owner, chat instructions of 2026-11-30. Wording and 
 - Publication: pushes to this branch and its draft pull request are authorized.
 - Not covered, ask before each: marking the pull request ready, merge, tags or releases, repository settings.
 - Standing agreement: none is recorded for the upstream project; the grants above are the whole permission.
-- Owner decisions: MIT with the confirmed copyright line; loop removed; the delegation gate was the sub-agent toggle meant; round 4 in full; a sandbox with its own private GitHub repository, "yes, private repo".
+- Owner decisions: MIT with the confirmed copyright line; loop removed; the delegation gate was the sub-agent toggle meant; round 4 in full; a sandbox with its own private GitHub repository; the agent runs the test and answers there in the owner's place, "Run it for me".
 - Agent choices inside round 4 are open to the owner's review and listed in the decisions file. The Blueprint removal (`da4fced`) and the pipeline (`cf0b2fe`) are separate commits that can be reverted alone.
 
 ## Acceptance criteria and plan
@@ -36,10 +36,10 @@ Human-facing scope: a routine session loads a third or less of the earlier base 
 
 - [x] Rounds 1 to 4: implemented and checked as documents.
 - [x] Sandbox: private repository and local copy created from the candidate's tree.
-- [ ] Live test: the owner runs the [test plan](/docs/upstream/workstreams/active/refactor-lean-context-release-receipts/live-test.md); the agent inspects the sandbox and records the results there.
+- [ ] Live test: the agent drives the [test plan](/docs/upstream/workstreams/active/refactor-lean-context-release-receipts/live-test.md) in a fresh session and records the results there.
 - [ ] Corrections from the live test, then the owner's acceptance.
 
-Agent execution: wait for the owner's word that the test ran. Then inspect the sandbox's commits, records, pull request and tags against the scenarios. At acceptance, follow the close playbook with the paths under `docs/upstream/`.
+Agent execution: after each reply of the sandbox session, inspect its commits, records, pull request and tags, note the result in the test plan and send the next message. At acceptance, follow the close playbook with the paths under `docs/upstream/`.
 
 ## Evidence and unresolved risks
 
@@ -63,4 +63,4 @@ Unresolved risks:
 
 Candidate: `cf0b2fe50fd47543da39f8eb3b439c5c6c45b1d6` on `claude/refactor-lean-context-release-receipts`. Reviewed before: `773b3e945a02d31ee42c82246d606918955a9a5a`.
 
-How to validate: run the live test first; its plan lists nine short messages and what should happen. To read the change itself, start in the draft pull request with `AGENTS.md`, `docs/framework/start.md` and `docs/framework/checkpoint.md`, then "Review before updating" in the [changelog](/docs/upstream/CHANGELOG.md#review-before-updating). Acceptance, merge and the first version tag are separate later decisions.
+How to validate: read the live-test results once they are recorded. To read the change itself, start in the draft pull request with `AGENTS.md`, `docs/framework/start.md` and `docs/framework/checkpoint.md`, then "Review before updating" in the [changelog](/docs/upstream/CHANGELOG.md#review-before-updating). Acceptance, merge and the first version tag are separate later decisions.
