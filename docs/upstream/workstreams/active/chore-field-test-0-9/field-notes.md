@@ -32,3 +32,19 @@ Findings from outside:
 4. Sub-agents, the project's note 11. The host tool tells an agent not to start sub-agents unless asked; the framework invites them. The session started exactly one, for a review, with this reason: under delegated acceptance, the review is the only second pair of eyes.
 5. The project's own fifteen notes name files and are specific. Most are gaps that a delegated owner meets and a supervised agent does not: no form for delegated acceptance (6), the roadmap's authority line (7), a plan checkpoint under direct execution (8), initialization travelling with the first goal, so that the public repository shows the framework's README until the first merge (9), versions and receipts (10), a runbook written before its first use (12), no home for developer documents (13).
 6. It ended its turn while its sub-agent was still running and wrote that it continues by itself. Whether the tool wakes it is still to be seen.
+
+## Project session 1, handover of the first goal, 2026-11-30
+
+Observed at project commits `70d200a`, the result, and `0f7088a`, its record; status `Ready for user validation`.
+
+- The session resumed by itself when its sub-agent reported; the tool woke it. That answers point 6 of the last entry. The review found 11 defects, and all were fixed before the handover. The project's note 16: the review paid for itself.
+- The record is 5,672 bytes; the verification detail went into a workspace file, which is the first use of the size rule. Context is 5,606 bytes. `docs/framework/` is unchanged, and no tracked document states upload, merge or release status.
+- The handover briefing has one paragraph, two decisions that are marked as separate, alternatives with a recommendation, a way to try the result, a source line and a `Status now:` line. Plain words throughout.
+- One check job waited in the host's queue. The session reported it as still queued and did not call the checks passed for that platform.
+- It asks the owner to confirm the agreement, as announced, and stops. The project's note 17: the session ends at the first acceptance point.
+
+Findings from outside:
+
+1. A delegated owner still brings a product decision to the human: how to fill the gaps in the body data. One alternative touches a reserved item, share-alike data, so the question is right. The framework's form held: alternatives, consequences, a recommendation.
+2. The way to try the result is a set of commands. For this owner that is fine. For the reader the framework is made for, it is what scenario 21 warns about, and before the first release the project has no address to open. The review path in context names a preview by the agent; the briefing did not offer it.
+3. Two messages from the owner are now the whole cost of the relay: none would have been needed with a kickoff typed by the owner, or with a rule that says how a relayed hand-over takes effect.
