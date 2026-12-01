@@ -235,3 +235,20 @@ Observed in the project's working copy at `ce4f33a`: after the owner's message t
 
 - Finding: the record lives on the same branch as the result. A record line that arrives between handover and acceptance either moves the commit that is being accepted, and with it every check that names that commit, or it stays unsaved in one folder on one machine. The builder chose the second. The publish playbook separates the result from the commit of its record at the handover, and says nothing about a record change during the wait for acceptance.
   - What it suggests: say that documents-only commits after the handover do not change the accepted result, and that acceptance names the result's commit and not the tip of the branch. The project did exactly that at its first handover: result `70d200a`, record `0f7088a`.
+
+## The human's look, two decisions and the next goal, 2026-12-01
+
+The human looked at the second pass in this session's preview of `ce4f33a` and answered in one message: "it looks excellent!", then "decision a: yes, go with the movement", "decision b: keep the list as it is", "green to proceed further from my side", three requirements for movement and one wish for the roadmap. The words are in the decisions file.
+
+What this session did: it accepted `ce4f33a` as the owner, gave the words to merge and to release version 0.3.0 as three separate statements, passed the human's message on in full, and set the next goal with the plan as a review point. Before the builder planned, it wrote its own [sample of movements](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample-movement.md).
+
+Findings:
+
+1. The briefing's form carried the answer. Two decisions, marked as separate, each with numbered alternatives and a recommendation, came back as "decision a" and "decision b" in the human's own words. Nothing had to be asked twice. The tool showed the question without a button.
+2. The look before acceptance cost the human one message. It gave the delegate's acceptance what its own checks could not: the judgement of the person the product is for. The review path was a preview that the agent ran on the human's machine; the human needed no command.
+3. One message of the human held five kinds of content: a judgement of the result, two decisions, requirements for the next goal and a wish for later. Each has a different home: the acceptance record, the decisions, the next plan, the roadmap. The delegate sorted them, and the builder got the message whole. A human who writes to the builder directly would leave that sorting to the builder.
+4. A word of the human needed the first request to be read. "Disabled muscles" means the muscles that relax; the first request says "what muscles get tension and what muscle relaxes". Requirements that live in the chat are lost to a session that was not there. The project's context holds the purpose in a few lines and not the requests.
+   - What it suggests: when a goal is planned, the plan quotes the human's requirements for it, with their dates, so that later readers do not need the conversation.
+5. The gaps of the model became an accepted, postponed problem by the human's word: "it is enough to keep those small missing pieces noted and their lack communicated". The debt list is the framework's home for exactly that.
+6. The plan as a review point under direct execution. The agreement lets the builder plan and build without a stop. For this goal the owner asked to see the plan first, because the last goal failed at its criteria and not at its build. The framework allows a stricter choice for one goal; it does not suggest when to make it.
+7. The owner's sample came before the builder's plan this time. The first sample was written after the builder's audit existed and before the owner read one of its documents. This one precedes any evidence.
