@@ -176,3 +176,35 @@ Findings:
    - What it suggests: the lost-context rule holds when the working tree is inspected first, and "record first, then reply" is what makes that possible. A record that is edited but not saved is thin protection: it lives in one folder on one machine.
 3. A reply that owes an answer and a briefing. The human's message held a question, "why do you want a new session?", and an observation that changed the plan. The checkpoint page says that the message matches the saved briefing apart from the status line, and that ordinary answers do not replace a briefing. It does not say where the answer goes when one reply owes both. This session saved the answer as a second paragraph of the briefing.
    - What it suggests: one sentence that says whether an answer to the human's question is saved with the briefing or only accompanies it.
+
+## Second pass: the owner reviews before the handover, 2026-12-01
+
+Observed in the project on the branch `dev/feat-complete-body-second-pass` at `c92cc3a`, draft pull request 6, in the builder's transcript and in the app run from a clean copy.
+
+What the builder did after the change of plan:
+
+- It merged the corrected list of gaps on this session's word given in advance, and planned the second pass with two outside references: the whole inventory of Z-Anatomy and Terminologia Anatomica as Z-Anatomy ships it, 7,191 terms.
+- It built an audit tool that writes its documents, took 1,332 parts from Z-Anatomy and drew five by hand. The model grew from 1,893 to 3,017 parts.
+- Its turn ended after 132 steps with "not a handover yet": it waits for a review by a sub-agent.
+
+What this session did as the owner, before any handover:
+
+- It wrote its own sample, 641 structures in eleven regions, before it read the builder's walk through the regions: [acceptance sample](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample.md). 573 are in the model. Of the 68 that are not, the audit names 33 and is silent on 35.
+- It read all 209 pairs that the audit had matched by shape and not by name. About a dozen join two different structures, for example the internal and the external oblique muscle, or an artery outside the skull and one inside. The audit counted those as present.
+- It looked at the face, the knee and the trunk in the app. The face has its muscles and its nerves.
+- It sent the builder six points while the builder waited for its reviewer.
+
+Findings:
+
+1. An outside reference is needed and is not enough. The builder named two, and then wrote the rules that read them. The false "present" came from those rules; the builder's own note 51 says that a yardstick read through the builder's rules is partly the builder's list again. What caught them was a sample that the accepting side wrote for itself, and a full read of the one class of decisions that rested on a rule of thumb.
+   - What it suggests, for a goal that claims a whole: the plan names the outside reference; evidence that a rule produces prints each risky decision with its reason, as this audit did, which made 209 pairs readable in minutes; the accepting side brings a sample of its own, written before it sees the builder's evidence.
+2. The owner's sample was wrong too, in the other direction. It took a missing name for a missing structure. The patellar ligament is inside the mesh of the thigh muscles, the branches of the facial nerve are one part, the caecum is inside the ascending colon. Only the boxes and then the picture showed it, minutes before the message went out. The builder's note 50 has the same lesson from its side: every check passed while the nails lay under the skin.
+   - What it suggests: the evidence page could name looking at the thing as a basis of its own, apart from counting and testing, for anything that is made to be seen.
+3. The record stood still while the work moved. At `c92cc3a` the project's record says "State revision: plan-1" and "Next action: package 1", with five packages committed. The builder's context was compacted in the middle of the build. It went on from the tool's summary and opened the record 24 tool calls later; its note 48. The lost-context rule sends a session to a record that no rule keeps current between review points.
+   - What it suggests: the builder's proposal. When a package is committed, the same commit ticks it in the record and rewrites the next action.
+4. A review before the review point. The builder's turn ended without a handover, and the tool woke this session all the same. The owner used the wait, so its findings and the reviewer's reach the builder together and one round of handover and return is saved. The framework has no place for this and does not forbid it. For a human owner the same moment is a status note they need not read.
+5. A restart between two messages worked: the builder's note 47. It repeated the start steps in one command, and the handover section it had written for a stranger served its own author.
+6. Reading after the change of plan: the builder read the checkpoint playbook anew and the record once. The rest came from its summary. The routine base at `c92cc3a` is 17,500 bytes: `AGENTS.md` 6,238, record 5,270, context 5,992. The project's field notes are 38,032 bytes.
+7. The delegate cost the human nothing this time. The change of plan touched no kept item, and the builder took the owner session's product decisions as the recorded roles say.
+
+The builder's notes 45 to 52, one line each: acceptance against the builder's own list of gaps, which it calls the most important note of this field test (45); a released statement that was wrong, for which the framework has no word (46); a restarted session (47); the start steps after a compaction and a record that stood still (48); evidence whose measuring tool later proved faulty (49); tests passed and the nails were under the skin (50); acceptance by a document that the builder's tool writes (51); a revision hash inside a generated document is content and not host status, context at 5,992 bytes, and two task lists for the same work (52).

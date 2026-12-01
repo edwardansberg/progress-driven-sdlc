@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-9
+State revision: build-10
 Status: Implementing
 Current gate: None here. In the project, the builder works on a second pass at the complete body; movement is postponed.
-Next action: Agent: after each turn of the project session, inspect the project repository, add to the field notes and decide what the owner decides. Before the next acceptance, compare the builder's audit with the app region by region, and ask the human to look. Human: nothing until then.
+Next action: Agent: after each turn of the project session, inspect the project repository, add to the field notes and decide what the owner decides. At the handover, run the sample again, read the audit's shape matches again, walk the regions in the app, and ask the human to look before accepting. Human: nothing until then.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -39,9 +39,9 @@ Human-facing scope: when the project reaches its final release, the human gets a
 
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
-  - Goal 1, explorable body: accepted by this session, merged and released as version 0.1.0 on 2026-12-01, receipt `live-2026-12-01` in the project.
-  - Goal 2, complete body: accepted by this session, merged and released as version 0.2.0 on 2026-12-01, receipt `live-2026-12-01.2`. The acceptance came too early: the human saw that the face has no muscles and almost no nerves.
-  - Goal 3, complete body, second pass: an audit against a full reference, then everything missing; in progress in the first builder session, which continues on the human's preference.
+  - Goal 1, explorable body: accepted, released as 0.1.0 on 2026-12-01, receipt `live-2026-12-01`.
+  - Goal 2, complete body: accepted too early, released as 0.2.0, receipt `live-2026-12-01.2`. The human saw a face without muscles and almost without nerves.
+  - Goal 3, second pass: the builder's audit and 1,124 more parts are on its branch, not handed over. This session sent an early review. It accepts with its own [sample](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample.md), a walk through the app and the human's look.
   - Movement: postponed by the human on 2026-12-01.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
@@ -52,11 +52,11 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-01; details are in the field notes.
 
-- The first project session set the project up as the start page says and built goal 1. This session tried the result from a fresh clone and accepted commit `70d200a`.
-- The release of version 0.1.0 followed the default order: closeout on the branch, merge, release, receipt, then a documents-only change. This session opened the public site and saw the model load.
+- Setup followed the start page, and both releases the default order: closeout, merge, release, receipt, then a documents-only change. This session tried each result from a fresh clone and opened the public site.
 - Reading weight: a first session that is handed a whole goal read 52,710 bytes of framework text at its start. The routine base in the project was 13,984 bytes after the first goal and 15,830 after the second, with no workstream open.
 - The authority page's two sentences on relayed agreements conflict, and the framework has no word for a delegate of the human. Both cost the human messages.
 - This session accepted "Complete body" on criteria that came from the builder's own list of gaps. No outside reference defined complete, and the human found the gap with one look.
+- In the second pass the builder's audit read two outside references by its own rules and counted about a dozen missing structures as present. This session's sample and a read of all 209 shape matches found them.
 - One tool and one model again. This session knows the framework's history; the project sessions do not.
 
 ## Human review and next gate
