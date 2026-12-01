@@ -208,3 +208,23 @@ Findings:
 7. The delegate cost the human nothing this time. The change of plan touched no kept item, and the builder took the owner session's product decisions as the recorded roles say.
 
 The builder's notes 45 to 52, one line each: acceptance against the builder's own list of gaps, which it calls the most important note of this field test (45); a released statement that was wrong, for which the framework has no word (46); a restarted session (47); the start steps after a compaction and a record that stood still (48); evidence whose measuring tool later proved faulty (49); tests passed and the nails were under the skin (50); acceptance by a document that the builder's tool writes (51); a revision hash inside a generated document is content and not host status, context at 5,992 bytes, and two task lists for the same work (52).
+
+## Second pass: the handover and the owner's check, 2026-12-01
+
+Observed in the project at `ce4f33a`, draft pull request 6, and in the app run from a clean copy of that commit.
+
+- The handover answered each of the owner's six points and said where it did not follow them, with the reason. It also reported what the builder's own reviewer had found: sets that held the wrong parts, boxes that were wrong for a third of the objects, 26 structures in no list.
+- The owner's check, with one version of its lookup for both commits: 575 of 641 sample structures at `c92cc3a`, 590 at `ce4f33a`. Of the 51 still missing, the audit names 43. The structures behind every pair that the owner had questioned are parts now. All twelve cranial nerves are parts. Eleven regions were walked in the app, and the search found parts under other names.
+- The human said, in this session: one long session without new sessions is a goal of the framework, and the test of a fresh session waits.
+
+Findings:
+
+1. Three checks found three different kinds of defect. The builder's reviewer, a fresh agent with the code, found wrong sets and wrong boxes. The owner, with its own list and the audit's printed decisions, found wrong pairs and names that nobody could search. The human, with one look, had found the missing face. None of the three would have found what the others did.
+2. A stricter yardstick made the result look worse while it got better. The published count of missing structures rose from 785 to 1,407, because named branches of nerves and vessels now count. The handover says so in one sentence. A reader who compares the two numbers without it sees a loss.
+   - What it suggests: when the measure changes, the report gives the old result by the new measure, or says that the two cannot be compared.
+3. The accepting side's tool is unverified work too. The owner's lookup was repaired three times in one day: sides inside a name, sets, then hyphens and other names. Each repair moved the count. Two of its counts in the entry above this one came from different versions and could not be compared; the comparison had to be run again.
+4. Declining with a reason worked. The owner had written that a reason in the handover may stand in for doing a point. The builder used that for 41 structures. For about a dozen the reason is only that no source has the part, which explains why it was not taken and not why it was not drawn. The owner accepted it for this pass and named it as a subject for the next goal.
+5. A question for the human came up inside a technical report. The standard list of anatomy is published under a licence that forbids changed versions, and the audit prints about 1,400 of its names. The builder wrote that this is the owner session's to decide, "or the human's". No rule tells a delegate which of the two. This session passed it on, because it is a question of law about a repository in the human's name.
+6. The host cancelled a check again, the third time in this project. The builder's record says "Pending" and the host says "cancelled". Neither word tells the reader that nothing failed and nothing was verified.
+7. The human looks before the delegate accepts. This session promised that after its early acceptance had failed. The framework has no form for it: the briefing below asks for a look, which is not an acceptance, and for two decisions, which are not about this result.
+8. Long sessions. This session has been compacted more than once and resumed each time from the tool's summary, the record, the notes and the working tree. The builder's session was compacted once and restarted once. Nothing was lost that the records did not hold. What did go stale was text inside the records: one sentence here, the whole plan section there.
