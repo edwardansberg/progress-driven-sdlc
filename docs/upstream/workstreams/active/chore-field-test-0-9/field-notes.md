@@ -122,3 +122,21 @@ Findings:
 3. The builder's notes 23 to 39, one line each: closeout before merge held (23); a live check does not belong among the acceptance criteria (24); which merge method keeps the record true (25); the size limit against "do not condense the finished record" (26); the documents change after a release collides with a next goal that starts at once (27); a kept item that reaches the builder through the owner (28); dates and time zones (29); one status for a goal that is half built and half waiting (30); the second plan was quick (32); context forces out its own template fields (33); where a long list of downloads belongs (34); from Blocked back to work without ceremony (35); a review costs a wait, twice (38); a word to merge that arrived between two reports (39).
 4. The size limit of context is the most frequent friction in the builder's notes: 5, 20, 26, 33 and 34. Context stands at 5,992 of 6,000 bytes for the second time.
 5. The project's field notes are 26,524 bytes after two goals. They are outside the routine base, but a fresh session that continues them has to read some of them. Watch what the next session reads.
+
+## The project's second release, and the end of the first session, 2026-12-01
+
+Observed in the project at main `57fd4de`, tag `live-2026-12-01.2`, and on the public site.
+
+- The order held again: closeout `0f5d176`, merge `57fd4de`, release from the main version, receipt on the merged commit, in about three minutes. The second release of the day took the name `live-2026-12-01.2`, as the release playbook says.
+- The receipt names the rollback target, `live-2026-12-01` at `1b93d13`, each check with its result, that the licence files of every source are served, and what was not checked.
+- `git log live-2026-12-01.2..origin/main` is empty: nothing that was accepted waits for a release.
+- This session opened the public address: the new place "Lungs" and all three credits are there.
+- A second documents-only pull request followed, and this session gave the word to merge it.
+- The first builder session ended its work on request. It left a handover in the reset record: what to read first, what a new session cannot see in the code, proposals for the next goal, and what is still unchecked. The record is 3,600 bytes. It points to the open documents pull request without stating its status: "one may be open", with the command that asks the host.
+
+Findings:
+
+1. The routine base with no workstream open is now 15,830 bytes: `AGENTS.md` 6,238, the record 3,600, context 5,992.
+2. The reset record became a handover note. The close playbook asks only for the last outcome, the accepted candidate and the archive link. The builder added a section "For the session that takes the next goal". It is useful, and the framework has no place for it; context is full, and `docs/dev/` is the product's.
+3. The tool does not let this session start a project session on a turn that the human did not start. A fresh session for the next goal needs one message from the human here. For an owner that is an agent, starting a session is not a free action.
+4. The project's field notes are 29,623 bytes, and the handover tells the next session to go on with them.
