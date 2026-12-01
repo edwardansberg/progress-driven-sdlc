@@ -270,3 +270,22 @@ Findings:
 3. The plan as a review point paid before anything was built. The questions that the last goal met at its end, what the yardstick is and who reads it, were settled here in an hour between two sessions, without the human.
 4. The briefing for a plan had the same form as one for a result: one paragraph, three questions marked as the owner's, one recommendation against. The form carried a plan as well.
 5. The host's queue has now held a check four times in this project, twice at a release. The release order makes a release wait for a run that nobody in the project can speed up. The framework is silent on how long to wait and on what to do meanwhile; the builder went on with the next goal, which was right.
+
+## The third release and an early look at movement, 2026-12-02
+
+Observed in the project: receipt `live-2026-12-02` on `ebe5f59`, the public site, and the first slice of movement at `dc31680` on the branch of draft pull request 7, run from a clean copy.
+
+- The release followed the order again. The host cancelled the macOS check on the merged commit; the builder ran it again and did not release on the cancelled run. This session asked the public site what it serves: the released model, 3,021 parts.
+- The receipt has a line "Known after the release": one sentence of the About text is untrue and is corrected on the next branch.
+- The first slice has a switch, four sliders, and a display with the three kinds of parts and a fourth, "1918 and today differ". For elbow and knee, every muscle of this session's sample is shown in the role that the sample expects.
+
+Findings:
+
+1. A note that did not come. The turn in which the builder released version 0.3.0 and built the first slice ended without a note reaching this session. A message of this session was waiting in the builder's queue and started its next turn at once, and the only note described that turn: the correction of one sentence. This session learned of a release from Git and the host. The rule "inspect the repository; it wins over prose" is what found it.
+   - What it suggests, for anyone who follows another session: the absence of a note is not the absence of an event. Inspect at every wake-up, whatever the note says.
+2. A released statement that is wrong now has a place. The builder's note 46 had no word for it. Its third receipt carries "Known after the release", with what is untrue and where the correction is. The release playbook's list for a receipt could take that line.
+3. The early look found three things that no test of the plan would have found: parts with geometry on both sides of the body, which belong to no limb and stay in the air when a limb moves; a length "longer" beside a muscle that "works"; ligaments marked tight by the direction of a movement and not by its end. The builder's test said that a joint marks parts of its own side only. Parts without a side fell through it.
+   - The order of the check was: look, then count. A faint line in the picture led to a query over the data, which named 17 parts.
+4. The sample confirmed more than it corrected this time. Its one difference from the textbook of 1918 was already marked by the builder as a difference between 1918 and today, which was one of the owner's additions to the plan.
+5. A quality that nobody had written down. The display follows the direction of the movement: bending marks the benders, moving back marks the straighteners. The plan does not say so and the owner had not asked for it. It is what the human's sentence "see how muscles work" needs, and it was found by using the thing.
+6. The reviewer's window. The browser pane was narrow, the app showed its narrow layout, and the first screenshot was of a legend that covered the body. A check of a page depends on the size of the window that checks it; this one was set to a desktop size on purpose after that.
