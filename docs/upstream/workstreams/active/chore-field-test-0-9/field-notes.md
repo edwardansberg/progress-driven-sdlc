@@ -252,3 +252,21 @@ Findings:
 5. The gaps of the model became an accepted, postponed problem by the human's word: "it is enough to keep those small missing pieces noted and their lack communicated". The debt list is the framework's home for exactly that.
 6. The plan as a review point under direct execution. The agreement lets the builder plan and build without a stop. For this goal the owner asked to see the plan first, because the last goal failed at its criteria and not at its build. The framework allows a stricter choice for one goal; it does not suggest when to make it.
 7. The owner's sample came before the builder's plan this time. The first sample was written after the builder's audit existed and before the owner read one of its documents. This one precedes any evidence.
+
+## Movement: the plan as a review point, 2026-12-02
+
+Observed in the project at main `ebe5f59` and on the branch `dev/feat-movement-mode` at `af315ba`, draft pull request 7.
+
+- The order held a third time: closeout `0be26ff`, the three checks on it, merge as `ebe5f59`. The release of version 0.3.0 waits for the check on the merged commit, which the host has queued.
+- The builder planned movement and stopped: status "Awaiting plan approval", gate "The owner session's word on the plan". It is the first use of that status in this project.
+- The plan carries the human's requirement in the human's words with its date, names an outside reference and says which one it does not use and why, gives each assumption an early test, asks for an early look by the owner, and turns the human's first wish, that an agent can extend the app from its documents, into a criterion: a sub-agent with no other context adds a movement.
+- This session approved the plan in one turn, with five additions.
+
+Findings:
+
+1. A quotation that was born from a paraphrase. The plan put "see which muscles work and which are stretched" in quotation marks as the human's first request. The human wrote "see what muscles get tension and what muscle relaxes". The path: this session's kickoff put the request into its own words; the builder wrote them into context as "the owner's description"; the plan, after a compaction, quoted the description as the human. The meaning survived, the words did not, and each step was honest.
+   - What it suggests: a quotation of the human names where it can be checked, the session and the date, and is copied from there and not from another document. A relayed request says which sentences are the human's and which are the relay's.
+2. A reviewer's memory is not evidence either. This session remembered the open textbook that the plan rejects as free for any use, and was about to say so. The publisher's page says non-commercial; the builder was right. The rule that another agent's report is not one's own check has a twin: one's own recollection is not a check.
+3. The plan as a review point paid before anything was built. The questions that the last goal met at its end, what the yardstick is and who reads it, were settled here in an hour between two sessions, without the human.
+4. The briefing for a plan had the same form as one for a result: one paragraph, three questions marked as the owner's, one recommendation against. The form carried a plan as well.
+5. The host's queue has now held a check four times in this project, twice at a release. The release order makes a release wait for a run that nobody in the project can speed up. The framework is silent on how long to wait and on what to do meanwhile; the builder went on with the next goal, which was right.

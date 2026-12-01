@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-12
+State revision: build-13
 Status: Implementing
-Current gate: None for the human. In the project, the builder closes, merges and releases version 0.3.0 on this session's words, then plans movement and hands the plan to this session.
-Next action: Agent: check the release on the public site and tell the human; review the plan for movement; accept movement with the movement sample, an own trial and the human's look. Human: nothing until movement can be tried.
+Current gate: None for the human. In the project, the release of version 0.3.0 waits for the check on the merged commit, and the builder builds movement on a plan that this session approved.
+Next action: Agent: check the release on the public site and tell the human; look at the first slice of movement; accept movement with the movement sample, an own trial and the human's look. Human: nothing until movement can be tried.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -42,8 +42,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
-  - Goal 3, second pass: accepted at project commit `ce4f33a` on 2026-12-01, after this session's checks and the human's look. Merge and release as 0.3.0 are ordered.
-  - Goal 4, movement: the plan is a review point for this session.
+  - Goal 3, second pass: accepted at project commit `ce4f33a` on 2026-12-01, after this session's checks and the human's look; merged, release ordered.
+  - Goal 4, movement: plan approved on 2026-12-02; limbs and jaw first.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
