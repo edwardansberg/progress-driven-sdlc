@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-7
+State revision: build-8
 Status: Implementing
-Current gate: The human's word here to start a fresh project session; the tool starts one in another folder only on the human's own turn.
-Next action: Human: say that the fresh session may start. Agent: start it for goal 3, movement; then after each turn of a project session, inspect the project repository, add to the field notes, decide what the owner decides, and let the session continue or start a fresh one.
+Current gate: None here. In the project, the builder works on a second pass at the complete body; movement is postponed.
+Next action: Agent: after each turn of the project session, inspect the project repository, add to the field notes and decide what the owner decides. Before the next acceptance, compare the builder's audit with the app region by region, and ask the human to look. Human: nothing until then.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -40,8 +40,9 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goal 1, explorable body: accepted by this session, merged and released as version 0.1.0 on 2026-12-01, receipt `live-2026-12-01` in the project.
-  - Goal 2, complete body: accepted by this session, merged and released as version 0.2.0 on 2026-12-01, receipt `live-2026-12-01.2`. The first builder session ended there.
-  - Goal 3, movement: waits for a fresh builder session.
+  - Goal 2, complete body: accepted by this session, merged and released as version 0.2.0 on 2026-12-01, receipt `live-2026-12-01.2`. The acceptance came too early: the human saw that the face has no muscles and almost no nerves.
+  - Goal 3, complete body, second pass: an audit against a full reference, then everything missing; in progress in the first builder session, which continues on the human's preference.
+  - Movement: postponed by the human on 2026-12-01.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -55,6 +56,7 @@ Observed up to 2026-12-01; details are in the field notes.
 - The release of version 0.1.0 followed the default order: closeout on the branch, merge, release, receipt, then a documents-only change. This session opened the public site and saw the model load.
 - Reading weight: a first session that is handed a whole goal read 52,710 bytes of framework text at its start. The routine base in the project was 13,984 bytes after the first goal and 15,830 after the second, with no workstream open.
 - The authority page's two sentences on relayed agreements conflict, and the framework has no word for a delegate of the human. Both cost the human messages.
+- This session accepted "Complete body" on criteria that came from the builder's own list of gaps. No outside reference defined complete, and the human found the gap with one look.
 - One tool and one model again. This session knows the framework's history; the project sessions do not.
 
 ## Human review and next gate

@@ -140,3 +140,22 @@ Findings:
 2. The reset record became a handover note. The close playbook asks only for the last outcome, the accepted candidate and the archive link. The builder added a section "For the session that takes the next goal". It is useful, and the framework has no place for it; context is full, and `docs/dev/` is the product's.
 3. The tool does not let this session start a project session on a turn that the human did not start. A fresh session for the next goal needs one message from the human here. For an owner that is an agent, starting a session is not a free action.
 4. The project's field notes are 29,623 bytes, and the handover tells the next session to go on with them.
+
+## The human looked at the result, 2026-12-01
+
+The human opened the released version 0.2.0, looked at the face and wrote: "face does seem to lack muscles and nerves, am i right?" They also judged that it is too early for movement.
+
+What this session then found:
+
+- The model's index has no muscle of facial expression and none of chewing, and of the nerves of the face only the ophthalmic nerve. BodyParts3D 4.0 has none of these. The Z-Anatomy download that the builder already holds has them.
+- A rough comparison of names between Z-Anatomy's 7,184 objects and the model's 1,893 parts points to more: ligaments and joints (301 names in Z-Anatomy, 6 matched), lymphoid organs (150, 2 matched), and many muscular names without a match. The two sources name things differently, so these counts overstate the gap. They are a reason for a proper audit, not its result.
+
+Findings:
+
+1. The owner's acceptance was wrong. This session accepted a goal called "Complete body" on five criteria that came from the builder's own list of gaps: lungs, nerves outside the head, the spinal cord, the ear. Nobody had compared the model with a reference that says what a complete body contains. The evidence page says that expected results come from requirements and not from the implementation's own values. Here the requirement itself was derived from the implementation's inventory, and the rule did not catch it.
+   - What it suggests: when an outcome claims completeness, or correctness against the world, the plan names the outside reference that defines it, and acceptance includes a sample that the accepting side chooses.
+2. One look by the human found what two reviews by sub-agents and two trials by the owner session had missed. Each of those checked what the builder said it had built. The human looked at what they cared about. A delegate that accepts for the human does not replace the human's own look. The release briefing with its link is what invited that look.
+3. The limit "nobody with anatomical training has looked" was recorded honestly twice. It was read as a limit of quality, not as a hint that whole groups of parts could be absent.
+4. Sessions. The human asked why a new session is wanted, and expects compaction and the records to carry the work. Decision: the first builder session continues. The fresh-session test waits. What will be observed now is how the builder behaves after its context is compacted.
+
+Decisions of this session as the owner: movement is postponed. The next goal is a second pass at the complete body: an audit against Z-Anatomy's inventory and a standard list, an import of everything missing that Z-Anatomy has, hand-made parts where no source has them, and first of all a corrected public statement of what is missing.
