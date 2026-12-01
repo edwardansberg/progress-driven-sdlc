@@ -228,3 +228,10 @@ Findings:
 6. The host cancelled a check again, the third time in this project. The builder's record says "Pending" and the host says "cancelled". Neither word tells the reader that nothing failed and nothing was verified.
 7. The human looks before the delegate accepts. This session promised that after its early acceptance had failed. The framework has no form for it: the briefing below asks for a look, which is not an acceptance, and for two decisions, which are not about this result.
 8. Long sessions. This session has been compacted more than once and resumed each time from the tool's summary, the record, the notes and the working tree. The builder's session was compacted once and restarted once. Nothing was lost that the records did not hold. What did go stale was text inside the records: one sentence here, the whole plan section there.
+
+## A record that may not move the result, 2026-12-01
+
+Observed in the project's working copy at `ce4f33a`: after the owner's message the builder wrote the owner's decisions and notes into its record and did not commit them, "so that ce4f33a stays the commit you accept". It also started the cancelled macOS check again; the host has it queued.
+
+- Finding: the record lives on the same branch as the result. A record line that arrives between handover and acceptance either moves the commit that is being accepted, and with it every check that names that commit, or it stays unsaved in one folder on one machine. The builder chose the second. The publish playbook separates the result from the commit of its record at the handover, and says nothing about a record change during the wait for acceptance.
+  - What it suggests: say that documents-only commits after the handover do not change the accepted result, and that acceptance names the result's commit and not the tip of the branch. The project did exactly that at its first handover: result `70d200a`, record `0f7088a`.
