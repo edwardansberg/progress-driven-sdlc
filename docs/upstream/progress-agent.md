@@ -1,6 +1,6 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-8
+State revision: build-9
 Status: Implementing
 Current gate: None here. In the project, the builder works on a second pass at the complete body; movement is postponed.
 Next action: Agent: after each turn of the project session, inspect the project repository, add to the field notes and decide what the owner decides. Before the next acceptance, compare the builder's audit with the app region by region, and ask the human to look. Human: nothing until then.
@@ -46,7 +46,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
-Agent execution: the tester's notes are the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md). The project agent keeps its own in the project, `docs/field-notes.md`. After a lost context, this record and those notes are the memory: read both, then look at the project repository and at the linked sessions. A project session that grows long is replaced by a fresh one, which resumes from the project's records; that is part of the test.
+Agent execution: the tester's notes are the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md). The project agent keeps its own in the project, `docs/field-notes.md`. After a lost context, this record and those notes are the memory: read both, then look at the project repository and at the linked sessions. The builder session continues through compaction, as the human prefers; a fresh session that resumes from the records stays untried.
 
 ## Evidence and unresolved risks
 

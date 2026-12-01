@@ -159,3 +159,20 @@ Findings:
 4. Sessions. The human asked why a new session is wanted, and expects compaction and the records to carry the work. Decision: the first builder session continues. The fresh-session test waits. What will be observed now is how the builder behaves after its context is compacted.
 
 Decisions of this session as the owner: movement is postponed. The next goal is a second pass at the complete body: an audit against Z-Anatomy's inventory and a standard list, an import of everything missing that Z-Anatomy has, hand-made parts where no source has them, and first of all a corrected public statement of what is missing.
+
+## After the correction, 2026-12-01
+
+Observed in the project at commit `0224ed0` on the branch `docs/readme-missing-parts`, draft pull request 5, and in this session itself.
+
+- The builder answered the owner's message within the same turn with a documents-only change. Its new list names eight groups of missing parts; the list it replaces named three.
+- This session checked the new list against the model's index: no part is named after a muscle of the face or of chewing, the facial or the trigeminal nerve, the thyroid, parathyroid or parotid gland, a tonsil, a nail, the pericardium, the pleura, a meniscus or anything lymphatic. Of the coverings of the brain there is one fold, the tentorium.
+- It also checked the import: every one of the 2,234 meshes of BodyParts3D 4.0 belongs to a part of the model. The gaps are the source's own, not parts that the import dropped.
+
+Findings:
+
+1. A list of what is missing is a claim, and nobody had checked it. The README's "Not in the model" named three groups. It was written from what the builder had decided not to build, not from a comparison. Asked with doubt, the builder found eight groups within minutes, from the index alone. The evidence rules ask what was verified. A statement of absence reads as modesty and escapes that question.
+   - What it suggests: a statement of what a result lacks needs its own check, or the label "known gaps, not a complete list".
+2. This session's own compaction. Its context was compacted in the middle of this turn: the notes were written and the record and the briefing were edited, with nothing saved to Git yet. What carried the work: the tool's summary, the record, and the inspection of the working tree, which showed three changed files and so the step to resume at. The field notes were too large to be shown again; this session re-read them, 22 KB. One stale sentence had survived in the record: a long project session "is replaced by a fresh one". Comparing the record with the human's last message caught it.
+   - What it suggests: the lost-context rule holds when the working tree is inspected first, and "record first, then reply" is what makes that possible. A record that is edited but not saved is thin protection: it lives in one folder on one machine.
+3. A reply that owes an answer and a briefing. The human's message held a question, "why do you want a new session?", and an observation that changed the plan. The checkpoint page says that the message matches the saved briefing apart from the status line, and that ordinary answers do not replace a briefing. It does not say where the answer goes when one reply owes both. This session saved the answer as a second paragraph of the briefing.
+   - What it suggests: one sentence that says whether an answer to the human's question is saved with the briefing or only accompanies it.
