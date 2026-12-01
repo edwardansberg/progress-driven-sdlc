@@ -104,3 +104,21 @@ New observations:
 2. The builder waits for the human on a kept item while the human talks to the owner session. The human had already given that word here. This is the third message that the missing delegate rule costs.
 3. The second goal's branch is stacked on the documents branch, because both were open at once. "One draft pull request per workstream" held; the framework says nothing about a second branch for upkeep that is open at the same time.
 4. The builder's handover to the owner session reached this session only as 397 characters. A delegate needs the published briefing; the builder says so itself and names the file.
+
+## Second goal: handover and acceptance, 2026-12-01
+
+Observed in the project on the branch `dev/feat-complete-body` at `d390b0b`; the result is `80234f3`. The documents pull request was merged on this session's word as `d8d9b26`.
+
+- The human's own line on share-alike data arrived in the project session. The builder recorded it in context and only then downloaded Z-Anatomy.
+- The result: the lobes of the lungs, 200 nerves and ganglia and the spinal cord with its roots from Z-Anatomy, moved to fit the body; a middle and inner ear modelled by hand. Each source has a directory of its own with licence and credit, and each part names its source.
+- The handover briefing gave its limits in numbers: the fit agrees within 3 mm at the median and 18 mm at worst; 7 % of the nerve points lie inside a bone; nobody with anatomical training has looked.
+- This session tried the result from its review copy: 85 tests passed, and the three new places, the search and the About dialog showed what the briefing said. It accepted `80234f3`, gave the words to merge and to release version 0.2.0, kept the single index, and added a later goal for the structures that are still missing.
+- It asked the builder to end its session after the release, so that a fresh session takes the next goal from the records alone.
+
+Findings:
+
+1. A check that needs a specialist nobody has. The owner's acceptance rests on the builder's measurements for what neither can judge: whether the shapes are anatomically right. The record says so plainly, "not checkable by this team". The framework's "human checks need human evidence" has no word for this case; the builder's notes 36 and 37.
+2. A briefing with two addressees. The builder wrote one briefing for the human's decision and for the owner session's; its note 31. With a delegate, a briefing has more than one reader.
+3. The builder's notes 23 to 39, one line each: closeout before merge held (23); a live check does not belong among the acceptance criteria (24); which merge method keeps the record true (25); the size limit against "do not condense the finished record" (26); the documents change after a release collides with a next goal that starts at once (27); a kept item that reaches the builder through the owner (28); dates and time zones (29); one status for a goal that is half built and half waiting (30); the second plan was quick (32); context forces out its own template fields (33); where a long list of downloads belongs (34); from Blocked back to work without ceremony (35); a review costs a wait, twice (38); a word to merge that arrived between two reports (39).
+4. The size limit of context is the most frequent friction in the builder's notes: 5, 20, 26, 33 and 34. Context stands at 5,992 of 6,000 bytes for the second time.
+5. The project's field notes are 26,524 bytes after two goals. They are outside the routine base, but a fresh session that continues them has to read some of them. Watch what the next session reads.

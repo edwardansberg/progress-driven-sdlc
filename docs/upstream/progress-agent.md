@@ -2,8 +2,8 @@
 
 State revision: build-6
 Status: Implementing
-Current gate: None here. In the project, version 0.1.0 is released; the next goal waits for the human's own word on share-alike data in the project session.
-Next action: Agent: after each turn of a project session, inspect the project repository, add to the field notes, decide what the owner decides, and let the session continue or start a fresh one. Owner: write the approval of share-alike data in the project session.
+Current gate: None here. In the project, version 0.1.0 is released and the builder works on the next goal; the human wrote the approval of share-alike data in the project session on 2026-12-01.
+Next action: Agent: after each turn of a project session, inspect the project repository, add to the field notes, decide what the owner decides, and let the session continue or start a fresh one. Human: nothing, until a release is out or a kept decision comes up.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
