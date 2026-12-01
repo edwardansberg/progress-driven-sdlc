@@ -76,3 +76,31 @@ Findings from the owner's side:
 4. The way to try the result was a set of commands, and for an owner that is an agent this was the right form: under a minute from clone to a running app.
 5. Context at its limit. The builder's context stands at 5,975 of 6,000 bytes, of which 2,300 are the two quoted agreements; its notes 5 and 20. "In the human's words" and the size limit collide.
 6. A check that the host cancelled, the builder's note 22: none of Passed, Failed, Skipped and Pending fits a job that the host cancelled in its queue.
+
+## The project's first release, 2026-12-01
+
+Observed in the project at main `1b93d13`, tag `live-2026-12-01`, and on the public site.
+
+What happened after the owner's three words:
+
+- Closeout on the branch, commit `566f197`; merge of pull request 1 as `1b93d13`; release by the project's release workflow from the main version; receipt tag on the merged commit. About three and a half minutes from the closeout commit to the receipt.
+- The receipt's message has all that the release playbook lists: environment, version, whose word, who deployed and who verified, "rollback target: none; this is the first release", each check with its result, and what was not checked.
+- This session opened the public address itself: the page loads and shows the model.
+- A documents-only pull request followed, with the verified runbook and the README's link to the site. It asked for no acceptance, only for the word to merge. This session looked at its three files and gave that word.
+- The builder went on with goal 2 at once and built what needs no new data: support for several data sources, and a middle and inner ear modelled by hand and marked as schematic. For the share-alike download it waits for the human's own word and downloads nothing.
+
+What held from the corrections of round 5:
+
+1. The reset record on the main version names no pending merge and no pending release.
+2. The closeout line reads "Release receipts: annotated `live-*` tags", the convention and nothing else.
+3. The runbook's "Last verified" line is a dated note of the release, with commit and receipt.
+4. The documents after the release came as routine upkeep, not as a new goal with its own acceptance.
+5. Acceptance, merge and release were asked for and given as three separate words; no button was involved, because the owner is a session.
+6. No tracked document on the main version states upload, merge or release status.
+
+New observations:
+
+1. Size of the routine base with no workstream open: `AGENTS.md` 6,238 bytes, record 1,771, context 5,975, together 13,984. The project's own field notes are 16,488 bytes and growing; they are outside the routine base only because no rule tells a session to read them.
+2. The builder waits for the human on a kept item while the human talks to the owner session. The human had already given that word here. This is the third message that the missing delegate rule costs.
+3. The second goal's branch is stacked on the documents branch, because both were open at once. "One draft pull request per workstream" held; the framework says nothing about a second branch for upkeep that is open at the same time.
+4. The builder's handover to the owner session reached this session only as 397 characters. A delegate needs the published briefing; the builder says so itself and names the file.
