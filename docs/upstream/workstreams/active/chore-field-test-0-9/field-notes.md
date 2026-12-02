@@ -372,3 +372,15 @@ Findings:
 1. A second reference settled what two agents' memories could not. Nobody was asked to believe anybody. The cost was one small turn and one forced stop.
 2. The result under review moved after the handover, by the owner's own word. The acceptance will name the later commit. What was tried in the app was the earlier one, and the record says which check belongs to which commit.
 3. The builder's notes say how the book was read: the publisher's site and its host refuse automated readers, so the texts came through a public interface of another archive that offers them to programs. The notes name the interface, and nothing of the text is stored. The framework has no rule on how an agent may read a source for research; the builder wrote down what it did, which let the owner judge it.
+
+## The human's try of movement, and a decision handed back, 2026-12-02
+
+The human tried the Move mode in this session's preview and wrote: "proceed with whatever order you prefer. i can move arms, legs and jaw in move mode." This session accepted the result at project commit `6fcf353`, gave the words to merge and to release version 0.4.0, set the order it had recommended, and named the second part of movement as the next goal, with the plan as a review point again.
+
+Findings:
+
+1. The human handed a decision back. The briefing had offered three orders with a recommendation; the answer was "whatever order you prefer". Because the recommendation and its reason were written down before the answer, "whatever you prefer" has a content that can be checked later. Without a recorded recommendation it would have been a blank cheque.
+   - What it suggests: a line in the checkpoint playbook. When the human leaves a choice to the agent, the agent records which option it takes and that the human left it open, in the human's words.
+2. The human's report of a look was one plain sentence about what worked. It is neither praise nor an acceptance, and it was enough for a delegate to accept on, together with its own checks. The framework's rule that vague praise is no approval did not apply, because nothing was asked of the human except to look.
+3. The human's look came after two forced stops and two restarts by the human. From their side the last day was: one decision on a plan they never saw, two "Try again", one look. The owner session carried the rest. That is the cooperation the long-session goal describes, and its price was the allowance.
+4. A goal's limits travelled into the next goal without loss. What the builder's review had left open is the scope of the second part, in the roadmap, in the briefing to the human and in the owner's order of weight.
