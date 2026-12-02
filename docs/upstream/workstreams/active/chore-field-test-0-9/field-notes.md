@@ -289,3 +289,20 @@ Findings:
 4. The sample confirmed more than it corrected this time. Its one difference from the textbook of 1918 was already marked by the builder as a difference between 1918 and today, which was one of the owner's additions to the plan.
 5. A quality that nobody had written down. The display follows the direction of the movement: bending marks the benders, moving back marks the straighteners. The plan does not say so and the owner had not asked for it. It is what the human's sentence "see how muscles work" needs, and it was found by using the thing.
 6. The reviewer's window. The browser pane was narrow, the app showed its narrow layout, and the first screenshot was of a legend that covered the body. A check of a page depends on the size of the window that checks it; this one was set to a desktop size on purpose after that.
+
+## A usage limit in the middle of a goal, 2026-12-02
+
+Observed in the project at `2301a82` on the branch of draft pull request 7, and in this session.
+
+- The builder's turn was cut by the usage limit of the human's plan, late on 2026-12-01. Before the cut it had saved and uploaded the three fixes from the owner's early look and its notes on the textbook's passages for the other joints. The three checks passed on that commit.
+- Its record names the next step exactly: which joints, in which order, and where the notes are. The record is 6,119 bytes, 119 over its limit, and the builder said so in its last message. The gate line still names a look that is done, and the saved briefing is the one before the pause.
+- This session was stopped by the same limit while it answered the builder's note. The human wrote two words, "Try again". This session repeated the session-start steps and found both repositories as the records describe them. It asked the data whether the first fix holds: no part is left outside its limb. Then it told the builder to continue.
+
+Findings:
+
+1. The work survived a stop of both sessions at once, because nothing of value was unsaved: small commits, uploaded, and a next action in the record. The rule for a session that ends before its review point did what it is for.
+2. The size limit and a forced stop pull against each other. At the moment when a complete state matters most, there is no time to move old lines out of the record. The builder chose a complete record over a short one and declared the excess. In a project nothing enforces the limit, so nothing failed.
+   - What it suggests: say that a save under a forced stop may exceed the limit, that it says so in the record, and that the next session brings it back under.
+3. The report of the pause lived in the conversation only. The briefing file was not replaced, so the repository tells a reader that the builder waits for a look. The tool passed on 400 of the report's 2,393 characters. The checkpoint playbook has a label for a briefing that could not be saved; the cut left no time for it.
+4. One limit, three roles. The human's plan pays for both sessions, so a limit stops the builder and its owner together, and only the human can start them again. A delegate cannot report a stop that stops the delegate. The human learned of it from the tool, not from a briefing.
+5. For the long-session goal: this session and the builder's have now come through compaction, a restart and a forced stop. Each time the records and the repository carried the work, and what went stale was text inside a record.
