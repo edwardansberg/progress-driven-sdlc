@@ -306,3 +306,26 @@ Findings:
 3. The report of the pause lived in the conversation only. The briefing file was not replaced, so the repository tells a reader that the builder waits for a look. The tool passed on 400 of the report's 2,393 characters. The checkpoint playbook has a label for a briefing that could not be saved; the cut left no time for it.
 4. One limit, three roles. The human's plan pays for both sessions, so a limit stops the builder and its owner together, and only the human can start them again. A delegate cannot report a stop that stops the delegate. The human learned of it from the tool, not from a briefing.
 5. For the long-session goal: this session and the builder's have now come through compaction, a restart and a forced stop. Each time the records and the repository carried the work, and what went stale was text inside a record.
+
+## Movement: all joints built, and a second early look, 2026-12-02
+
+Observed in the project at `77b5d84` on the branch of draft pull request 7, and in the app run from a clean copy.
+
+- After the forced stop the builder repeated its start steps and repaired its record before anything else: back under the limit, with the evidence moved to a verification file. Then it built the six other joints, dragging a limb in the view, the pose in the page's address, and the documents. The three checks pass on that commit.
+- Its turn ended "not a handover yet": two sub-agents were at work, one reviewing a fixed commit, one adding a movement from the document alone.
+- This session used the wait, as in the last goal. It read the eight tables against its own sample of movements, loaded twelve poses through the address, and dragged a forearm.
+
+What it found:
+
+- Of the 24 movements that sample and tables share, 19 agree muscle for muscle and ligament for ligament.
+- Four differences, all of one kind: today's teaching names a muscle or a ligament that the book of 1918 does not, or names less. The builder's own comparison had caught the opposite kind only.
+- One fault that anyone sees: when the arm moves, a nerve of the thigh and a strip of the thigh's skin are swept along with it. The resting hand hangs beside the thigh, and the rule "a point belongs to the nearest bone" gives the hand what belongs to the leg.
+
+Findings:
+
+1. Each fix answered the last fault exactly, and the next fault was its mirror. The first slice left parts behind; the test then said that no part is left behind; now too much is taken along. A test written from a fault checks that fault. What found both was a look at an unusual pose with every layer on.
+2. A comparison with a reference has a direction. "Where the old book and today's teaching differ" was read as: what the old book says and today's does not. The other half, what today's teaching says and the old book does not, needs a list made from today's side. The owner's sample was such a list.
+   - What it suggests: when a reference is old or partial by choice, the plan says so and names who covers the other side.
+3. A feature for users served the reviewer. The pose lives in the page's address, so twelve poses were twelve addresses and took minutes. The first early look had needed clicks and a search to reach one pose. A result that can be reached by an address can be reviewed, repeated and quoted.
+4. A record repaired first. The note of the forced stop had suggested that the next session brings an oversized record back under its limit. The builder did it unasked, as its first commit after resuming.
+5. The wait for the builder's reviewers is becoming the owner's review slot. Twice now the owner's findings and the reviewers' reach the builder in the same round. Nobody planned it; the tool wakes the owner whenever the builder's turn ends, also when the turn ends in waiting.

@@ -1,6 +1,6 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-14
+State revision: build-15
 Status: Implementing
 Current gate: None for the human. In the project, version 0.3.0 is released, and the builder builds movement on a plan that this session approved.
 Next action: Agent: follow the build of movement; accept it with the movement sample, an own trial and the human's look. Human: nothing until movement can be tried.
@@ -43,7 +43,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at project commit `ce4f33a` on 2026-12-01, after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
-  - Goal 4, movement: plan approved on 2026-12-02; limbs and jaw first. The first slice, elbow and knee, matched this session's sample; two-sided parts stayed behind.
+  - Goal 4, movement: plan approved on 2026-12-02. Fifteen joints are built, not handed over; 19 of 24 movements match the sample; the arm drags part of the thigh.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
