@@ -347,3 +347,18 @@ Findings:
 4. The builder asked the owner a question in the form of a checkpoint: two alternatives, consequences, a recommendation. Between two sessions the form worked as it does toward the human.
 5. What is poor is said three times: in the handover, in the app's help, in the roadmap's next part. The human reads it before looking. After the release that was accepted too early, each handover has named its limits more exactly than the one before.
 6. The owner asks the human for a look and for one decision, the order of the next goals. The builder had proposed an order and marked it as its own proposal in the roadmap; the owner recommends another. The roadmap's line "the owner session confirms it with the human" kept the choice where it belongs.
+
+## A second forced stop, at a review point, 2026-12-02
+
+Observed in the project at `481ed6c` and in this session.
+
+- The usage limit cut the builder again, in a small task: five rows to change after reading a second textbook. It had read the book and saved its notes. Its record's next action says what is read and what is not yet changed, as the owner had asked after the first stop. No row, test or count changed. The record stayed within its limit this time.
+- This session was stopped as well. Its preview, which the human needs for the look that the gate waits for, was gone with it. The human wrote "Try again"; this session restarted the builder and the preview.
+
+Findings:
+
+1. A lesson from the first stop was applied in the second. The owner had asked for the half-done step to be named in the record's next action, and the builder did it. The state after the second stop needed no reading of the conversation.
+2. A review path can stop with the session that offers it. "A preview that the agent runs" exists only while the agent's session runs. A human who comes to look after a stop finds nothing at the address. The framework names the review path in context; it does not say that the path must outlive the session or how the human starts it alone.
+   - What it suggests: where the human's look matters, the briefing also gives a way to see the result that needs no running agent, such as two commands or a released test version.
+3. The limit is a cost that the plan did not count. Both sessions draw on one allowance. The owner's own checks, many pictures of the model among them, used a large share of it. A check that reads data costs little and a check that looks costs much, and the look found the faults. That trade is real and nothing in the framework speaks of what a check costs.
+4. Two words from the human restarted the work twice. "Try again" names no action. It was read as: resume what the stop interrupted, and nothing more. The open look and the open decision stay open.
