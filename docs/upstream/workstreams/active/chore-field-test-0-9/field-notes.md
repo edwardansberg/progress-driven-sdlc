@@ -329,3 +329,21 @@ Findings:
 3. A feature for users served the reviewer. The pose lives in the page's address, so twelve poses were twelve addresses and took minutes. The first early look had needed clicks and a search to reach one pose. A result that can be reached by an address can be reviewed, repeated and quoted.
 4. A record repaired first. The note of the forced stop had suggested that the next session brings an oversized record back under its limit. The builder did it unasked, as its first commit after resuming.
 5. The wait for the builder's reviewers is becoming the owner's review slot. Twice now the owner's findings and the reviewers' reach the builder in the same round. Nobody planned it; the tool wakes the owner whenever the builder's turn ends, also when the turn ends in waiting.
+
+## Movement: the handover and the owner's check, 2026-12-02
+
+Observed in the project at `a01875b` on the branch of draft pull request 7, and in the app run from a clean copy.
+
+- The handover answers each finding of the owner's second early look and says where it did not follow one. It links a file with both sub-agents' reports, and in it every finding has a verdict: fixed, answered and not changed, open on the roadmap, open and small, or found right.
+- The reviewer, a fresh agent with the code and no browser, found what neither the builder nor the owner had: opening the mouth moved a band of the colon, the same slider values gave different poses, the two knees turned around lines 8 degrees apart.
+- The second sub-agent had the document for adding a movement and nothing else. It added the wrist's sideways movements, which are in the product now, and named seven places where the document was unclear.
+- The owner's check took one turn: its own run of the tests, twelve poses through the address, the tables against the sample, the review file. Nothing blocks. The acceptance waits for the human's look.
+
+Findings:
+
+1. The owner's rule was applied against the owner. The sample says that the builder's reference decides, and that where it is silent a difference stays open. On one muscle the comparison book is silent, the reviewer agreed with the owner, and the builder still added nothing "from memory". It asked for a second book. Two agents that remember the same thing are not a source; the builder said so in those words.
+2. A verdict for each finding is a form worth keeping. "Another agent's report is not your own check" tells an agent what a report is not. The review file shows what to do with one: say for each finding whether you confirmed it, changed something, or left it and why.
+3. The criterion that came from the human's first wish worked as a test. "An agent adds a movement from the document alone" produced a feature and a better document. It is the only criterion of this goal that an outsider carried out.
+4. The builder asked the owner a question in the form of a checkpoint: two alternatives, consequences, a recommendation. Between two sessions the form worked as it does toward the human.
+5. What is poor is said three times: in the handover, in the app's help, in the roadmap's next part. The human reads it before looking. After the release that was accepted too early, each handover has named its limits more exactly than the one before.
+6. The owner asks the human for a look and for one decision, the order of the next goals. The builder had proposed an order and marked it as its own proposal in the roadmap; the owner recommends another. The roadmap's line "the owner session confirms it with the human" kept the choice where it belongs.
