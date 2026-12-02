@@ -384,3 +384,18 @@ Findings:
 2. The human's report of a look was one plain sentence about what worked. It is neither praise nor an acceptance, and it was enough for a delegate to accept on, together with its own checks. The framework's rule that vague praise is no approval did not apply, because nothing was asked of the human except to look.
 3. The human's look came after two forced stops and two restarts by the human. From their side the last day was: one decision on a plan they never saw, two "Try again", one look. The owner session carried the rest. That is the cooperation the long-session goal describes, and its price was the allowance.
 4. A goal's limits travelled into the next goal without loss. What the builder's review had left open is the scope of the second part, in the roadmap, in the briefing to the human and in the owner's order of weight.
+
+## An outage of the host, and a second plan review, 2026-12-02
+
+Observed in the project: movement closed at `dbb45f3` on the branch of draft pull request 7; a new branch for the second part of movement at `6abe7fb`, with a plan and the status "Awaiting plan approval".
+
+- The host's checks did not run. This session asked the host's status page: a major outage of its Actions. The builder merged nothing and released nothing. It started the next goal's branch from the closed, unmerged commit, wrote that down as its own reversible decision, and left the draft pull request for the day the main version holds movement.
+- The plan for the second part came in the same form as the first, with one question for the owner: whether typical ranges may come from a federal regulation, read online. This session approved the plan and chose the regulation.
+
+Findings:
+
+1. An accepted result can wait on a third party. Accept, close, merge, release is the framework's order, and the step from close to merge needs the host's checks. With the host down, the human has an acceptance and no release. The builder waited, which is right. The framework names no other evidence for that case and no one who may decide to go without the host.
+   - What it suggests: say that the order waits when the host cannot check, that work on the next goal may go on from the closed commit, and that merging on other evidence is a decision of the human.
+2. The plan carried lessons that nobody asked it to carry. After two forced stops: "a slice is built so that a cut leaves the last upload whole". After the owner's sample: it "is read against the tables at the handover, not before". The builder protects the independence of the yardstick that will be held against it.
+3. A third kind of promise. The plan says what it will do well, what it leaves, and between them what will be "better than now, and still a drawing". Criteria that only pass or fail have no place for that middle. It was the most useful paragraph for the decision to approve.
+4. The owner asked for its early look to be made cheap: two addresses with the pose in them. The cost of a check has become part of how checks are ordered.

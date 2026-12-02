@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-18
+State revision: build-19
 Status: Implementing
-Current gate: None for the human. In the project, the builder closes, merges and releases movement as version 0.4.0 on this session's words, then plans the second part of movement.
-Next action: Agent: check the release on the public site and tell the human; review the plan for the second part of movement. Human: nothing until that part can be tried.
+Current gate: None for the human. In the project, movement waits for the host's checks before merge and release as 0.4.0; the builder builds the second part on an approved plan.
+Next action: Agent: check the release on the public site and tell the human; look at the first slice of the second part. Human: nothing until that part can be tried.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -43,8 +43,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at `ce4f33a` after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
-  - Goal 4, movement: accepted at `6fcf353` on 2026-12-02, after this session's checks and the human's try; merge and release as 0.4.0 are ordered.
-  - Goal 5, movement, second part: the plan is a review point.
+  - Goal 4, movement: accepted at `6fcf353` after this session's checks and the human's try; closed at `dbb45f3`; merge and release wait for the host.
+  - Goal 5, movement, second part: plan approved; six slices.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
