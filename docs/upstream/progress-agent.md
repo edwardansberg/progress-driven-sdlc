@@ -1,6 +1,6 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-16
+State revision: build-17
 Status: Implementing
 Current gate: The human's look at the project's Move mode, and one decision of the human: the order of the next goals.
 Next action: Human: try the Move mode and choose the order. Agent: after that look, accept or return movement, give the words to merge and to release, and follow the next goal.
@@ -43,7 +43,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at project commit `ce4f33a` on 2026-12-01, after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
-  - Goal 4, movement: handed over at project commit `a01875b`. It passed this session's checks; the acceptance waits for the human's look.
+  - Goal 4, movement: handed over at `a01875b`, completed by six rows at `6fcf353`. It passed this session's checks; the acceptance waits for the human's look.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -53,7 +53,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-02; details are in the field notes.
 
-- Movement at `a01875b`, checked on a clean copy: 146 tests and the smoke test pass; both sides tried through poses; the tables agree with the sample or mark the difference, one muscle open. Not verified: a touch screen; anatomy beyond one textbook of today.
+- Movement at `6fcf353`, checked on a clean copy: 146 tests pass; both sides tried through poses at `a01875b`; the tables agree with the sample or mark the difference. Not verified: a touch screen; anatomy beyond one textbook of today.
 - The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
 - Reading weight: a first session read 52,710 bytes of framework text; the project's routine base is 17,500 bytes.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.

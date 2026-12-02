@@ -362,3 +362,13 @@ Findings:
    - What it suggests: where the human's look matters, the briefing also gives a way to see the result that needs no running agent, such as two commands or a released test version.
 3. The limit is a cost that the plan did not count. Both sessions draw on one allowance. The owner's own checks, many pictures of the model among them, used a large share of it. A check that reads data costs little and a check that looks costs much, and the look found the faults. That trade is real and nothing in the framework speaks of what a check costs.
 4. Two words from the human restarted the work twice. "Try again" names no action. It was read as: resume what the stop interrupted, and nothing more. The open look and the open decision stay open.
+
+## Six rows after a second book, 2026-12-02
+
+Observed in the project at `6fcf353`: the builder read a second textbook of today to compare, and marked six more rows as differing from the book of 1918. Twenty rows are marked so now. The one muscle on which the owner's sample and the first comparison book had disagreed is settled: the second book says what the sample says. This session read the difference against the handed-over commit, which touches rows, their tests and two sentences that count them, and ran the tests on its copy: 146 pass.
+
+Findings:
+
+1. A second reference settled what two agents' memories could not. Nobody was asked to believe anybody. The cost was one small turn and one forced stop.
+2. The result under review moved after the handover, by the owner's own word. The acceptance will name the later commit. What was tried in the app was the earlier one, and the record says which check belongs to which commit.
+3. The builder's notes say how the book was read: the publisher's site and its host refuse automated readers, so the texts came through a public interface of another archive that offers them to programs. The notes name the interface, and nothing of the text is stored. The framework has no rule on how an agent may read a source for research; the builder wrote down what it did, which let the owner judge it.
