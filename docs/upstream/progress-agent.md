@@ -1,8 +1,8 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-21
+State revision: build-22
 Status: Implementing
-Current gate: None for the human. In the project, version 0.4.0 is released, and the second part of movement is at slice 2 of six.
+Current gate: None for the human. In the project, the builder hands over slices 1 to 3 of the second part of movement as a first part.
 Next action: Agent: follow the slices; at the handover, check with the movement sample and an own trial, then ask the human to look. Human: nothing until the second part can be tried.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
@@ -44,7 +44,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at `ce4f33a` after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
   - Goal 4, movement: accepted at `6fcf353` after this session's checks and the human's try; released as 0.4.0, receipt `live-2026-12-03`.
-  - Goal 5, movement, second part: plan approved; slice 2 of six is built.
+  - Goal 5, movement, second part: slices 1 to 3 of six are built and are handed over as a first part.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 

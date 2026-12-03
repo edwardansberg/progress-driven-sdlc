@@ -429,3 +429,18 @@ Findings:
 1. The receipt has grown by use. The release playbook lists environment, version, whose word, who deployed and verified, rollback target, checks and what was not checked. Over four releases this project added: the accepted commit and the closeout beside the released one, what became known after the release, and what is known to be poor. Each addition answered something that had gone wrong or been asked. They are candidates for the playbook's list.
 2. Whose word, twice. The receipt says "on the owner session's word of 2026-12-02, repeated on 2026-12-03". A word that waited a day behind an outage was confirmed before it was used. The framework says that approval in one context does not extend to the next; the builder had not been told to ask again, and the owner had repeated the word unasked. Both sides treated a stale word as needing a fresh one.
 3. A look that the owner did not take. Slice 2 was reported and not looked at, by decision: the handover is the place for the check, and the allowance is short. The record says which slice was looked at and which was not.
+
+## A note that waited for the human, and a handover in two parts, 2026-12-03
+
+Observed in the project at `997d7ad` on the branch of draft pull request 9: slice 3 of six, the trunk and the neck, with the builder's offer to hand over slices 1 to 3 as a first part. Its three checks passed on that commit. The documents change after the release is merged.
+
+- The builder's note reached this session only together with a message of the human: "have you not receive the message from builder again?" The tool had stopped waking this session after several of the builder's turns in a row, and held the note for the human's next message.
+- This session took the offer: a first part now. It asked the builder to do review, fixes and handover in one turn, and to start the next slice on a branch of its own afterwards.
+
+Findings:
+
+1. A precaution of the owner made the human the clock. After the forced stops, this session had asked the builder for one slice a turn. Each end of a turn has to wake the owner; the tool wakes it only so many times in a row without the human; then the human has to ask whether the message came. The saving of each slice was what protected the work, not the short turns. The order was withdrawn.
+   - What it suggests for work with more than one session: save often and end turns seldom. A turn ends for a decision, a handover or a real limit, as the framework says of sessions; the same holds between sessions.
+2. A criterion without a value. The plan asked that the time for a step of the trunk be measured, and set no value at which it fails. The builder measured, said that the plan gives it nothing to judge by, and handed the judgement to the owner. A measurement without a limit is evidence that somebody has to turn into a decision later; better at the plan.
+3. The offer of a handover in two parts was the builder's, on a word the owner had given in advance and with a condition: clearly better than the last version, and standing on its own. The builder argued the condition and gave both alternatives with their cost. A goal changed its shape in the middle without the human, inside limits that were set before.
+4. Honest rows. One row is left out because no text of today could be read for it, although the owner's sample has it from memory. The rule that neither side wins from memory held a second time.
