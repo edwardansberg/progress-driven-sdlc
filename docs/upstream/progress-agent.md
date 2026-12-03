@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-26
+State revision: build-27
 Status: Implementing
-Current gate: The human's second look at the whole second movement goal, handed over at `fc616f1` with the collarbone repaired.
-Next action: Human: try the whole goal in the preview. Agent: after that look, accept or return it; then the words to merge and to release, with a timed check meanwhile.
+Current gate: The builder's change after the human's second look, no view that moves by itself; then this session's check and acceptance.
+Next action: Human: none. Agent: check the builder's handover at 380 px, then accept or return it; then the words to merge and to release as 0.5.0. A timed check runs meanwhile.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -42,9 +42,9 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
-  - Goal 3, second pass: accepted at `ce4f33a` after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
+  - Goal 3, second pass: accepted at `ce4f33a`; released as 0.3.0, receipt `live-2026-12-02`.
   - Goal 4, movement: accepted at `6fcf353` after this session's checks and the human's try; released as 0.4.0, receipt `live-2026-12-03`.
-  - Goal 5, movement, second part: the human's look of 2026-12-03 passed trunk and neck and returned the collarbone. The whole goal, repaired, is handed over at `fc616f1` and passed this session's checks; one acceptance and one release.
+  - Goal 5, movement, second part: handed over whole at `fc616f1`; passed this session's checks. The human's looks: 2026-12-03 returned the collarbone, 2026-12-04 liked the whole and asked that the view never move by itself. One acceptance and one release.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
