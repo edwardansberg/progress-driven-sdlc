@@ -399,3 +399,19 @@ Findings:
 2. The plan carried lessons that nobody asked it to carry. After two forced stops: "a slice is built so that a cut leaves the last upload whole". After the owner's sample: it "is read against the tables at the handover, not before". The builder protects the independence of the yardstick that will be held against it.
 3. A third kind of promise. The plan says what it will do well, what it leaves, and between them what will be "better than now, and still a drawing". Criteria that only pass or fail have no place for that middle. It was the most useful paragraph for the decision to approve.
 4. The owner asked for its early look to be made cheap: two addresses with the pose in them. The cost of a check has become part of how checks are ordered.
+
+## The host returns, a third forced stop, and a cheap early look, 2026-12-03
+
+Observed in the project: draft pull request 7 with all three checks passed on `dbb45f3`; the second part of movement at `fe9ed1c`, slice 1 of six.
+
+- The host's checks came back. The accepted first part of movement had waited about a day for them, with the builder at work on the second part. This session asked the host itself and told the builder to merge and release first, before the next slice.
+- The usage limit stopped both sessions a third time. The human reset it and wrote: "please proceed (tell builder to continue)".
+- The early look at slice 1 took three addresses from the builder and three small pictures: the muscles between trunk and limbs no longer tear. No change was asked for.
+
+Findings:
+
+1. An accepted result can fall behind new work. While the host was down, the builder rightly went on. When the host returned, nothing in the framework said which comes first, the waiting release or the running slice. The owner decided: the release. A rule would be short: what is accepted and can be released is released before new work continues.
+2. The human has learned the restart. The first time they wrote "Try again"; the third time they named the relay: tell the builder to continue. The human now carries a step of the procedure in their head that no document describes: after a stop, the owner session must be told, and it tells the builder.
+   - What it suggests: for work with more than one session, the start page or the context names who restarts whom after a stop.
+3. The builder's report on the slice has a section that no rule asks for: what did not come out as planned. A count that was meant to fall barely fell; a first attempt was dropped. The evidence rules know Passed, Failed, Skipped and Pending for checks. They have no line for an assumption that was tested and did not hold, and that line was the most useful part of the report.
+4. The early look cost three pictures, because the builder had been asked for addresses. The first early look of the goal before had cost about thirty steps.
