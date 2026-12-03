@@ -444,3 +444,19 @@ Findings:
 2. A criterion without a value. The plan asked that the time for a step of the trunk be measured, and set no value at which it fails. The builder measured, said that the plan gives it nothing to judge by, and handed the judgement to the owner. A measurement without a limit is evidence that somebody has to turn into a decision later; better at the plan.
 3. The offer of a handover in two parts was the builder's, on a word the owner had given in advance and with a condition: clearly better than the last version, and standing on its own. The builder argued the condition and gave both alternatives with their cost. A goal changed its shape in the middle without the human, inside limits that were set before.
 4. Honest rows. One row is left out because no text of today could be read for it, although the owner's sample has it from memory. The rule that neither side wins from memory held a second time.
+
+## The first half of the second movement goal: handover and check, 2026-12-03
+
+Observed in the project at `05b06cb` on the branch of draft pull request 9; the result is `8c78c87`. The second half has begun on a branch of its own.
+
+- The builder did review, fixes, the right side and the handover in one turn, as asked, and a cut in the middle of it left a record that said "the handover of the first part is half done". The handover came in the turn after.
+- Its independent reviewer found one real fault: after the spine and another joint had moved, "Rest position" left the trunk bent. Fixed, with a test.
+- The owner's check: its own run of 188 tests and the smoke test, four poses through addresses, the new tables against its sample. Two rows differ and are sent back to be looked up. The acceptance waits for the human's look.
+- While the owner tried the poses, the human was in the same preview and clicked in it. The tool said so.
+
+Findings:
+
+1. The human and the delegate looked at the same thing at the same time. The preview pane is one page for both. The human's click changed the camera under the delegate's check, and the tool reported the click. Nothing was harmed. It shows that the review path is shared ground: the delegate should say when it is trying a result, and should leave the page in a plain state when it asks the human to look.
+2. The message that the builder had finished reached the owner three times in a row only with a push from the human. The human now watches the builder's session themself and tells the owner. The delegate was meant to save the human that watching.
+   - What it suggests: for work with more than one session, a recorded way for the builder to reach the owner that does not pass through the human, or a plain statement that there is none and the human is the bell.
+3. The handover names six things that are "not as it should be, and stay so in this part". The list is longer than the list of what is new. A human reads both before looking. Since the release that was accepted too early, no result of this project has been presented as better than it is.

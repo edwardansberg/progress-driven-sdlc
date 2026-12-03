@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-22
+State revision: build-23
 Status: Implementing
-Current gate: None for the human. In the project, the builder hands over slices 1 to 3 of the second part of movement as a first part.
-Next action: Agent: follow the slices; at the handover, check with the movement sample and an own trial, then ask the human to look. Human: nothing until the second part can be tried.
+Current gate: The human's look at the first part of the second movement goal: muscles that no longer tear, the arm above the shoulder, trunk and neck.
+Next action: Human: try that part in the preview. Agent: after that look, accept or return it, give the words to merge and to release, and follow the second half.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -44,7 +44,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at `ce4f33a` after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
   - Goal 4, movement: accepted at `6fcf353` after this session's checks and the human's try; released as 0.4.0, receipt `live-2026-12-03`.
-  - Goal 5, movement, second part: slices 1 to 3 of six are built and are handed over as a first part.
+  - Goal 5, movement, second part: the first half is handed over at `8c78c87` and passed this session's checks; the second half is being built.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -54,7 +54,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-02; details are in the field notes.
 
-- Movement at `6fcf353`, checked on a clean copy: 146 tests pass; both sides tried through poses at `a01875b`; the tables agree with the sample or mark the difference. Not verified: a touch screen; anatomy beyond two textbooks of today.
+- First half of goal 5 at `05b06cb`, checked on a clean copy: 188 tests pass; four poses looked at; the tables agree with the sample but for two rows. Not verified: anatomy beyond two textbooks of today.
 - The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
 - Reading weight: a first session read 52,710 bytes of framework text; the project's routine base is 17,500 bytes.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
