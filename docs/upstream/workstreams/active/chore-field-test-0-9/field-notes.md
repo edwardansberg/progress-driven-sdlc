@@ -415,3 +415,17 @@ Findings:
    - What it suggests: for work with more than one session, the start page or the context names who restarts whom after a stop.
 3. The builder's report on the slice has a section that no rule asks for: what did not come out as planned. A count that was meant to fall barely fell; a first attempt was dropped. The evidence rules know Passed, Failed, Skipped and Pending for checks. They have no line for an assumption that was tested and did not hold, and that line was the most useful part of the report.
 4. The early look cost three pictures, because the builder had been asked for addresses. The first early look of the goal before had cost about thirty steps.
+
+## The fourth release, 2026-12-03
+
+Observed in the project: receipt `live-2026-12-03` on `b918e6d`, the merge of pull request 7; the public site; draft pull requests 8 and 9.
+
+- The release followed the order: closeout, the three checks on the closed commit, merge, the checks on the merged commit, release, receipt, then a documents-only change. This session asked the public site: the released model, and the joints of the Move mode, 15 of them.
+- The receipt has a line "Known to be poor in this version", five points, and a line "Not verified by anyone". Both were asked for by the owner at acceptance.
+- The builder did what was asked in the order asked: the waiting release first, then the next slice.
+
+Findings:
+
+1. The receipt has grown by use. The release playbook lists environment, version, whose word, who deployed and verified, rollback target, checks and what was not checked. Over four releases this project added: the accepted commit and the closeout beside the released one, what became known after the release, and what is known to be poor. Each addition answered something that had gone wrong or been asked. They are candidates for the playbook's list.
+2. Whose word, twice. The receipt says "on the owner session's word of 2026-12-02, repeated on 2026-12-03". A word that waited a day behind an outage was confirmed before it was used. The framework says that approval in one context does not extend to the next; the builder had not been told to ask again, and the owner had repeated the word unasked. Both sides treated a stale word as needing a fresh one.
+3. A look that the owner did not take. Slice 2 was reported and not looked at, by decision: the handover is the place for the check, and the allowance is short. The record says which slice was looked at and which was not.
