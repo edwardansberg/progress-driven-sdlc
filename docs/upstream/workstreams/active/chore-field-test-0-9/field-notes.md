@@ -519,3 +519,11 @@ Findings:
 - Acceptance at `767b945`, with the words to merge and to release as 0.5.0, each on its own, in one message to the idle builder.
 - For the report: the builder's "one thing for you to weigh" is a pattern to keep. A builder that builds the ordered reading and names the other one costs nothing and may save a release.
 - For the report: three working folders of sub-agents are still in the builder's copy. Removing them is a deletion, which the human keeps; no document says who clears such folders, so they stay.
+
+## The human's answer on "Show"; the merge and a queue at the host, 2026-12-04
+
+- The human answered the open question with one click on the button "Turn to the movement". "Show" stays as built. Two agents had read one sentence in two ways; a question with two plain buttons, which held nothing, closed it at the cost of one click.
+- The answer is not sent to the builder yet: no change follows from it, and a message would start a turn while the builder waits on its own watcher. It rides with the next message.
+- The builder closed out and merged both pull requests. This session read the host's runs itself: three passed jobs on `a5c2589` before the first merge and on `6dbe12f` before the second. On the merged main the job on a Mac stood in the host's queue; the builder did not release, set a watcher of its own and ended its turn. That is the order "a cancelled or pending run is not a pass" at work.
+- The wake-ups this time: the watch's event "main moved" came first, the app's note about the builder's turn end some minutes later. The builder's turn had been started by a message delivered to an idle builder, and its end did wake this session, as this session's reading says.
+- For the report: a release that waits on a host's queue leaves both agents idle with watchers. Who wakes whom is nowhere written; here the builder watches the run and the owner watches the receipt, and that division came about by itself.

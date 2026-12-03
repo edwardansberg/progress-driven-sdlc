@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-28
+State revision: build-29
 Status: Implementing
 Current gate: The builder's release of version 0.5.0, after this session's acceptance of goal 5 at `767b945`.
-Next action: Human: say what "Show" does with a direction set by hand (open, holds nothing). Agent: when the receipt exists, check the public site and tell the human; a watch and a timed check run meanwhile.
+Next action: Human: none. Agent: when the receipt exists, check the public site and tell the human; a watch and a timed check run meanwhile. With the next message tell the builder: "Show" stays as built (the human, 2026-12-04).
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -43,7 +43,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at `ce4f33a`; released as 0.3.0, receipt `live-2026-12-02`.
-  - Goal 4, movement: accepted at `6fcf353` after this session's checks and the human's try; released as 0.4.0, receipt `live-2026-12-03`.
+  - Goal 4, movement: accepted at `6fcf353`; released as 0.4.0, receipt `live-2026-12-03`.
   - Goal 5, movement, second part: accepted at `767b945` after this session's checks and the human's two looks, which returned the collarbone and took out the view that moved by itself. Words to merge and to release as 0.5.0 given on 2026-12-04.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
