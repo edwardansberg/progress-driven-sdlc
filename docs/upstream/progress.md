@@ -14,6 +14,6 @@ What happens now:
 - The builder has the requirement that every direction a joint offers can be reached and seen, in a narrow window too, and is to list for the other joints which directions can be dragged.
 - Other than I wrote before, I do not accept or release this part alone. Version 0.5.0 will hold the whole goal: this part repaired, and fingers, toes and the sole. Your next look is at that, when the builder hands it over.
 
-Open: whether you moved the collarbone with the sliders or by dragging it. The answer tells the builder which of the two to repair first.
+You moved it with the sliders; the builder has that answer and repairs that first. Nothing is asked of you until the whole goal is handed over.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-24, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-25, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

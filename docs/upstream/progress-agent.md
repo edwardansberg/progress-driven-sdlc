@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-24
+State revision: build-25
 Status: Implementing
 Current gate: The builder's handover of the whole second movement goal, the collarbone repaired; then the human's second look.
-Next action: Human: say whether the collarbone was moved by slider or by dragging. Agent: at the handover, check the whole goal, at 380 px width too, and show it to the human.
+Next action: Human: none until the handover. Agent: at the handover, check the whole goal, at 380 px width too, and show it to the human.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -54,7 +54,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-03; details are in the field notes.
 
-- First half of goal 5 at `05b06cb`: 188 tests pass; tables agree with the sample but for two rows. The collarbone's lowering and drawing forwards work, and are hard to see or reach in the human's window of 380 px; this session had checked at 1,280 px only.
+- First half of goal 5 at `05b06cb`: 188 tests pass; tables agree with the sample but for two rows. The collarbone's lowering and drawing forwards work, and the human, using the sliders in a window of 380 px, could not see them; this session had checked at 1,280 px only.
 - The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
 - Acceptance against the builder's own list failed once; an outside reference read by the builder's rules failed in part. The owner's own sample and the human's look found both.
