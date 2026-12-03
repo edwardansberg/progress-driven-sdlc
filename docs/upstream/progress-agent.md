@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-29
+State revision: build-30
 Status: Implementing
-Current gate: The builder's release of version 0.5.0, after this session's acceptance of goal 5 at `767b945`.
-Next action: Human: none. Agent: when the receipt exists, check the public site and tell the human; a watch and a timed check run meanwhile. With the next message tell the builder: "Show" stays as built (the human, 2026-12-04).
+Current gate: The builder's plan for goal 6, walking and running; this session approves or returns it.
+Next action: Human: say "Try again" after the usage stop of 2026-12-04. Agent: then inspect both repositories, read the builder's plan for goal 6, and approve or return it.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -44,7 +44,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at `ce4f33a`; released as 0.3.0, receipt `live-2026-12-02`.
   - Goal 4, movement: accepted at `6fcf353`; released as 0.4.0, receipt `live-2026-12-03`.
-  - Goal 5, movement, second part: accepted at `767b945` after this session's checks and the human's two looks, which returned the collarbone and took out the view that moved by itself. Words to merge and to release as 0.5.0 given on 2026-12-04.
+  - Goal 5, movement, second part: accepted at `767b945`; released as 0.5.0, receipt `live-2026-12-04`. "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
+  - Goal 6, walking and running: named to the builder for planning on 2026-12-04; own yardstick `acceptance-sample-gait.md` in the workspace.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -54,7 +55,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-04; details are in the field notes.
 
-- Goal 5 at `767b945`, on a clean copy: 233 tests pass; the tables agree with the sample where it speaks. At 380 px sliders leave the view alone and "Show" goes to the joint. Not tried: dragging, a wide window, a phone.
+- Version 0.5.0 on the public site at 380 px, 2026-12-04: "About" names it; a slider leaves the view alone; "Show" goes to the joint. Not tried: dragging, a wide window, a phone.
 - The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
 - Acceptance against the builder's own list failed once, and an outside reference in part; the owner's sample and the human's looks found both, and a third that the owner's wide window hid.

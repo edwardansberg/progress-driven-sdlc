@@ -527,3 +527,10 @@ Findings:
 - The builder closed out and merged both pull requests. This session read the host's runs itself: three passed jobs on `a5c2589` before the first merge and on `6dbe12f` before the second. On the merged main the job on a Mac stood in the host's queue; the builder did not release, set a watcher of its own and ended its turn. That is the order "a cancelled or pending run is not a pass" at work.
 - The wake-ups this time: the watch's event "main moved" came first, the app's note about the builder's turn end some minutes later. The builder's turn had been started by a message delivered to an idle builder, and its end did wake this session, as this session's reading says.
 - For the report: a release that waits on a host's queue leaves both agents idle with watchers. Who wakes whom is nowhere written; here the builder watches the run and the owner watches the receipt, and that division came about by itself.
+
+## Version 0.5.0 released; goal 6 named; the fifth usage stop, 2026-12-04
+
+- The watch fired on the receipt `live-2026-12-04` at 01:45, seconds after the tag. The builder had not released on the cancelled macOS job and had run it again. This session tried the public site at 380 by 719: "About" names 0.5.0; a click on the collarbone's first slider left the view exactly as it was; "Show" brought the joint near and lost its outline.
+- One message to the idle builder: the word to merge its documents after the release (pull request 11), the human's answer on "Show", and goal 6 for planning with the owner's requirements (a slider over the stride, no view that moves by itself, named sources, what the model cannot do, slices, the right longus colli).
+- The owner's sample for walking and running was written before the builder's plan existed: `acceptance-sample-gait.md`.
+- The usage limit was reached in this turn, the fifth stop. The builder had just begun its planning turn and gets no warning. No watch and no timed check is set for it: after the stop, both repositories are to be inspected first.

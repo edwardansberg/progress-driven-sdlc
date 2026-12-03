@@ -1,7 +1,9 @@
-Noted: "Show" stays as it is and turns the view to the movement. Nothing changes in the product, and no decision is open with you.
+Version 0.5.0 is on the public site, https://edwardansberg.github.io/open-human-body/. The usage limit was reached while I wrote this; say "Try again" when the allowance is back.
 
-The release of version 0.5.0 is the builder's next step. It waits for the host's check of the merged state on a Mac, which stood in the host's queue when I wrote this; the checks on Linux and Windows had passed. The builder does not release on a check that has not passed, which is what I ordered.
+- I tried the public site at your pane's width: "About" names 0.5.0, a slider leaves the view alone, and "Show" brings the joint near.
+- The builder has your answer on "Show" and the next goal, walking and running, for a plan. I approve the plan; a download of a data set, if the plan needs one, would be your decision.
+- My own list of what walking and running should show is written, before the builder's sources exist.
 
-I tell you when 0.5.0 is on the public site. The builder's own watcher, my watch and a timed check stand behind that, so you need not look after it.
+Left open by the stop: the builder's plan and my reading of it.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-29, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-30, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
