@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-23
+State revision: build-24
 Status: Implementing
-Current gate: The human's look at the first part of the second movement goal: muscles that no longer tear, the arm above the shoulder, trunk and neck.
-Next action: Human: try that part in the preview. Agent: after that look, accept or return it, give the words to merge and to release, and follow the second half.
+Current gate: The builder's handover of the whole second movement goal, the collarbone repaired; then the human's second look.
+Next action: Human: say whether the collarbone was moved by slider or by dragging. Agent: at the handover, check the whole goal, at 380 px width too, and show it to the human.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -24,7 +24,7 @@ Excluded: building the product in this repository; a wholesale revision of the f
 
 ## Decisions and authorization
 
-Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-02. Their words: [decisions](/docs/upstream/workstreams/active/chore-field-test-0-9/decisions.md).
+Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-03. Their words: [decisions](/docs/upstream/workstreams/active/chore-field-test-0-9/decisions.md).
 
 - The field test replaces the second sandbox run. This session controls it and is the tester.
 - This session is the owner of the project, appointed by the human; the building session builds. The human keeps: spending, irrecoverable deletion, downloads beyond the named ones, anything outside that repository, a change of purpose or licence, and the word for version 1.0.
@@ -44,7 +44,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
   - Goal 3, second pass: accepted at `ce4f33a` after this session's checks and the human's look; released as 0.3.0, receipt `live-2026-12-02`.
   - Goal 4, movement: accepted at `6fcf353` after this session's checks and the human's try; released as 0.4.0, receipt `live-2026-12-03`.
-  - Goal 5, movement, second part: the first half is handed over at `8c78c87` and passed this session's checks; the second half is being built.
+  - Goal 5, movement, second part: first half handed over at `8c78c87`; the human's look of 2026-12-03 passed trunk and neck and returned the collarbone. The whole goal gets one acceptance and one release.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -52,11 +52,10 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 ## Evidence and unresolved risks
 
-Observed up to 2026-12-02; details are in the field notes.
+Observed up to 2026-12-03; details are in the field notes.
 
-- First half of goal 5 at `05b06cb`, checked on a clean copy: 188 tests pass; four poses looked at; the tables agree with the sample but for two rows. Not verified: anatomy beyond two textbooks of today.
+- First half of goal 5 at `05b06cb`: 188 tests pass; tables agree with the sample but for two rows. The collarbone's lowering and drawing forwards work, and are hard to see or reach in the human's window of 380 px; this session had checked at 1,280 px only.
 - The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
-- Reading weight: a first session read 52,710 bytes of framework text; the project's routine base is 17,500 bytes.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
 - Acceptance against the builder's own list failed once; an outside reference read by the builder's rules failed in part. The owner's own sample and the human's look found both.
 

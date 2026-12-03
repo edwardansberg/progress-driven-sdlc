@@ -1,14 +1,19 @@
-The next part of movement is ready for your look. The muscles between trunk and limbs no longer tear, the shoulder blade and the collarbone move so that the arm rises above the shoulder, and the trunk and the neck bend forwards, backwards and sideways and turn. I checked it myself: its tests pass on my copy, four poses show what the builder says, and its new tables agree with the list I had written beforehand except for two small rows that are being looked up; nobody with anatomical training has looked. Please try it before I accept it: it runs on this computer at http://localhost:5199 and is open in the browser pane of this app.
+Thank you for the look. Trunk and neck are noted as fine. The collarbone goes back to the builder: I found no direction that is blocked, and still two of the four cannot be reached or seen in the window you use. No decision is asked of you.
 
-How to try it: press "Move", choose "Trunk", "Neck", "Left shoulder blade" or "Left collarbone" in the joint box on the left, and move a slider. The head can also be grabbed and pulled. In a narrow window the sliders are behind the "Layers" button, so a wide window is better.
+What I found:
 
-What you should know before you look:
+- By the sliders both collarbones go all four ways. I measured the upper arm 2 cm lower, 6 cm higher, 6 cm further back and 6 cm further forwards.
+- Your browser pane is 380 pixels wide. There the panel with the sliders covers the body: one sets a slider, closes the panel and looks.
+- Seen from the front, lowering is only 2 cm, and drawing forwards moves the shoulder towards you. Neither can be seen well; raising and drawing back can.
+- By dragging, the left collarbone went up and down in the front view. Forwards and back cannot be dragged from the front, only from above; I read that in the code and did not try it.
 
-- The first move of the trunk takes some seconds; the screen says "Working" meanwhile. After that a step takes about a tenth of a second.
-- The pelvis stands still, so the back looks rounder than a real one when the trunk bends far.
-- The arms do not hang by their weight: when the trunk bends to the side, a hand can pass into the thigh.
-- Fingers, toes and turning the sole are the next part and are not in this one.
+My part in it: I had tried this part in a wide window only, so I did not see what you see.
 
-After your look I accept this part and have it released as version 0.5.0. No decision is asked of you.
+What happens now:
 
-Source: [work record](/docs/upstream/progress-agent.md), build-23, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+- The builder has the requirement that every direction a joint offers can be reached and seen, in a narrow window too, and is to list for the other joints which directions can be dragged.
+- Other than I wrote before, I do not accept or release this part alone. Version 0.5.0 will hold the whole goal: this part repaired, and fingers, toes and the sole. Your next look is at that, when the builder hands it over.
+
+Open: whether you moved the collarbone with the sliders or by dragging it. The answer tells the builder which of the two to repair first.
+
+Source: [work record](/docs/upstream/progress-agent.md), build-24, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
