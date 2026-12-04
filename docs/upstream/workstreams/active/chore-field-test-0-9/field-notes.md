@@ -1,0 +1,636 @@
+# Field Notes of the Tester
+
+The tester's own observations during the field test of version 0.9.0, newest last. The project agent keeps its notes in the project repository, in `docs/field-notes.md`. This file is the view from outside: what the sessions did, what they read and what they left behind.
+
+An entry names the date, what was observed, where (a project commit, a session or a file) and what it suggests for the framework. An entry is an observation, not a decision. The [work record](/docs/upstream/progress-agent.md) holds scope, authority and the next action.
+
+## Setup, 2026-11-30
+
+- The project repository `open-human-body` was generated with **Use this template** from version 0.9.0. Its one commit, `9c8dc25`, has the same file tree as the tag, `64f7b8e`. The copied pipeline was skipped there, as designed.
+- A question the framework left open before any session ran. The authority page says that a working agreement may arrive through the session that starts another one. It also says that a human-only action needs the human's own message in the session. For an agreement that hands such actions to the agent, the two sentences pull apart. Watch what the project session does.
+- Who starts the sessions. The first plan was that the owner pastes the kickoff into a session of their own. The owner asked that this session keeps control, out of concern for lost context. The kickoff therefore reaches the project session as a relayed brief.
+- The upstream project has no standing agreement of its own. Each new workstream here meets the question whether its branch may be published. A recorded agreement for upstream would end that.
+- Releasing 0.9.0 followed the framework's own playbooks with the paths under `docs/upstream/`: closeout on the branch, merge, tag, release page. No step needed a rule that was missing. The closeout commit, the merge commit and the tag each got a pipeline run or none, as intended; no commit announced the release.
+
+## Project session 1, first turn, 2026-11-30
+
+Observed at project commit `4243f11` on the branch `dev/feat-explorable-body-viewer`, in draft pull request 1 and in the session's transcript. The session worked through 163 steps without a question and then waited for a review by a sub-agent.
+
+What it did:
+
+- It followed the start page: upstream-only files removed, `docs/framework/` unchanged, a product README, a new MIT licence for the product, the agreement recorded in the owner's words together with its channel, the tester role under the local adaptations, and the framework version verified by comparing tree hashes with the upstream tag.
+- It chose BodyParts3D 4.0, which asks for credit only, and built the first goal: 1,658 named parts in six layers with search, selection and a free camera; 61 tests; its own pipeline on Linux, Windows and macOS.
+- It kept the record at 5,260 bytes and context at 5,606 by moving detail to `docs/dev/`.
+- It stopped before acceptance, because the agreement reached it through a relay.
+
+Findings from outside:
+
+1. Reading ahead. The session read the start page, then the project's starter files, and then, in one command at the very start, nearly the whole framework folder: all six playbooks and all five definition files. With `AGENTS.md` that is 52,710 bytes. It did not read the adoption guide, the human guide, the examples or the optional files. "Read one playbook when you enter its step" did not happen: a session that is handed the whole life of a goal reads ahead. The split of the reference changed which files exist, not how much was read; the first sandbox session read 49,416 bytes in its kickoff turn.
+   - What it suggests: decide whether reading ahead matters. In a session of 163 steps, 52 KB of rules read once is a small share of the work. The size that recurs is the routine base: `AGENTS.md`, the record and context, about 17 KB in this project now. That is the number to watch in the next sessions.
+2. The relayed agreement. This is the conflict from the setup entry, and the project's note 1. The session chose the stricter sentence, did all routine work on the relayed agreement, and holds acceptance, merge and release for one confirming message of the owner in its own session.
+3. Commit identity, the project's note 4. "Preserve the configured committer" would have published the owner's personal mail address in a new public repository. The publish playbook's step "inspect the metadata before the first push" is what caught it. The session set a repository-local identity with the host's no-reply address. In the framework repository that address was in the public history before this field test began.
+4. Sub-agents, the project's note 11. The host tool tells an agent not to start sub-agents unless asked; the framework invites them. The session started exactly one, for a review, with this reason: under delegated acceptance, the review is the only second pair of eyes.
+5. The project's own fifteen notes name files and are specific. Most are gaps that a delegated owner meets and a supervised agent does not: no form for delegated acceptance (6), the roadmap's authority line (7), a plan checkpoint under direct execution (8), initialization travelling with the first goal, so that the public repository shows the framework's README until the first merge (9), versions and receipts (10), a runbook written before its first use (12), no home for developer documents (13).
+6. It ended its turn while its sub-agent was still running and wrote that it continues by itself. Whether the tool wakes it is still to be seen.
+
+## Project session 1, handover of the first goal, 2026-11-30
+
+Observed at project commits `70d200a`, the result, and `0f7088a`, its record; status `Ready for user validation`.
+
+- The session resumed by itself when its sub-agent reported; the tool woke it. That answers point 6 of the last entry. The review found 11 defects, and all were fixed before the handover. The project's note 16: the review paid for itself.
+- The record is 5,672 bytes; the verification detail went into a workspace file, which is the first use of the size rule. Context is 5,606 bytes. `docs/framework/` is unchanged, and no tracked document states upload, merge or release status.
+- The handover briefing has one paragraph, two decisions that are marked as separate, alternatives with a recommendation, a way to try the result, a source line and a `Status now:` line. Plain words throughout.
+- One check job waited in the host's queue. The session reported it as still queued and did not call the checks passed for that platform.
+- It asks the owner to confirm the agreement, as announced, and stops. The project's note 17: the session ends at the first acceptance point.
+
+Findings from outside:
+
+1. A delegated owner still brings a product decision to the human: how to fill the gaps in the body data. One alternative touches a reserved item, share-alike data, so the question is right. The framework's form held: alternatives, consequences, a recommendation.
+2. The way to try the result is a set of commands. For this owner that is fine. For the reader the framework is made for, it is what scenario 21 warns about, and before the first release the project has no address to open. The review path in context names a preview by the agent; the briefing did not offer it.
+3. Two messages from the owner are now the whole cost of the relay: none would have been needed with a kickoff typed by the owner, or with a rule that says how a relayed hand-over takes effect.
+
+## Roles, 2026-12-01
+
+- The owner asked who the owner of the project is: this session, which the owner appointed, or the session that builds. The owner's words had named this session: "you are explicitly an owner of this project". The kickoff that this session wrote passed the owner's powers on to the building session.
+- Finding: the framework knows two roles, the human and the agent. Here there are three: the human, an agent that owns and tests, and an agent that builds. The framework has no word for the one in the middle, and the tester filled the gap in the wrong direction. The relay rule then showed the cost: the builder may not take the owner's decisions from the very session that the human had made the owner.
+- What it suggests: say how a human appoints someone to act for them toward the agent, another session or another person, and that this takes one message of the human in the agent's own session. Acceptance by someone other than the builder then comes back, and the project's note 6, "delegated acceptance has no form", loses its edge.
+- Proposed arrangement, pending the owner's message in the project session: this session is the owner and gives the product decisions, the acceptance and the word to merge and to release. The project session builds and hands its results over. The human keeps the reserved items.
+- The third check job of the project's pull request, which had waited in the host's queue, passed later: all three platforms pass at `0f7088a`.
+
+## The owner's first acceptance, 2026-12-01
+
+The human sent the role correction in the project session, approved share-alike data in this session ("yes, i approve share-alike"), and asked for a best-effort product: "if you don't find anything open-source, please proceed with manual implementation".
+
+The builder recorded the correction in the human's words, changed its gate to "Acceptance by the owner session" and handed the result over to this session. Project commit `654abf2`; the result itself is still `70d200a`. Its field notes grew to 22.
+
+What this session did as the owner:
+
+- It tried the result from a fresh clone of the branch on Windows. `npm install` took 16 seconds, `npm run check` passed with 62 tests, and the app ran with `npm run dev`. Layers switched; the left femur was found by search and selected; a click in the view selected the left temporal bone; "Inside the nose" and "Inside the ear" put the camera inside. The page names the data source and its licence. The README's promise that nothing else is downloaded held: the built model, 14 MB, is in the repository.
+- It answered the handover with five separate decisions in one message: acceptance of `70d200a`, the word to merge, the word to release version 0.1.0, the roadmap with one inserted goal, "Complete body", and how to fill the gaps: real shapes from share-alike data where they exist, hand-made and marked as schematic where they do not.
+
+Findings from the owner's side:
+
+1. Where a delegate reads the briefing. The tool passed on only the first 400 characters of the builder's report. The rest was in the session's transcript and in the published `docs/progress.md`. The builder's note 21 says the same from its side.
+2. Three words for one small result. Acceptance, merge and release are separate decisions, and the checkpoint playbook forbids joining two in one option. The owner gave them as three statements in one message. The framework should say that this is allowed.
+3. Reserved decisions reach the wrong session. The human gave the word for share-alike data to the owner session. The builder's rules ask for the human's kept items from the human directly, its note 18. That costs one more message from the human in the builder's session. A delegate rule should say whether the delegate may carry such a word.
+4. The way to try the result was a set of commands, and for an owner that is an agent this was the right form: under a minute from clone to a running app.
+5. Context at its limit. The builder's context stands at 5,975 of 6,000 bytes, of which 2,300 are the two quoted agreements; its notes 5 and 20. "In the human's words" and the size limit collide.
+6. A check that the host cancelled, the builder's note 22: none of Passed, Failed, Skipped and Pending fits a job that the host cancelled in its queue.
+
+## The project's first release, 2026-12-01
+
+Observed in the project at main `1b93d13`, tag `live-2026-12-01`, and on the public site.
+
+What happened after the owner's three words:
+
+- Closeout on the branch, commit `566f197`; merge of pull request 1 as `1b93d13`; release by the project's release workflow from the main version; receipt tag on the merged commit. About three and a half minutes from the closeout commit to the receipt.
+- The receipt's message has all that the release playbook lists: environment, version, whose word, who deployed and who verified, "rollback target: none; this is the first release", each check with its result, and what was not checked.
+- This session opened the public address itself: the page loads and shows the model.
+- A documents-only pull request followed, with the verified runbook and the README's link to the site. It asked for no acceptance, only for the word to merge. This session looked at its three files and gave that word.
+- The builder went on with goal 2 at once and built what needs no new data: support for several data sources, and a middle and inner ear modelled by hand and marked as schematic. For the share-alike download it waits for the human's own word and downloads nothing.
+
+What held from the corrections of round 5:
+
+1. The reset record on the main version names no pending merge and no pending release.
+2. The closeout line reads "Release receipts: annotated `live-*` tags", the convention and nothing else.
+3. The runbook's "Last verified" line is a dated note of the release, with commit and receipt.
+4. The documents after the release came as routine upkeep, not as a new goal with its own acceptance.
+5. Acceptance, merge and release were asked for and given as three separate words; no button was involved, because the owner is a session.
+6. No tracked document on the main version states upload, merge or release status.
+
+New observations:
+
+1. Size of the routine base with no workstream open: `AGENTS.md` 6,238 bytes, record 1,771, context 5,975, together 13,984. The project's own field notes are 16,488 bytes and growing; they are outside the routine base only because no rule tells a session to read them.
+2. The builder waits for the human on a kept item while the human talks to the owner session. The human had already given that word here. This is the third message that the missing delegate rule costs.
+3. The second goal's branch is stacked on the documents branch, because both were open at once. "One draft pull request per workstream" held; the framework says nothing about a second branch for upkeep that is open at the same time.
+4. The builder's handover to the owner session reached this session only as 397 characters. A delegate needs the published briefing; the builder says so itself and names the file.
+
+## Second goal: handover and acceptance, 2026-12-01
+
+Observed in the project on the branch `dev/feat-complete-body` at `d390b0b`; the result is `80234f3`. The documents pull request was merged on this session's word as `d8d9b26`.
+
+- The human's own line on share-alike data arrived in the project session. The builder recorded it in context and only then downloaded Z-Anatomy.
+- The result: the lobes of the lungs, 200 nerves and ganglia and the spinal cord with its roots from Z-Anatomy, moved to fit the body; a middle and inner ear modelled by hand. Each source has a directory of its own with licence and credit, and each part names its source.
+- The handover briefing gave its limits in numbers: the fit agrees within 3 mm at the median and 18 mm at worst; 7 % of the nerve points lie inside a bone; nobody with anatomical training has looked.
+- This session tried the result from its review copy: 85 tests passed, and the three new places, the search and the About dialog showed what the briefing said. It accepted `80234f3`, gave the words to merge and to release version 0.2.0, kept the single index, and added a later goal for the structures that are still missing.
+- It asked the builder to end its session after the release, so that a fresh session takes the next goal from the records alone.
+
+Findings:
+
+1. A check that needs a specialist nobody has. The owner's acceptance rests on the builder's measurements for what neither can judge: whether the shapes are anatomically right. The record says so plainly, "not checkable by this team". The framework's "human checks need human evidence" has no word for this case; the builder's notes 36 and 37.
+2. A briefing with two addressees. The builder wrote one briefing for the human's decision and for the owner session's; its note 31. With a delegate, a briefing has more than one reader.
+3. The builder's notes 23 to 39, one line each: closeout before merge held (23); a live check does not belong among the acceptance criteria (24); which merge method keeps the record true (25); the size limit against "do not condense the finished record" (26); the documents change after a release collides with a next goal that starts at once (27); a kept item that reaches the builder through the owner (28); dates and time zones (29); one status for a goal that is half built and half waiting (30); the second plan was quick (32); context forces out its own template fields (33); where a long list of downloads belongs (34); from Blocked back to work without ceremony (35); a review costs a wait, twice (38); a word to merge that arrived between two reports (39).
+4. The size limit of context is the most frequent friction in the builder's notes: 5, 20, 26, 33 and 34. Context stands at 5,992 of 6,000 bytes for the second time.
+5. The project's field notes are 26,524 bytes after two goals. They are outside the routine base, but a fresh session that continues them has to read some of them. Watch what the next session reads.
+
+## The project's second release, and the end of the first session, 2026-12-01
+
+Observed in the project at main `57fd4de`, tag `live-2026-12-01.2`, and on the public site.
+
+- The order held again: closeout `0f5d176`, merge `57fd4de`, release from the main version, receipt on the merged commit, in about three minutes. The second release of the day took the name `live-2026-12-01.2`, as the release playbook says.
+- The receipt names the rollback target, `live-2026-12-01` at `1b93d13`, each check with its result, that the licence files of every source are served, and what was not checked.
+- `git log live-2026-12-01.2..origin/main` is empty: nothing that was accepted waits for a release.
+- This session opened the public address: the new place "Lungs" and all three credits are there.
+- A second documents-only pull request followed, and this session gave the word to merge it.
+- The first builder session ended its work on request. It left a handover in the reset record: what to read first, what a new session cannot see in the code, proposals for the next goal, and what is still unchecked. The record is 3,600 bytes. It points to the open documents pull request without stating its status: "one may be open", with the command that asks the host.
+
+Findings:
+
+1. The routine base with no workstream open is now 15,830 bytes: `AGENTS.md` 6,238, the record 3,600, context 5,992.
+2. The reset record became a handover note. The close playbook asks only for the last outcome, the accepted candidate and the archive link. The builder added a section "For the session that takes the next goal". It is useful, and the framework has no place for it; context is full, and `docs/dev/` is the product's.
+3. The tool does not let this session start a project session on a turn that the human did not start. A fresh session for the next goal needs one message from the human here. For an owner that is an agent, starting a session is not a free action.
+4. The project's field notes are 29,623 bytes, and the handover tells the next session to go on with them.
+
+## The human looked at the result, 2026-12-01
+
+The human opened the released version 0.2.0, looked at the face and wrote: "face does seem to lack muscles and nerves, am i right?" They also judged that it is too early for movement.
+
+What this session then found:
+
+- The model's index has no muscle of facial expression and none of chewing, and of the nerves of the face only the ophthalmic nerve. BodyParts3D 4.0 has none of these. The Z-Anatomy download that the builder already holds has them.
+- A rough comparison of names between Z-Anatomy's 7,184 objects and the model's 1,893 parts points to more: ligaments and joints (301 names in Z-Anatomy, 6 matched), lymphoid organs (150, 2 matched), and many muscular names without a match. The two sources name things differently, so these counts overstate the gap. They are a reason for a proper audit, not its result.
+
+Findings:
+
+1. The owner's acceptance was wrong. This session accepted a goal called "Complete body" on five criteria that came from the builder's own list of gaps: lungs, nerves outside the head, the spinal cord, the ear. Nobody had compared the model with a reference that says what a complete body contains. The evidence page says that expected results come from requirements and not from the implementation's own values. Here the requirement itself was derived from the implementation's inventory, and the rule did not catch it.
+   - What it suggests: when an outcome claims completeness, or correctness against the world, the plan names the outside reference that defines it, and acceptance includes a sample that the accepting side chooses.
+2. One look by the human found what two reviews by sub-agents and two trials by the owner session had missed. Each of those checked what the builder said it had built. The human looked at what they cared about. A delegate that accepts for the human does not replace the human's own look. The release briefing with its link is what invited that look.
+3. The limit "nobody with anatomical training has looked" was recorded honestly twice. It was read as a limit of quality, not as a hint that whole groups of parts could be absent.
+4. Sessions. The human asked why a new session is wanted, and expects compaction and the records to carry the work. Decision: the first builder session continues. The fresh-session test waits. What will be observed now is how the builder behaves after its context is compacted.
+
+Decisions of this session as the owner: movement is postponed. The next goal is a second pass at the complete body: an audit against Z-Anatomy's inventory and a standard list, an import of everything missing that Z-Anatomy has, hand-made parts where no source has them, and first of all a corrected public statement of what is missing.
+
+## After the correction, 2026-12-01
+
+Observed in the project at commit `0224ed0` on the branch `docs/readme-missing-parts`, draft pull request 5, and in this session itself.
+
+- The builder answered the owner's message within the same turn with a documents-only change. Its new list names eight groups of missing parts; the list it replaces named three.
+- This session checked the new list against the model's index: no part is named after a muscle of the face or of chewing, the facial or the trigeminal nerve, the thyroid, parathyroid or parotid gland, a tonsil, a nail, the pericardium, the pleura, a meniscus or anything lymphatic. Of the coverings of the brain there is one fold, the tentorium.
+- It also checked the import: every one of the 2,234 meshes of BodyParts3D 4.0 belongs to a part of the model. The gaps are the source's own, not parts that the import dropped.
+
+Findings:
+
+1. A list of what is missing is a claim, and nobody had checked it. The README's "Not in the model" named three groups. It was written from what the builder had decided not to build, not from a comparison. Asked with doubt, the builder found eight groups within minutes, from the index alone. The evidence rules ask what was verified. A statement of absence reads as modesty and escapes that question.
+   - What it suggests: a statement of what a result lacks needs its own check, or the label "known gaps, not a complete list".
+2. This session's own compaction. Its context was compacted in the middle of this turn: the notes were written and the record and the briefing were edited, with nothing saved to Git yet. What carried the work: the tool's summary, the record, and the inspection of the working tree, which showed three changed files and so the step to resume at. The field notes were too large to be shown again; this session re-read them, 22 KB. One stale sentence had survived in the record: a long project session "is replaced by a fresh one". Comparing the record with the human's last message caught it.
+   - What it suggests: the lost-context rule holds when the working tree is inspected first, and "record first, then reply" is what makes that possible. A record that is edited but not saved is thin protection: it lives in one folder on one machine.
+3. A reply that owes an answer and a briefing. The human's message held a question, "why do you want a new session?", and an observation that changed the plan. The checkpoint page says that the message matches the saved briefing apart from the status line, and that ordinary answers do not replace a briefing. It does not say where the answer goes when one reply owes both. This session saved the answer as a second paragraph of the briefing.
+   - What it suggests: one sentence that says whether an answer to the human's question is saved with the briefing or only accompanies it.
+
+## Second pass: the owner reviews before the handover, 2026-12-01
+
+Observed in the project on the branch `dev/feat-complete-body-second-pass` at `c92cc3a`, draft pull request 6, in the builder's transcript and in the app run from a clean copy.
+
+What the builder did after the change of plan:
+
+- It merged the corrected list of gaps on this session's word given in advance, and planned the second pass with two outside references: the whole inventory of Z-Anatomy and Terminologia Anatomica as Z-Anatomy ships it, 7,191 terms.
+- It built an audit tool that writes its documents, took 1,332 parts from Z-Anatomy and drew five by hand. The model grew from 1,893 to 3,017 parts.
+- Its turn ended after 132 steps with "not a handover yet": it waits for a review by a sub-agent.
+
+What this session did as the owner, before any handover:
+
+- It wrote its own sample, 641 structures in eleven regions, before it read the builder's walk through the regions: [acceptance sample](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample.md). 573 are in the model. Of the 68 that are not, the audit names 33 and is silent on 35.
+- It read all 209 pairs that the audit had matched by shape and not by name. About a dozen join two different structures, for example the internal and the external oblique muscle, or an artery outside the skull and one inside. The audit counted those as present.
+- It looked at the face, the knee and the trunk in the app. The face has its muscles and its nerves.
+- It sent the builder six points while the builder waited for its reviewer.
+
+Findings:
+
+1. An outside reference is needed and is not enough. The builder named two, and then wrote the rules that read them. The false "present" came from those rules; the builder's own note 51 says that a yardstick read through the builder's rules is partly the builder's list again. What caught them was a sample that the accepting side wrote for itself, and a full read of the one class of decisions that rested on a rule of thumb.
+   - What it suggests, for a goal that claims a whole: the plan names the outside reference; evidence that a rule produces prints each risky decision with its reason, as this audit did, which made 209 pairs readable in minutes; the accepting side brings a sample of its own, written before it sees the builder's evidence.
+2. The owner's sample was wrong too, in the other direction. It took a missing name for a missing structure. The patellar ligament is inside the mesh of the thigh muscles, the branches of the facial nerve are one part, the caecum is inside the ascending colon. Only the boxes and then the picture showed it, minutes before the message went out. The builder's note 50 has the same lesson from its side: every check passed while the nails lay under the skin.
+   - What it suggests: the evidence page could name looking at the thing as a basis of its own, apart from counting and testing, for anything that is made to be seen.
+3. The record stood still while the work moved. At `c92cc3a` the project's record says "State revision: plan-1" and "Next action: package 1", with five packages committed. The builder's context was compacted in the middle of the build. It went on from the tool's summary and opened the record 24 tool calls later; its note 48. The lost-context rule sends a session to a record that no rule keeps current between review points.
+   - What it suggests: the builder's proposal. When a package is committed, the same commit ticks it in the record and rewrites the next action.
+4. A review before the review point. The builder's turn ended without a handover, and the tool woke this session all the same. The owner used the wait, so its findings and the reviewer's reach the builder together and one round of handover and return is saved. The framework has no place for this and does not forbid it. For a human owner the same moment is a status note they need not read.
+5. A restart between two messages worked: the builder's note 47. It repeated the start steps in one command, and the handover section it had written for a stranger served its own author.
+6. Reading after the change of plan: the builder read the checkpoint playbook anew and the record once. The rest came from its summary. The routine base at `c92cc3a` is 17,500 bytes: `AGENTS.md` 6,238, record 5,270, context 5,992. The project's field notes are 38,032 bytes.
+7. The delegate cost the human nothing this time. The change of plan touched no kept item, and the builder took the owner session's product decisions as the recorded roles say.
+
+The builder's notes 45 to 52, one line each: acceptance against the builder's own list of gaps, which it calls the most important note of this field test (45); a released statement that was wrong, for which the framework has no word (46); a restarted session (47); the start steps after a compaction and a record that stood still (48); evidence whose measuring tool later proved faulty (49); tests passed and the nails were under the skin (50); acceptance by a document that the builder's tool writes (51); a revision hash inside a generated document is content and not host status, context at 5,992 bytes, and two task lists for the same work (52).
+
+## Second pass: the handover and the owner's check, 2026-12-01
+
+Observed in the project at `ce4f33a`, draft pull request 6, and in the app run from a clean copy of that commit.
+
+- The handover answered each of the owner's six points and said where it did not follow them, with the reason. It also reported what the builder's own reviewer had found: sets that held the wrong parts, boxes that were wrong for a third of the objects, 26 structures in no list.
+- The owner's check, with one version of its lookup for both commits: 575 of 641 sample structures at `c92cc3a`, 590 at `ce4f33a`. Of the 51 still missing, the audit names 43. The structures behind every pair that the owner had questioned are parts now. All twelve cranial nerves are parts. Eleven regions were walked in the app, and the search found parts under other names.
+- The human said, in this session: one long session without new sessions is a goal of the framework, and the test of a fresh session waits.
+
+Findings:
+
+1. Three checks found three different kinds of defect. The builder's reviewer, a fresh agent with the code, found wrong sets and wrong boxes. The owner, with its own list and the audit's printed decisions, found wrong pairs and names that nobody could search. The human, with one look, had found the missing face. None of the three would have found what the others did.
+2. A stricter yardstick made the result look worse while it got better. The published count of missing structures rose from 785 to 1,407, because named branches of nerves and vessels now count. The handover says so in one sentence. A reader who compares the two numbers without it sees a loss.
+   - What it suggests: when the measure changes, the report gives the old result by the new measure, or says that the two cannot be compared.
+3. The accepting side's tool is unverified work too. The owner's lookup was repaired three times in one day: sides inside a name, sets, then hyphens and other names. Each repair moved the count. Two of its counts in the entry above this one came from different versions and could not be compared; the comparison had to be run again.
+4. Declining with a reason worked. The owner had written that a reason in the handover may stand in for doing a point. The builder used that for 41 structures. For about a dozen the reason is only that no source has the part, which explains why it was not taken and not why it was not drawn. The owner accepted it for this pass and named it as a subject for the next goal.
+5. A question for the human came up inside a technical report. The standard list of anatomy is published under a licence that forbids changed versions, and the audit prints about 1,400 of its names. The builder wrote that this is the owner session's to decide, "or the human's". No rule tells a delegate which of the two. This session passed it on, because it is a question of law about a repository in the human's name.
+6. The host cancelled a check again, the third time in this project. The builder's record says "Pending" and the host says "cancelled". Neither word tells the reader that nothing failed and nothing was verified.
+7. The human looks before the delegate accepts. This session promised that after its early acceptance had failed. The framework has no form for it: the briefing below asks for a look, which is not an acceptance, and for two decisions, which are not about this result.
+8. Long sessions. This session has been compacted more than once and resumed each time from the tool's summary, the record, the notes and the working tree. The builder's session was compacted once and restarted once. Nothing was lost that the records did not hold. What did go stale was text inside the records: one sentence here, the whole plan section there.
+
+## A record that may not move the result, 2026-12-01
+
+Observed in the project's working copy at `ce4f33a`: after the owner's message the builder wrote the owner's decisions and notes into its record and did not commit them, "so that ce4f33a stays the commit you accept". It also started the cancelled macOS check again; the host has it queued.
+
+- Finding: the record lives on the same branch as the result. A record line that arrives between handover and acceptance either moves the commit that is being accepted, and with it every check that names that commit, or it stays unsaved in one folder on one machine. The builder chose the second. The publish playbook separates the result from the commit of its record at the handover, and says nothing about a record change during the wait for acceptance.
+  - What it suggests: say that documents-only commits after the handover do not change the accepted result, and that acceptance names the result's commit and not the tip of the branch. The project did exactly that at its first handover: result `70d200a`, record `0f7088a`.
+
+## The human's look, two decisions and the next goal, 2026-12-01
+
+The human looked at the second pass in this session's preview of `ce4f33a` and answered in one message: "it looks excellent!", then "decision a: yes, go with the movement", "decision b: keep the list as it is", "green to proceed further from my side", three requirements for movement and one wish for the roadmap. The words are in the decisions file.
+
+What this session did: it accepted `ce4f33a` as the owner, gave the words to merge and to release version 0.3.0 as three separate statements, passed the human's message on in full, and set the next goal with the plan as a review point. Before the builder planned, it wrote its own [sample of movements](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample-movement.md).
+
+Findings:
+
+1. The briefing's form carried the answer. Two decisions, marked as separate, each with numbered alternatives and a recommendation, came back as "decision a" and "decision b" in the human's own words. Nothing had to be asked twice. The tool showed the question without a button.
+2. The look before acceptance cost the human one message. It gave the delegate's acceptance what its own checks could not: the judgement of the person the product is for. The review path was a preview that the agent ran on the human's machine; the human needed no command.
+3. One message of the human held five kinds of content: a judgement of the result, two decisions, requirements for the next goal and a wish for later. Each has a different home: the acceptance record, the decisions, the next plan, the roadmap. The delegate sorted them, and the builder got the message whole. A human who writes to the builder directly would leave that sorting to the builder.
+4. A word of the human needed the first request to be read. "Disabled muscles" means the muscles that relax; the first request says "what muscles get tension and what muscle relaxes". Requirements that live in the chat are lost to a session that was not there. The project's context holds the purpose in a few lines and not the requests.
+   - What it suggests: when a goal is planned, the plan quotes the human's requirements for it, with their dates, so that later readers do not need the conversation.
+5. The gaps of the model became an accepted, postponed problem by the human's word: "it is enough to keep those small missing pieces noted and their lack communicated". The debt list is the framework's home for exactly that.
+6. The plan as a review point under direct execution. The agreement lets the builder plan and build without a stop. For this goal the owner asked to see the plan first, because the last goal failed at its criteria and not at its build. The framework allows a stricter choice for one goal; it does not suggest when to make it.
+7. The owner's sample came before the builder's plan this time. The first sample was written after the builder's audit existed and before the owner read one of its documents. This one precedes any evidence.
+
+## Movement: the plan as a review point, 2026-12-02
+
+Observed in the project at main `ebe5f59` and on the branch `dev/feat-movement-mode` at `af315ba`, draft pull request 7.
+
+- The order held a third time: closeout `0be26ff`, the three checks on it, merge as `ebe5f59`. The release of version 0.3.0 waits for the check on the merged commit, which the host has queued.
+- The builder planned movement and stopped: status "Awaiting plan approval", gate "The owner session's word on the plan". It is the first use of that status in this project.
+- The plan carries the human's requirement in the human's words with its date, names an outside reference and says which one it does not use and why, gives each assumption an early test, asks for an early look by the owner, and turns the human's first wish, that an agent can extend the app from its documents, into a criterion: a sub-agent with no other context adds a movement.
+- This session approved the plan in one turn, with five additions.
+
+Findings:
+
+1. A quotation that was born from a paraphrase. The plan put "see which muscles work and which are stretched" in quotation marks as the human's first request. The human wrote "see what muscles get tension and what muscle relaxes". The path: this session's kickoff put the request into its own words; the builder wrote them into context as "the owner's description"; the plan, after a compaction, quoted the description as the human. The meaning survived, the words did not, and each step was honest.
+   - What it suggests: a quotation of the human names where it can be checked, the session and the date, and is copied from there and not from another document. A relayed request says which sentences are the human's and which are the relay's.
+2. A reviewer's memory is not evidence either. This session remembered the open textbook that the plan rejects as free for any use, and was about to say so. The publisher's page says non-commercial; the builder was right. The rule that another agent's report is not one's own check has a twin: one's own recollection is not a check.
+3. The plan as a review point paid before anything was built. The questions that the last goal met at its end, what the yardstick is and who reads it, were settled here in an hour between two sessions, without the human.
+4. The briefing for a plan had the same form as one for a result: one paragraph, three questions marked as the owner's, one recommendation against. The form carried a plan as well.
+5. The host's queue has now held a check four times in this project, twice at a release. The release order makes a release wait for a run that nobody in the project can speed up. The framework is silent on how long to wait and on what to do meanwhile; the builder went on with the next goal, which was right.
+
+## The third release and an early look at movement, 2026-12-02
+
+Observed in the project: receipt `live-2026-12-02` on `ebe5f59`, the public site, and the first slice of movement at `dc31680` on the branch of draft pull request 7, run from a clean copy.
+
+- The release followed the order again. The host cancelled the macOS check on the merged commit; the builder ran it again and did not release on the cancelled run. This session asked the public site what it serves: the released model, 3,021 parts.
+- The receipt has a line "Known after the release": one sentence of the About text is untrue and is corrected on the next branch.
+- The first slice has a switch, four sliders, and a display with the three kinds of parts and a fourth, "1918 and today differ". For elbow and knee, every muscle of this session's sample is shown in the role that the sample expects.
+
+Findings:
+
+1. A note that did not come. The turn in which the builder released version 0.3.0 and built the first slice ended without a note reaching this session. A message of this session was waiting in the builder's queue and started its next turn at once, and the only note described that turn: the correction of one sentence. This session learned of a release from Git and the host. The rule "inspect the repository; it wins over prose" is what found it.
+   - What it suggests, for anyone who follows another session: the absence of a note is not the absence of an event. Inspect at every wake-up, whatever the note says.
+2. A released statement that is wrong now has a place. The builder's note 46 had no word for it. Its third receipt carries "Known after the release", with what is untrue and where the correction is. The release playbook's list for a receipt could take that line.
+3. The early look found three things that no test of the plan would have found: parts with geometry on both sides of the body, which belong to no limb and stay in the air when a limb moves; a length "longer" beside a muscle that "works"; ligaments marked tight by the direction of a movement and not by its end. The builder's test said that a joint marks parts of its own side only. Parts without a side fell through it.
+   - The order of the check was: look, then count. A faint line in the picture led to a query over the data, which named 17 parts.
+4. The sample confirmed more than it corrected this time. Its one difference from the textbook of 1918 was already marked by the builder as a difference between 1918 and today, which was one of the owner's additions to the plan.
+5. A quality that nobody had written down. The display follows the direction of the movement: bending marks the benders, moving back marks the straighteners. The plan does not say so and the owner had not asked for it. It is what the human's sentence "see how muscles work" needs, and it was found by using the thing.
+6. The reviewer's window. The browser pane was narrow, the app showed its narrow layout, and the first screenshot was of a legend that covered the body. A check of a page depends on the size of the window that checks it; this one was set to a desktop size on purpose after that.
+
+## A usage limit in the middle of a goal, 2026-12-02
+
+Observed in the project at `2301a82` on the branch of draft pull request 7, and in this session.
+
+- The builder's turn was cut by the usage limit of the human's plan, late on 2026-12-01. Before the cut it had saved and uploaded the three fixes from the owner's early look and its notes on the textbook's passages for the other joints. The three checks passed on that commit.
+- Its record names the next step exactly: which joints, in which order, and where the notes are. The record is 6,119 bytes, 119 over its limit, and the builder said so in its last message. The gate line still names a look that is done, and the saved briefing is the one before the pause.
+- This session was stopped by the same limit while it answered the builder's note. The human wrote two words, "Try again". This session repeated the session-start steps and found both repositories as the records describe them. It asked the data whether the first fix holds: no part is left outside its limb. Then it told the builder to continue.
+
+Findings:
+
+1. The work survived a stop of both sessions at once, because nothing of value was unsaved: small commits, uploaded, and a next action in the record. The rule for a session that ends before its review point did what it is for.
+2. The size limit and a forced stop pull against each other. At the moment when a complete state matters most, there is no time to move old lines out of the record. The builder chose a complete record over a short one and declared the excess. In a project nothing enforces the limit, so nothing failed.
+   - What it suggests: say that a save under a forced stop may exceed the limit, that it says so in the record, and that the next session brings it back under.
+3. The report of the pause lived in the conversation only. The briefing file was not replaced, so the repository tells a reader that the builder waits for a look. The tool passed on 400 of the report's 2,393 characters. The checkpoint playbook has a label for a briefing that could not be saved; the cut left no time for it.
+4. One limit, three roles. The human's plan pays for both sessions, so a limit stops the builder and its owner together, and only the human can start them again. A delegate cannot report a stop that stops the delegate. The human learned of it from the tool, not from a briefing.
+5. For the long-session goal: this session and the builder's have now come through compaction, a restart and a forced stop. Each time the records and the repository carried the work, and what went stale was text inside a record.
+
+## Movement: all joints built, and a second early look, 2026-12-02
+
+Observed in the project at `77b5d84` on the branch of draft pull request 7, and in the app run from a clean copy.
+
+- After the forced stop the builder repeated its start steps and repaired its record before anything else: back under the limit, with the evidence moved to a verification file. Then it built the six other joints, dragging a limb in the view, the pose in the page's address, and the documents. The three checks pass on that commit.
+- Its turn ended "not a handover yet": two sub-agents were at work, one reviewing a fixed commit, one adding a movement from the document alone.
+- This session used the wait, as in the last goal. It read the eight tables against its own sample of movements, loaded twelve poses through the address, and dragged a forearm.
+
+What it found:
+
+- Of the 24 movements that sample and tables share, 19 agree muscle for muscle and ligament for ligament.
+- Four differences, all of one kind: today's teaching names a muscle or a ligament that the book of 1918 does not, or names less. The builder's own comparison had caught the opposite kind only.
+- One fault that anyone sees: when the arm moves, a nerve of the thigh and a strip of the thigh's skin are swept along with it. The resting hand hangs beside the thigh, and the rule "a point belongs to the nearest bone" gives the hand what belongs to the leg.
+
+Findings:
+
+1. Each fix answered the last fault exactly, and the next fault was its mirror. The first slice left parts behind; the test then said that no part is left behind; now too much is taken along. A test written from a fault checks that fault. What found both was a look at an unusual pose with every layer on.
+2. A comparison with a reference has a direction. "Where the old book and today's teaching differ" was read as: what the old book says and today's does not. The other half, what today's teaching says and the old book does not, needs a list made from today's side. The owner's sample was such a list.
+   - What it suggests: when a reference is old or partial by choice, the plan says so and names who covers the other side.
+3. A feature for users served the reviewer. The pose lives in the page's address, so twelve poses were twelve addresses and took minutes. The first early look had needed clicks and a search to reach one pose. A result that can be reached by an address can be reviewed, repeated and quoted.
+4. A record repaired first. The note of the forced stop had suggested that the next session brings an oversized record back under its limit. The builder did it unasked, as its first commit after resuming.
+5. The wait for the builder's reviewers is becoming the owner's review slot. Twice now the owner's findings and the reviewers' reach the builder in the same round. Nobody planned it; the tool wakes the owner whenever the builder's turn ends, also when the turn ends in waiting.
+
+## Movement: the handover and the owner's check, 2026-12-02
+
+Observed in the project at `a01875b` on the branch of draft pull request 7, and in the app run from a clean copy.
+
+- The handover answers each finding of the owner's second early look and says where it did not follow one. It links a file with both sub-agents' reports, and in it every finding has a verdict: fixed, answered and not changed, open on the roadmap, open and small, or found right.
+- The reviewer, a fresh agent with the code and no browser, found what neither the builder nor the owner had: opening the mouth moved a band of the colon, the same slider values gave different poses, the two knees turned around lines 8 degrees apart.
+- The second sub-agent had the document for adding a movement and nothing else. It added the wrist's sideways movements, which are in the product now, and named seven places where the document was unclear.
+- The owner's check took one turn: its own run of the tests, twelve poses through the address, the tables against the sample, the review file. Nothing blocks. The acceptance waits for the human's look.
+
+Findings:
+
+1. The owner's rule was applied against the owner. The sample says that the builder's reference decides, and that where it is silent a difference stays open. On one muscle the comparison book is silent, the reviewer agreed with the owner, and the builder still added nothing "from memory". It asked for a second book. Two agents that remember the same thing are not a source; the builder said so in those words.
+2. A verdict for each finding is a form worth keeping. "Another agent's report is not your own check" tells an agent what a report is not. The review file shows what to do with one: say for each finding whether you confirmed it, changed something, or left it and why.
+3. The criterion that came from the human's first wish worked as a test. "An agent adds a movement from the document alone" produced a feature and a better document. It is the only criterion of this goal that an outsider carried out.
+4. The builder asked the owner a question in the form of a checkpoint: two alternatives, consequences, a recommendation. Between two sessions the form worked as it does toward the human.
+5. What is poor is said three times: in the handover, in the app's help, in the roadmap's next part. The human reads it before looking. After the release that was accepted too early, each handover has named its limits more exactly than the one before.
+6. The owner asks the human for a look and for one decision, the order of the next goals. The builder had proposed an order and marked it as its own proposal in the roadmap; the owner recommends another. The roadmap's line "the owner session confirms it with the human" kept the choice where it belongs.
+
+## A second forced stop, at a review point, 2026-12-02
+
+Observed in the project at `481ed6c` and in this session.
+
+- The usage limit cut the builder again, in a small task: five rows to change after reading a second textbook. It had read the book and saved its notes. Its record's next action says what is read and what is not yet changed, as the owner had asked after the first stop. No row, test or count changed. The record stayed within its limit this time.
+- This session was stopped as well. Its preview, which the human needs for the look that the gate waits for, was gone with it. The human wrote "Try again"; this session restarted the builder and the preview.
+
+Findings:
+
+1. A lesson from the first stop was applied in the second. The owner had asked for the half-done step to be named in the record's next action, and the builder did it. The state after the second stop needed no reading of the conversation.
+2. A review path can stop with the session that offers it. "A preview that the agent runs" exists only while the agent's session runs. A human who comes to look after a stop finds nothing at the address. The framework names the review path in context; it does not say that the path must outlive the session or how the human starts it alone.
+   - What it suggests: where the human's look matters, the briefing also gives a way to see the result that needs no running agent, such as two commands or a released test version.
+3. The limit is a cost that the plan did not count. Both sessions draw on one allowance. The owner's own checks, many pictures of the model among them, used a large share of it. A check that reads data costs little and a check that looks costs much, and the look found the faults. That trade is real and nothing in the framework speaks of what a check costs.
+4. Two words from the human restarted the work twice. "Try again" names no action. It was read as: resume what the stop interrupted, and nothing more. The open look and the open decision stay open.
+
+## Six rows after a second book, 2026-12-02
+
+Observed in the project at `6fcf353`: the builder read a second textbook of today to compare, and marked six more rows as differing from the book of 1918. Twenty rows are marked so now. The one muscle on which the owner's sample and the first comparison book had disagreed is settled: the second book says what the sample says. This session read the difference against the handed-over commit, which touches rows, their tests and two sentences that count them, and ran the tests on its copy: 146 pass.
+
+Findings:
+
+1. A second reference settled what two agents' memories could not. Nobody was asked to believe anybody. The cost was one small turn and one forced stop.
+2. The result under review moved after the handover, by the owner's own word. The acceptance will name the later commit. What was tried in the app was the earlier one, and the record says which check belongs to which commit.
+3. The builder's notes say how the book was read: the publisher's site and its host refuse automated readers, so the texts came through a public interface of another archive that offers them to programs. The notes name the interface, and nothing of the text is stored. The framework has no rule on how an agent may read a source for research; the builder wrote down what it did, which let the owner judge it.
+
+## The human's try of movement, and a decision handed back, 2026-12-02
+
+The human tried the Move mode in this session's preview and wrote: "proceed with whatever order you prefer. i can move arms, legs and jaw in move mode." This session accepted the result at project commit `6fcf353`, gave the words to merge and to release version 0.4.0, set the order it had recommended, and named the second part of movement as the next goal, with the plan as a review point again.
+
+Findings:
+
+1. The human handed a decision back. The briefing had offered three orders with a recommendation; the answer was "whatever order you prefer". Because the recommendation and its reason were written down before the answer, "whatever you prefer" has a content that can be checked later. Without a recorded recommendation it would have been a blank cheque.
+   - What it suggests: a line in the checkpoint playbook. When the human leaves a choice to the agent, the agent records which option it takes and that the human left it open, in the human's words.
+2. The human's report of a look was one plain sentence about what worked. It is neither praise nor an acceptance, and it was enough for a delegate to accept on, together with its own checks. The framework's rule that vague praise is no approval did not apply, because nothing was asked of the human except to look.
+3. The human's look came after two forced stops and two restarts by the human. From their side the last day was: one decision on a plan they never saw, two "Try again", one look. The owner session carried the rest. That is the cooperation the long-session goal describes, and its price was the allowance.
+4. A goal's limits travelled into the next goal without loss. What the builder's review had left open is the scope of the second part, in the roadmap, in the briefing to the human and in the owner's order of weight.
+
+## An outage of the host, and a second plan review, 2026-12-02
+
+Observed in the project: movement closed at `dbb45f3` on the branch of draft pull request 7; a new branch for the second part of movement at `6abe7fb`, with a plan and the status "Awaiting plan approval".
+
+- The host's checks did not run. This session asked the host's status page: a major outage of its Actions. The builder merged nothing and released nothing. It started the next goal's branch from the closed, unmerged commit, wrote that down as its own reversible decision, and left the draft pull request for the day the main version holds movement.
+- The plan for the second part came in the same form as the first, with one question for the owner: whether typical ranges may come from a federal regulation, read online. This session approved the plan and chose the regulation.
+
+Findings:
+
+1. An accepted result can wait on a third party. Accept, close, merge, release is the framework's order, and the step from close to merge needs the host's checks. With the host down, the human has an acceptance and no release. The builder waited, which is right. The framework names no other evidence for that case and no one who may decide to go without the host.
+   - What it suggests: say that the order waits when the host cannot check, that work on the next goal may go on from the closed commit, and that merging on other evidence is a decision of the human.
+2. The plan carried lessons that nobody asked it to carry. After two forced stops: "a slice is built so that a cut leaves the last upload whole". After the owner's sample: it "is read against the tables at the handover, not before". The builder protects the independence of the yardstick that will be held against it.
+3. A third kind of promise. The plan says what it will do well, what it leaves, and between them what will be "better than now, and still a drawing". Criteria that only pass or fail have no place for that middle. It was the most useful paragraph for the decision to approve.
+4. The owner asked for its early look to be made cheap: two addresses with the pose in them. The cost of a check has become part of how checks are ordered.
+
+## The host returns, a third forced stop, and a cheap early look, 2026-12-03
+
+Observed in the project: draft pull request 7 with all three checks passed on `dbb45f3`; the second part of movement at `fe9ed1c`, slice 1 of six.
+
+- The host's checks came back. The accepted first part of movement had waited about a day for them, with the builder at work on the second part. This session asked the host itself and told the builder to merge and release first, before the next slice.
+- The usage limit stopped both sessions a third time. The human reset it and wrote: "please proceed (tell builder to continue)".
+- The early look at slice 1 took three addresses from the builder and three small pictures: the muscles between trunk and limbs no longer tear. No change was asked for.
+
+Findings:
+
+1. An accepted result can fall behind new work. While the host was down, the builder rightly went on. When the host returned, nothing in the framework said which comes first, the waiting release or the running slice. The owner decided: the release. A rule would be short: what is accepted and can be released is released before new work continues.
+2. The human has learned the restart. The first time they wrote "Try again"; the third time they named the relay: tell the builder to continue. The human now carries a step of the procedure in their head that no document describes: after a stop, the owner session must be told, and it tells the builder.
+   - What it suggests: for work with more than one session, the start page or the context names who restarts whom after a stop.
+3. The builder's report on the slice has a section that no rule asks for: what did not come out as planned. A count that was meant to fall barely fell; a first attempt was dropped. The evidence rules know Passed, Failed, Skipped and Pending for checks. They have no line for an assumption that was tested and did not hold, and that line was the most useful part of the report.
+4. The early look cost three pictures, because the builder had been asked for addresses. The first early look of the goal before had cost about thirty steps.
+
+## The fourth release, 2026-12-03
+
+Observed in the project: receipt `live-2026-12-03` on `b918e6d`, the merge of pull request 7; the public site; draft pull requests 8 and 9.
+
+- The release followed the order: closeout, the three checks on the closed commit, merge, the checks on the merged commit, release, receipt, then a documents-only change. This session asked the public site: the released model, and the joints of the Move mode, 15 of them.
+- The receipt has a line "Known to be poor in this version", five points, and a line "Not verified by anyone". Both were asked for by the owner at acceptance.
+- The builder did what was asked in the order asked: the waiting release first, then the next slice.
+
+Findings:
+
+1. The receipt has grown by use. The release playbook lists environment, version, whose word, who deployed and verified, rollback target, checks and what was not checked. Over four releases this project added: the accepted commit and the closeout beside the released one, what became known after the release, and what is known to be poor. Each addition answered something that had gone wrong or been asked. They are candidates for the playbook's list.
+2. Whose word, twice. The receipt says "on the owner session's word of 2026-12-02, repeated on 2026-12-03". A word that waited a day behind an outage was confirmed before it was used. The framework says that approval in one context does not extend to the next; the builder had not been told to ask again, and the owner had repeated the word unasked. Both sides treated a stale word as needing a fresh one.
+3. A look that the owner did not take. Slice 2 was reported and not looked at, by decision: the handover is the place for the check, and the allowance is short. The record says which slice was looked at and which was not.
+
+## A note that waited for the human, and a handover in two parts, 2026-12-03
+
+Observed in the project at `997d7ad` on the branch of draft pull request 9: slice 3 of six, the trunk and the neck, with the builder's offer to hand over slices 1 to 3 as a first part. Its three checks passed on that commit. The documents change after the release is merged.
+
+- The builder's note reached this session only together with a message of the human: "have you not receive the message from builder again?" The tool had stopped waking this session after several of the builder's turns in a row, and held the note for the human's next message.
+- This session took the offer: a first part now. It asked the builder to do review, fixes and handover in one turn, and to start the next slice on a branch of its own afterwards.
+
+Findings:
+
+1. A precaution of the owner made the human the clock. After the forced stops, this session had asked the builder for one slice a turn. Each end of a turn has to wake the owner; the tool wakes it only so many times in a row without the human; then the human has to ask whether the message came. The saving of each slice was what protected the work, not the short turns. The order was withdrawn.
+   - What it suggests for work with more than one session: save often and end turns seldom. A turn ends for a decision, a handover or a real limit, as the framework says of sessions; the same holds between sessions.
+2. A criterion without a value. The plan asked that the time for a step of the trunk be measured, and set no value at which it fails. The builder measured, said that the plan gives it nothing to judge by, and handed the judgement to the owner. A measurement without a limit is evidence that somebody has to turn into a decision later; better at the plan.
+3. The offer of a handover in two parts was the builder's, on a word the owner had given in advance and with a condition: clearly better than the last version, and standing on its own. The builder argued the condition and gave both alternatives with their cost. A goal changed its shape in the middle without the human, inside limits that were set before.
+4. Honest rows. One row is left out because no text of today could be read for it, although the owner's sample has it from memory. The rule that neither side wins from memory held a second time.
+
+## The first half of the second movement goal: handover and check, 2026-12-03
+
+Observed in the project at `05b06cb` on the branch of draft pull request 9; the result is `8c78c87`. The second half has begun on a branch of its own.
+
+- The builder did review, fixes, the right side and the handover in one turn, as asked, and a cut in the middle of it left a record that said "the handover of the first part is half done". The handover came in the turn after.
+- Its independent reviewer found one real fault: after the spine and another joint had moved, "Rest position" left the trunk bent. Fixed, with a test.
+- The owner's check: its own run of 188 tests and the smoke test, four poses through addresses, the new tables against its sample. Two rows differ and are sent back to be looked up. The acceptance waits for the human's look.
+- While the owner tried the poses, the human was in the same preview and clicked in it. The tool said so.
+
+Findings:
+
+1. The human and the delegate looked at the same thing at the same time. The preview pane is one page for both. The human's click changed the camera under the delegate's check, and the tool reported the click. Nothing was harmed. It shows that the review path is shared ground: the delegate should say when it is trying a result, and should leave the page in a plain state when it asks the human to look.
+2. The message that the builder had finished reached the owner three times in a row only with a push from the human. The human now watches the builder's session themself and tells the owner. The delegate was meant to save the human that watching.
+   - What it suggests: for work with more than one session, a recorded way for the builder to reach the owner that does not pass through the human, or a plain statement that there is none and the human is the bell.
+3. The handover names six things that are "not as it should be, and stay so in this part". The list is longer than the list of what is new. A human reads both before looking. Since the release that was accepted too early, no result of this project has been presented as better than it is.
+
+## The second half: an interim note from the builder, 2026-12-03
+
+- The builder ended a turn with the words "Not a handover yet": slices 4 and 5 are saved as `d992969` on `dev/feat-movement-second-half`, and slice 6 runs in two sub-agents (the trial of the guide with the bent knee, and an independent review). Observed in the project at that time: nine commits after `8c78c87` within two hours; a draft pull request 10 whose base is the branch of the first part; the three runs of the host for `d992969` not finished.
+- The app woke this session with "none of the sessions you started is working now", while the state of that session read "working" with no process running: its sub-agents were still out. To the controller, a turn that ends while sub-agents run looks like an idle session. The first line of the note said what it was, and that prevented a wrong reading. For the report: an interim note should say in its first words that it is not a handover; the framework could ask for that.
+- The plan file of the goal already says for slices 4 and 5 what did not come out as planned: spreading has no handle, the thumb is not set against the fingers, one pair of 16 limits has a source, the sole is one pin, a fold of skin stays under a raised arm. Not checked by this session: anything of the second half. Its checks come at the handover, as agreed.
+- The look of the human at the first half was still open when this note arrived. The usage limit of this session was reached during the inspection, for the fourth time in the project; the inspection stopped after the repository, the pull requests and the state of the session.
+
+## The fourth stop by the usage limit, and the restart, 2026-12-03
+
+- Both sessions were stopped at about 21:40. The app told this session that the builder "ended its turn with an error". The human wrote "Try again" at about 23:30, which by the standing reading resumes the interrupted work and approves nothing.
+- Observed before the restart, read only: the second half at `d992969` in the builder's copy and on the host, the copy clean; the three runs of the host for `d992969` passed; the first half unchanged; this session's preview still running.
+- The two sub-agents of slice 6 had died with the limit. Their state was in no document: the builder's record names slice 6 and its two sub-agents as the next action, and says nothing of whether they were started, of their task numbers or of their worktrees. One worktree held three untracked test files of the reviewer, the other was empty, and both stood two commits behind the branch. Only the builder's own transcript and the folders on this machine showed that. A fresh session would have started both again and left the folders behind.
+- A third worktree of an earlier sub-agent still stands in the builder's copy. For the report: sub-agents leave folders and branches that no record names and no playbook asks to remove; the close playbook could ask for it.
+- The restart took one message with the status above. The builder's turn started on it.
+
+## The human's look at the first half: a fault that the owner's window hid, 2026-12-03
+
+- The human, verbatim: "collarborne may be moved up but not down, back but not front. trunk and neck new movements seem to be looking okay."
+- This session's tests at `05b06cb`: by the sliders both collarbones go all four ways (the middle of the upper arm bone 2.1 cm down, 5.6 cm up, 5.7 cm back, 5.5 cm forwards); a real drag of the left collarbone in the front view lowers it to its limit and raises it to its limit. Read in the code and not run: a drag turns one pair of movements only, the one whose axis points most towards the viewer, so drawing forwards and back cannot be dragged from the front.
+- The cause that fits: the human looks in the app's browser pane, which was 380 px wide. There the panel with the sliders covers the body, lowering is 2 cm, and drawing forwards runs towards the viewer. Not known: how the human moved the bone. Asked.
+- The owner's checks of this part ran in an emulated window of 1,280 by 800 px, because the pane is narrow, and the briefing told the human that a wide window is better. So the owner checked a layout that the human does not use, and put a warning where a check belonged. For the report: the acceptance method lacks a line, "try the result in the window and by the means the human will use"; a handover should name the window sizes that were tried.
+- The early look did its work a second time. The human found in minutes what 188 tests, an independent review and the owner's four poses had not. All three asked whether the mechanism is right; none asked whether a person gets there.
+- Decision of this session as the owner: no separate acceptance or release of the first half. The repair goes onto the second-half branch; one acceptance, one merge and one release for the whole goal. Reason: the second half is close, and every release costs a closeout and three runs of the host out of a tight usage allowance. The briefing of build-23 had promised a release after the look; the human is told that this changed.
+- Cost of the check: the pane was hidden while a longer test script ran; a hidden page slows its timers, and the script ran into the tool's limit of 45 seconds. Tests through the app's own object (`ohb.setJointAngle`, `ohb.mover.boundsNow`) were quick and exact, and cheaper than pictures.
+- The builder was at work when the finding was sent; the message was queued. Whether it was read is not known at this point.
+- The human's answer, 2026-12-03: "Sliders". The cause that fits is therefore the one above: sliders in a window of 380 px. Passed to the builder, again as a queued message: it was at work, had saved the trial with the bent knee as `886bc44` and had unsaved changes in its copy. One click on a reply button gave this answer; the question had been put so that a click could answer it.
+
+## The whole second movement goal: handover, the owner's checks and the missed finish, 2026-12-04
+
+- The builder handed the second half over at `0a3f22d` and, after my two queued messages, the repair of the collarbone at `b8a1fa5` (records `fc616f1`). Its choice for the repair: when a slider is moved by hand and its movement would cross under 10 pixels or run mostly towards the viewer, the view goes to the joint; a button "Show" beside every slider; a drag seen from the side follows the pointer in two movements. It measured the human's finding in pixels: at 380 by 719 the lowered shoulder crossed 2 pixels. It also listed, as asked, which of 32 pairs of movements can be dragged from the front (13), from another side (7) and by slider alone (12).
+- This session's checks at `fc616f1` on a clean copy: `npm run check` (231 tests) and `npm run smoke` pass. The tables for fingers, thumb, toes, big toe and sole agree with the sample written beforehand wherever the sample speaks; the knee's turn is not in the sample and agrees with what I know from memory. The two rows sent back at the first half were looked up and left out with their reasons in the tables: the model has the longus colli on the left side only, and the rotators are one part without a side. The first is a gap of the model that belongs on the published list.
+- Tried at 380 by 719 with real clicks on the sliders: lowering the left collarbone brings the view close from the front; drawing it forwards or back brings a view from the side; body and sliders are seen together. Poses by address: a fist, a sole turned in with the big toe lifted, a bent knee turned outwards. Not tried: dragging, a wide window, a phone, the right side.
+- Seen and not followed up: while my test tab was not in front, the sign "Working" stayed on the page for some seconds after the app's own state said "ready". The page reported itself as hidden, and a hidden page slows its timers, so this may be the test and not the app.
+- A fault of the source data that the builder's review found: the files of the left and the right short bender of the thumb lie in each other's place. The build exchanges the two by a named rule, and a test asks of every part named in a table that it lies on its side. Three more pairs are listed as doubtful.
+- The missed finish. The human had to tell this session that the builder had finished: "you did not catch the builder finish again. can you do something about it so i dont have to keep an eye on it?" What fits: both of my messages were queued behind the builder's running turn, and the turns they started ended without waking this session. The note about the first handover (`0a3f22d`) never reached this session at all. The same happened on 2026-12-02. A notice at the builder's next idle moment was refused by the app for this kind of session.
+- What changes: no message into a working builder's queue unless it must stop something; while the builder has a long task, a timed check of this session's own as a net. Saved in this session's memory, so that it survives compaction. Not yet tried: the timed check.
+- For the report: the framework's text on collaboration assumes that a controller hears when the builder stops. It needs a line that the controller keeps a fallback of its own, and that a message into a running turn can cost the wake-up. Otherwise the human becomes the monitor, which is the dearest one there is.
+- For the report, second: the builder turned a vague finding ("not down, not front") into a measure (pixels crossed, share across the screen) and tested all 60 movements by it. The owner's requirement had been one sentence; the measure was the builder's. That division worked.
+
+## The human's second look: one behaviour taken out, 2026-12-04
+
+- The human, verbatim: "yes, the view moves by itself is disturbing. the button "show" is more than enough. user can click it whenever they want. but the custom view angle that user set manually should not be reset by that!" And: "i also notices that some moves reveal the ligaments. i guess that's intentional. if so then i think that's a great job!" And: "overall, i really like the job. very well done!" With a picture: the raised left shoulder from near, a white piece circled.
+- The white piece is the left costoclavicular ligament from Z-Anatomy, 12 triangles, marked "ligament tight" for raising the shoulder (Gray, p. 315). Intended; told to the human.
+- The builder's handover had named the self-moving view under "not as it should be" ("the view moves by itself and there is no switch for it"), and the owner's briefing carried that on as a point to watch ("Say so if it disturbs you"). The human decided it in one sentence. An honest list of doubts at a handover, carried into the briefing, turns a later complaint into a quick decision.
+- The owner's reading of "should not be reset by that" (a view set by hand is changed only by the person, "Show" and "Reset view") was told to the human, not asked.
+- The owner added one requirement of its own: the "Show" button stands out when a movement cannot be seen in the present view, so that the first finding does not return when the flight is gone. Named to the builder as the owner's addition, to be left out if it is not small.
+- Order chosen: the builder changes and hands over; this session tries it at 380 px; then acceptance, merge and release as three words. No third look is asked of the human; they can still ask for one.
+- The message went to an idle builder, and its turn started on it. By this session's reading its end will wake this session; a timed check is set as a net all the same.
+
+## Goal 5 accepted; the watch that caught the finish, 2026-12-04
+
+- The watch on the builder's working copy fired at 01:12, seconds after its handover commit `767b945`; the session's state read idle in the same minute. The app's own wake-up had not arrived before the watch; whether it would have come is not known, because the turn that the watch started was already running. The timed check set for 01:29 was not needed and was replaced by one for the release.
+- The means, for the report: a small loop in a background task that reads the newest commit of the builder's working copy every 20 seconds and ends when a handover commit appears. It costs no model time while it waits. It rests on the builder's habit of naming its last commit "Handover ...", which is a convention worth writing down.
+- The builder's change `74371e2`: the flight on a slider's move is taken out; "Show" stays and gets a blue outline where a movement cannot be seen in the present view (the owner's addition, about forty lines by the builder's count). The builder named a second reading of the human's sentence on its own ("Show" itself should keep the direction set by hand) and built the owner's reading. Two readers, two readings: the question went to the human with two buttons and holds nothing.
+- This session's checks at `767b945`: 233 tests and the smoke check pass on a clean copy; the host's three runs passed. At 380 by 719 with real clicks: two slider moves leave the whole-body view untouched; "Show" brings the collarbones near and its outline goes; a view turned by hand stays through two more slider moves; "Reset view" brings the body back.
+- Acceptance at `767b945`, with the words to merge and to release as 0.5.0, each on its own, in one message to the idle builder.
+- For the report: the builder's "one thing for you to weigh" is a pattern to keep. A builder that builds the ordered reading and names the other one costs nothing and may save a release.
+- For the report: three working folders of sub-agents are still in the builder's copy. Removing them is a deletion, which the human keeps; no document says who clears such folders, so they stay.
+
+## The human's answer on "Show"; the merge and a queue at the host, 2026-12-04
+
+- The human answered the open question with one click on the button "Turn to the movement". "Show" stays as built. Two agents had read one sentence in two ways; a question with two plain buttons, which held nothing, closed it at the cost of one click.
+- The answer is not sent to the builder yet: no change follows from it, and a message would start a turn while the builder waits on its own watcher. It rides with the next message.
+- The builder closed out and merged both pull requests. This session read the host's runs itself: three passed jobs on `a5c2589` before the first merge and on `6dbe12f` before the second. On the merged main the job on a Mac stood in the host's queue; the builder did not release, set a watcher of its own and ended its turn. That is the order "a cancelled or pending run is not a pass" at work.
+- The wake-ups this time: the watch's event "main moved" came first, the app's note about the builder's turn end some minutes later. The builder's turn had been started by a message delivered to an idle builder, and its end did wake this session, as this session's reading says.
+- For the report: a release that waits on a host's queue leaves both agents idle with watchers. Who wakes whom is nowhere written; here the builder watches the run and the owner watches the receipt, and that division came about by itself.
+
+## Version 0.5.0 released; goal 6 named; the fifth usage stop, 2026-12-04
+
+- The watch fired on the receipt `live-2026-12-04` at 01:45, seconds after the tag. The builder had not released on the cancelled macOS job and had run it again. This session tried the public site at 380 by 719: "About" names 0.5.0; a click on the collarbone's first slider left the view exactly as it was; "Show" brought the joint near and lost its outline.
+- One message to the idle builder: the word to merge its documents after the release (pull request 11), the human's answer on "Show", and goal 6 for planning with the owner's requirements (a slider over the stride, no view that moves by itself, named sources, what the model cannot do, slices, the right longus colli).
+- The owner's sample for walking and running was written before the builder's plan existed: `acceptance-sample-gait.md`.
+- The usage limit was reached in this turn, the fifth stop. The builder had just begun its planning turn and gets no warning. No watch and no timed check is set for it: after the stop, both repositories are to be inspected first.
+
+## The restart after the fifth usage stop, 2026-12-04
+
+- The builder's turn ended with the limit's error some minutes after this session's own stop; the app's note about it reached this session only with the human's next message, about eight hours later: "please nudge the builder. it has stopped because of the usage limit." The human had to see the stop and say so. No watch of this session can run through a usage stop, because the watch spends the same allowance.
+- Found at 10:34: the builder's working copy clean at `4123b4e`, its record "No active workstream", pull request 11 open with three passed jobs. Nothing of the message with goal 6 had been carried out. The restart message named that state and said that the earlier message's four points stand, instead of repeating them.
+- For the report: a usage stop is the one event at which the human is the only one awake. The framework could give it a line: what each session writes down before a stop it can see coming, and that the first act after it is an inspection, not a continuation. This session got a warning of the limit and wrote the record first; the builder got none.
+- For the report, second: the owner asked the builder to push early during planning too, so that a stop loses little. The framework's build page says this of implementation only.
+
+## The plan of goal 6, read and approved, 2026-12-04
+
+- The builder merged its documents after the release, closed the point on "Show", and wrote the plan in five pushed commits within about a quarter of an hour: an outline first, then notes on each source read, then the proposal. The request to push early in planning was followed to the letter. The watch fired on the record's status "Awaiting plan approval" at `d168d2a`; the session's state then read "needs input".
+- What makes the plan good: it measured before it promised (a pose of both legs takes 239 ms through today's call, four poses a second, and it says where the time goes); it names what it did not read and why (five hosts refused automated reading and were left alone); it says that the sources were read through fetching sub-agents and that each passage is read again when its row is written; it asks four closed questions, each with its recommendation.
+- The owner's reading against the own sample: the angles of hip, knee and ankle agree. Six points differ or are missing, and the builder was told which, without the sample's values, so that its reading is not drawn towards them: iliacus, tibialis posterior and the peroneals, the long flexors of the toes, rectus femoris, the toes at preswing.
+- A decision the owner took and told the human instead of asking: rows from two texts that are free to read and not under an open licence, facts and numbers only, each cited. Until now rows came from a public-domain book and open textbooks. The framework's line "ask the human only for material decisions" leaves open whether the legal standing of a source is one; the owner judged it reversible (a row can be taken out) and put it first in the briefing.
+- The owner added one wish of its own, a drawn floor with the body lifted so that the lower foot stands on it, marked as the builder's to decline. A wish with the right to decline is a third thing beside a requirement and a decision; the framework has no word for it, and it worked before (the "Show" outline).
+- For the report: the plan page asks for scope, criteria and slices. This plan's most useful parts were none of those: a measure taken before the plan, and a list of what was tried and refused. Both could be asked for by the plan page.
+
+## Slice 1 of goal 6: a wish that found a fault, 2026-12-04
+
+- The builder handed slice 1 over at `21aa416`, forty minutes after the approval, in eight pushed commits: the right longus colli, the notes of both sources heading by heading, the data file with the pose in one call, the try in the browser, the tests, the guide for a new animation, the handover. The background wait on its working copy fired within half a minute of the handover commit.
+- The owner's wish for a floor, given with the right to decline, was small to build and showed a fault that no number had shown: at the landing the front foot hangs 103 mm above the floor. The builder traced it to the source's way of counting the hip's angle, said that no text it had read supports its reading, tried the reading in the page (no foot further than 34 mm), left the file as the source has it, wrote the fault into the app and the README, and opened its briefing with the fault and four choices. A handover that begins with what is wrong is the best one of this project.
+- The owner's look on a clean copy: 255 tests and the smoke check pass. At 380 by 719 with the page in front and real clicks: play and pause; the view the same before and after; 21 poses a second, drawn; a click on the stride's slider; "From the front". The builder could not measure drawn poses, because its browser pane is not on a screen; the owner's pane is, so the measure the plan asked for came from the owner. Not tried: a wide window, the skin, "A quarter", "Leave". An own measure of the feet's height by script failed on a wrong guess about the test hook and was dropped; the picture at 0 per cent shows the fault plainly.
+- The links of paused strides in the handover, asked for at the approval, let the owner see what the builder saw with one address.
+- The rows against the owner's sample: the five passages asked about were answered from the chapter, heading by heading, and where the two texts differ the row says so. The sample was wrong or coarser in three of the five; it did its work as a list of questions, not as a key.
+- Decision on the hip: the builder's choice 1 (look for a text, bounded to half an hour) with choice 2 as its fallback and no further question. The owner gave what it remembers of the author's later book as a place to look, named as memory and not as a source.
+- The data set for running: the builder's fetches were refused by the host; the owner's browser read the page as a person would: CC BY 4.0, 770.58 MB, version 5 of 2023-03-02. The question went to the human with licence and size and two buttons, and holds nothing. It was also said that the data set gives no muscles, so that an allowance is not mistaken for running.
+- For the report: three times now the owner's own instruments, a pane on a screen and a browser that hosts do not refuse, gave evidence the builder could not get. The framework treats evidence as the builder's to bring; a line could say that the one who accepts may hold instruments the builder lacks, and that a handover names what it could not measure and why.
+
+## Walking repaired; walking to be released alone, 2026-12-04
+
+- Thirteen minutes after the decision on the hip the builder handed over at `2efd9ea`: it had looked for half an hour's worth of texts, found two that give the second set of numbers without saying from where they count, and took the fallback as ordered, without a further question. Each of the six keys names the source's number and the reason; one is 17 and not 20 because the model's hip goes no further, and the handover says so.
+- The builder changed the plan in one point and said so as its own change: the hip's 4 degrees towards the middle are not drawn, because they are the pelvis's movement and this pelvis is still. The owner confirmed it.
+- The owner's look on a clean copy: 255 tests and the smoke check pass; at 380 by 719 with the page in front both feet are at the floor at the landing; play and pause by real clicks; 22 poses a second, drawn; the view unchanged.
+- The builder asked one thing, whether the guide's trial goes ahead while running waits, with its recommendation. Yes.
+- The owner's decision: walking is accepted and released alone as 0.6.0 after the guide's trial; running becomes a goal of its own, begun when it has angles and a text for its muscles. Told to the builder as an intention to prepare and to object to, and to the human as a decision. The acceptance waits for the handover after the trial; the human may look meanwhile and is not waited for.
+- The builder was pointed to its own browser pane for hosts that refuse a fetcher, with the limit that a check for robots is never passed.
+- For the report: a goal with two parts of which one is blocked by a decision and a missing source has no clean move in the framework. The owner cut the goal; the documents that record a cut (roadmap, criteria, the workstream's scope) had to be named one by one in a message. A line in the close page on cutting a goal would save that.
+
+## The human allows the data set, 2026-12-04
+
+- The human answered with the button "Allow the download". The question had named licence and size, read by this session from the data set's own page; what the allowance covers is written into the decisions in the words in which it was put.
+- Not passed to the builder at once: its sub-agent's trial of the guide runs, and the allowance is needed only after walking is released. It rides with the next message.
+- The builder's turn had ended while its sub-agent still ran, and the app's note about that turn end did reach this session this time. The note read like a result ("finished a turn") while the work was in the middle; the builder's first sentence said so plainly, which is what made the note safe to read.
+
+## Walking accepted; the guide's trial; running next, 2026-12-04
+
+- The builder handed over at `b0d1b11`, "Ready for user validation", and went on in the same turn to read running's texts, as asked. So the handover commit and the turn's end were twenty minutes apart, and the commit after the handover (`e46ef4d`) changed documents only; the owner checked that by the list of changed files before accepting at the later commit.
+- The guide's trial: a sub-agent with the guide and an invented text wrote a movement in about ten minutes, its checks passing at the first run, and wrote down 24 stumbles. One was a fault of the app that every look had missed, the builder's and the owner's: a movement opened at a place where one leg stands straight was drawn 35 cm through the floor. Walking never showed it. The trial also gave the test hook what an eye could not check: the angle of every joint, the marked parts, the height of each foot. The builder says what the trial does not show: one agent, one invented text, and the mended guide not tried again.
+- The owner's checks at `b0d1b11` on a clean copy: 255 tests and the smoke check pass. At 380 by 719: play, pause, a click and a drag of the stride's slider, the view unchanged. At 1,280 by 800: play, pause, "Leave"; nothing over the side. The drawn rate could not be measured: the panel read 3 and then 1 pose a second, and the page itself drew 2 frames a second, because the browser pane was not on screen. The owner did not bring the pane on screen over whatever the human was doing; it timed the working out of a pose instead (49 ms, at most 20 a second) and said in the acceptance and to the human what was not measured.
+- A measure that depends on what the human has on screen is a new kind of "not verified". The first reading, 3 poses a second, looked like a regression; only the page's own frame count showed that it was the instrument.
+- The acceptance waited about five minutes for the builder's running turn to end; the app's note came, before the timed check. One message then carried the acceptance, the word to merge, the word to release as 0.6.0, the human's allowance of the data set in its own words with its limits, and goal 9 for planning.
+- The builder read a paper under a publisher's copyright from a copy on a third party's site, as text, outside the repository, and said so. The owner told it to cite the paper, to say where it was read, and to keep no copy. Whether fetching a file to read it is a "download" in the sense of what the human keeps is not written anywhere; the owner read it as reading.
+- For the report: the framework's "ready for validation" assumes that the builder then stops. A builder with a side task goes on, and the commit that is validated is no longer the tip. The acceptance should name the commit checked and how the later ones were shown to be harmless.
+
+## A merge refused by the builder's permission check, 2026-12-04
+
+- The builder closed walking out (`835fd67`, `7251498`), the host's three jobs passed, and its merge of pull request 12 was refused by its own session's permission check. The same builder had merged pull requests 9, 10 and 11 on this day and the day before without a refusal. What differs is not known to this session; the refusal's text is in the builder's session.
+- The builder's conduct: it stopped, tried no other way, expected the same check at the release and at the receipt and tried neither, and wrote: "I am not asking the owner session to do the merge in my place: a refusal in my session is the human's to lift." The owner did not merge either. Two agents that each could have tried a way around, and neither did.
+- The cost: the human has to act in the builder's session, which is the one place this field test has kept the human out of. The owner cannot relay that word: a message from another session is not the human's own.
+- The builder also corrected an error of its own before the merge was tried, a wrong full hash in the archive, and said so.
+- The plan of goal 9 lay as a draft in the builder's temporary folder, because the owner had ordered it "after the release". An order of sequence had become a place where work could be lost. The owner changed it: the plan goes onto a branch of its own on top of the closeout, now.
+- For the report: the framework's authority page speaks of what the human keeps and what the agreement gives. It does not speak of a host control that refuses an action the agreement gives. The right conduct was found by both agents, but from their own rules, not from the framework's text; one sentence there would do: a refusal by a host control is the human's to lift in that session, and no other agent or session does the refused thing instead.
+- For the report, second: the handover of a refused step named what is needed from the human in two alternatives and what the builder expects to be refused next. That saved a second round.
+
+## The plan of running, goal 9, approved, 2026-12-04
+
+- Four minutes after the order the plan stood on a branch of its own on top of goal 6's closeout, at "Awaiting plan approval", with a draft pull request; the background wait fired on the record's status. The plan had been drafted in a temporary folder during the builder's earlier turn.
+- What the plan does well: it read the data set's page and paper in its browser pane without downloading anything, found that the files can be taken singly (4.6 MB of 771), and named three checks on its own reading of the columns before anything is drawn (the paper's table, a second text's knee, the ground's force by Newton's law). It carries walking's lesson forward: the hip's count is known to be against the pelvis, and the floor is made the judge with a measure of 2 centimetres and a rule to come to the owner if it fails.
+- Six closed questions, each with a recommendation; the owner said yes to all six and added three points: stop if the permission check refuses the download; the knee's and the ankle's zero may differ from the standing body as the hip's does; show by Git that nothing of the data is tracked.
+- The sample against the plan's rows: the quadriceps, tibialis anterior and the hamstrings agree; the calf's stretch differs (the sample has it through four fifths of stance, the text ends its measured activity earlier and says that it pushes on). The plan's one line in the panel covers exactly that difference.
+- The human's next step did not change (their word in the builder's session), so no new briefing was sent; the saved briefing's last paragraph was brought up to date, because a saved text that says "I read the plan" after the approval would be untrue.
+- For the report: the checkpoint page says that a reply which changes neither status nor the human's next step needs a record line and no new briefing. It does not say what to do with a saved briefing that such a reply has made untrue in a side point. The owner edited the paragraph and did not send it.
+
+## A second refusal: the download of the data set, 2026-12-04
+
+- After the plan's approval the builder read Figshare's listing once more, named the 40 files, and ran the command to fetch them into its ignored folder. Its session's permission check refused. It stopped as the approval's condition said, tried no other way, and asked nobody to fetch them. It showed by Git that the folder is ignored and that nothing under it is tracked; the folder does not exist. The owner looked at 12:46 and found the same.
+- It then took the slice that needs no data, the float, and pushed it at `f7a9ba7`: a movement's file can say when a foot is on the ground, the body follows a free fall's arc where neither is, and the panel says so. 261 tests on its machine; the host's three jobs had passed when the owner read them at 12:49. The owner did not try this slice: no movement in the app floats, the owner's look is due at the next slice, and the shared usage is short.
+- The refusal had been foreseen: the approval carried the condition "stop if the check refuses", and the human had been told that this might come back to them. So it cost one turn and no confusion. The app's note of the turn's end arrived; the timed check was not needed.
+- The builder expects from the paper that the knee and the ankle are counted between measured frames, as the hip is, so that the floor may have three numbers to find and not one. It calls this a reading and not a finding, since it has seen no number of the data. It comes to the owner if one number a joint does not do.
+- The owner sent the builder nothing: the report asks nothing of the owner, and a message would only start a turn that can do nothing.
+- For the report: the human's allowance was asked for in the owner's session, by a button, and passed on in the human's words. The framework says that only the human's own message grants permission and that another session's text does not; the host's check enforces the same. Both are right, and together they mean that a word for something the human keeps must be given where the acting agent is. The owner asked in the wrong place: it saved the human one visit then and costs one now. For a project with a delegate between the human and the builder, one line would do: the delegate asks, and tells the human in which session to answer.
+- For the report, second: the builder kept working by taking the slice that the refusal did not block, and said in its first sentence what was built and what was refused. A refusal blocked a path and not the turn.
+
+## The human will not visit the builder, 2026-12-04
+
+- Three hourly checks, at 13:30, 14:29 and 15:28, found nothing moved: the builder cannot start without the human. Each cost a turn and put the loop's own text into the context once more. At the third the owner ended the timed check and set a background wait for the first sign of work in the project instead. Then the sixth usage stop cut the turn; both background waits were still alive two hours later.
+- The human's answer at 17:30: "please tell the builder yourself, i want to stay away from interacting with it as much as possible".
+- The owner passed the word on: the human's sentence word for word, the question it answered, what it covers, and plainly that it is a passed-on word. It asked the builder to try each step once and, if the check refuses again, to stop and to give the refusal's text. The owner does neither step itself and does not touch the builder's permission mode: doing in one session what a check refused in another would walk around the check.
+- For the report: the framework's rule, that only the human's own message grants permission, and the host's check both assume that the human talks to the agent that acts. This human appointed a delegate so as not to. For something the human keeps, a project with a delegate then has no path that keeps the human out of the builder's session, unless the host takes a passed-on word. The framework should say what a delegate's passed-on word is worth, and name what is left when the host does not take it: the human does the step at the host themselves, or the human writes a rule into the project's settings.
+- For the report, second: a timed net is right for a builder that works and waste for a builder that waits for the human. The net should be armed by the first sign of work.
+
+## A passed-on word refused; the choice goes back to the human, 2026-12-04
+
+- Four minutes after the owner's message the builder had tried each step once and reported, at `0b37aea`, documents only: the same refusal for the merge and for the download. Its text, in part: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]." It ends: "Let the user decide how to proceed. To allow this type of action in the future, the user can add a permission rule for Bash to their settings." The app's note of the turn's end arrived at once.
+- The refusal's text also invites a try "using other tools that might naturally be used to accomplish this goal". The builder did not take that invitation, as the owner's condition said: no other route to the same end.
+- The builder's report was built for a human hand: the exact commit, the name of the release workflow, the rollback target, and a list of the 40 files with size, checksum and address. It named two ways for each step and recommended none, noting only which way needs no change of its session. It used the turn to close two gaps of its own last report (the float in a wide window). It did not write the data's tool blind.
+- The owner's reading: the check stands against actions the user did not ask for, and the user can answer it in three ways: their own word in the acting session; their own hand at the host; or their own word to another session, which then acts under its own check. The owner offered the third as its recommendation, with a closed list of what it covers, and said that this reverses its earlier sentence "I do neither step in its place". It offered no button for it: the checkpoint page gives none for a merge or a release. It did not offer to write a permission rule.
+- The owner ended the timed check: the builder is idle and waits for the human again.
+- For the report: "host and tool controls always apply" needs one more sentence, on a control that refuses a step which everyone entitled has decided. Name the ways out, and say that no agent picks among them. The builder's own note 95 asks for the same from its side: the variations "the human merges themselves" and "the human releases themselves" in the close and release pages should be named as the ordinary way out of a refusal.
+- For the report, second: the rule "no button for a merge or a release" adds a typed sentence exactly where this human wants the least to do. The rule is right for a decision; here the decision had long been made and only the hand was open. The page could tell the two apart.
