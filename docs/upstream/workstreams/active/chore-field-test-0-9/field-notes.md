@@ -534,3 +534,10 @@ Findings:
 - One message to the idle builder: the word to merge its documents after the release (pull request 11), the human's answer on "Show", and goal 6 for planning with the owner's requirements (a slider over the stride, no view that moves by itself, named sources, what the model cannot do, slices, the right longus colli).
 - The owner's sample for walking and running was written before the builder's plan existed: `acceptance-sample-gait.md`.
 - The usage limit was reached in this turn, the fifth stop. The builder had just begun its planning turn and gets no warning. No watch and no timed check is set for it: after the stop, both repositories are to be inspected first.
+
+## The restart after the fifth usage stop, 2026-12-04
+
+- The builder's turn ended with the limit's error some minutes after this session's own stop; the app's note about it reached this session only with the human's next message, about eight hours later: "please nudge the builder. it has stopped because of the usage limit." The human had to see the stop and say so. No watch of this session can run through a usage stop, because the watch spends the same allowance.
+- Found at 10:34: the builder's working copy clean at `4123b4e`, its record "No active workstream", pull request 11 open with three passed jobs. Nothing of the message with goal 6 had been carried out. The restart message named that state and said that the earlier message's four points stand, instead of repeating them.
+- For the report: a usage stop is the one event at which the human is the only one awake. The framework could give it a line: what each session writes down before a stop it can see coming, and that the first act after it is an inspection, not a continuation. This session got a warning of the limit and wrote the record first; the builder got none.
+- For the report, second: the owner asked the builder to push early during planning too, so that a stop loses little. The framework's build page says this of implementation only.

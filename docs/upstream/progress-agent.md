@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-30
+State revision: build-31
 Status: Implementing
 Current gate: The builder's plan for goal 6, walking and running; this session approves or returns it.
-Next action: Human: say "Try again" after the usage stop of 2026-12-04. Agent: then inspect both repositories, read the builder's plan for goal 6, and approve or return it.
+Next action: Human: none. Agent: read the builder's plan for goal 6 against the requirements of 2026-12-04 and the own sample; approve or return it. A watch and a timed check run meanwhile.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)

@@ -1,9 +1,9 @@
-Version 0.5.0 is on the public site, https://edwardansberg.github.io/open-human-body/. The usage limit was reached while I wrote this; say "Try again" when the allowance is back.
+The builder is restarted and goes on where the usage limit stopped it. No decision is asked of you.
 
-- I tried the public site at your pane's width: "About" names 0.5.0, a slider leaves the view alone, and "Show" brings the joint near.
-- The builder has your answer on "Show" and the next goal, walking and running, for a plan. I approve the plan; a download of a data set, if the plan needs one, would be your decision.
-- My own list of what walking and running should show is written, before the builder's sources exist.
+- Nothing was lost by the stop: the builder had carried out nothing of my last message, and its working copy was clean.
+- It now merges its documents about the release, notes your answer on "Show", and writes the plan for the next goal, walking and running.
+- I read that plan against my own list and approve or return it. If the plan needs a data set downloaded, that would be your decision, and I would ask.
 
-Left open by the stop: the builder's plan and my reading of it.
+A watch on the builder's plan and a timed check behind it are set. A stop by the usage limit is the one thing they cannot repair: then I tell you in one line.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-30, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-31, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
