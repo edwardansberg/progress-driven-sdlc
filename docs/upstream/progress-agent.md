@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-33
+State revision: build-34
 Status: Implementing
-Current gate: The builder's handover of slice 2 of goal 6 with the hip put right; the human's word on a data set for running.
-Next action: Human: allow or refuse the download of the running data set (CC BY 4.0, 771 MB, kept outside the repository). Agent: at the handover of slice 2, try it at 380 px. A watch and a timed check run meanwhile.
+Current gate: The builder's handover after slice 4, the guide's trial; then walking is accepted and released alone. Open with the human: the data set for running.
+Next action: Human: allow or refuse the download of the running data set (CC BY 4.0, 771 MB); a look at walking if they like. Agent: at the handover after slice 4, accept walking, then the words to merge and to release as 0.6.0. A watch and a timed check run.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -18,7 +18,6 @@ Included:
 - Following the project's session, and inspecting its repository after each of its turns.
 - The owner's part in the project: product decisions, trying each result, acceptance, the word to merge and to release.
 - The tester's field notes in this workspace, and a report for the human when the project is final.
-- A change to the framework during the project only if a rule makes real work impossible.
 
 Excluded: building the product in this repository; a wholesale revision of the framework before the project is final; merge and version tags here without the human's word.
 
@@ -41,9 +40,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
-  - Goals 1 to 4: released as 0.1.0 to 0.4.0, receipts `live-2026-12-01`, `live-2026-12-01.2`, `live-2026-12-02`, `live-2026-12-03`. Goal 2 was accepted too early.
-  - Goal 5, movement, second part: accepted at `767b945`; released as 0.5.0, receipt `live-2026-12-04`. "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
-  - Goal 6, walking and running: plan approved at `d168d2a`. Slice 1, walking from the side, passed this session's look at `21aa416` but for the hip's angle, which the drawn floor showed. Running needs a data set for its angles and a text for its muscles. Own yardstick: `acceptance-sample-gait.md`.
+  - Goals 1 to 5: released as 0.1.0 to 0.5.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-04. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
+  - Goal 6, walking and running: plan approved at `d168d2a`. Walking passed this session's looks at `21aa416` and `2efd9ea`; a drawn floor showed a fault in the hip's angle, now put right. Walking is released alone as 0.6.0; running becomes a goal of its own, begun when it has a data set for its angles and a text for its muscles. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -53,10 +51,10 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-04; details are in the field notes.
 
-- Slice 1 of goal 6 at `21aa416`: 255 tests pass; at 380 px the view stays while a stride plays, at 21 drawn poses a second. Not tried: a wide window, the skin, a phone.
-- The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
+- Walking at `2efd9ea`: 255 tests pass; at 380 px both feet meet the floor at the landing, and the view stays while a stride plays at 22 drawn poses a second. Not tried: a wide window, the skin, a phone.
+- The model still lacks about 1,400 of 2,975 structures of the standard list, by the builder's audit.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
-- Acceptance against the builder's own list failed once, and an outside reference in part; the owner's sample and the human's looks found both, and a third that the owner's wide window hid.
+- Acceptance against the builder's own list failed once, and an outside reference in part; the owner's sample, the human's looks and a drawn floor found what those hid.
 
 ## Human review and next gate
 
