@@ -1,16 +1,9 @@
-Two things now wait for your word in the builder's session: the release of walking, as before, and the download of the data for running. The builder's permission check refused both. Nothing is merged, nothing is released and nothing is downloaded; the public site still shows 0.5.0.
+I have told the builder, in your words. No step is asked of you now.
 
-What happened: you allowed the data set here, in my session, and I passed your words on. The builder's permission check does not take a passed-on word for yours. When the builder tried to fetch the 40 files, the check refused, as it had refused the merge. The builder stopped, tried no other way and asked nobody to fetch them in its place. I do not fetch them either.
+- What I passed on: your sentence, word for word, and what it covers: the download of the 40 files of the data set you allowed, about 4.6 MB, and the merge of pull request 12 with the release of walking as 0.6.0.
+- What I cannot promise: the builder's permission check judges for itself, and it may not take a passed-on word for yours. If it refuses again, the builder stops and gives me the refusal's text, and I come back to you with the smallest step that is left. I do neither step in the builder's place, and I do not change its settings.
+- What comes next if it passes: walking goes onto the public site as 0.6.0, and I check it there. Then the builder reads the data, and running seen from the side comes to me for a look.
 
-What I ask of you: open the builder's session and tell it both things in your own words. One message can carry both.
+I tell you when 0.6.0 is on the public site, or at once if the check refuses.
 
-- It may download the 40 files of the running data set from Figshare into its ignored folder, about 4.6 MB. This is the data set you allowed on 2026-12-04; the builder takes a small part of it.
-- It may merge pull request 12 and release version 0.6.0. It expects the same check at the release and at the upload of the receipt, so name the release as well.
-
-If the check then asks you to confirm, that answer is yours too. Merging pull request 12 yourself on GitHub still works for the merge alone; the release and the download would still need your word there.
-
-What the builder did meanwhile: it built the one part of running that needs no data. The file of a movement can now say when a foot is on the ground; where neither foot is, the body follows the arc of a free fall, and the panel says "No foot on the ground". No movement in the app uses this yet, so there is nothing new for you to see. Its 261 tests pass on the builder's machine and on the host. I have not tried this part myself: my look is due at running from the side.
-
-What waits for the data: running's angles, running from the side, and its muscles. Walking does not wait for the data, only for the merge and the release.
-
-Source: [work record](/docs/upstream/progress-agent.md), build-39, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-40, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

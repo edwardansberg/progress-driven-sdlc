@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-39
+State revision: build-40
 Status: Implementing
-Current gate: The human's word in the builder's session for two things that its permission check refused: the merge and the release of walking as 0.6.0, and the download of the data for running.
-Next action: Human: in the builder's session, allow the merge and the release, and the download of the 40 files (4.6 MB). Agent: try running from the side at 380 px when it is handed over; check the public site once the receipt exists.
+Current gate: The builder tries again what its permission check refused, the merge and release of walking as 0.6.0 and the download of running's data, on the human's word passed on by this session.
+Next action: Human: none, unless the check refuses again. Agent: check the public site once the receipt exists; try running from the side at its handover.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -31,7 +31,7 @@ Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-04
 - Direction, the human: the gaps stay listed and published; the standard list's names stay. On 2026-12-02 the human left the order to this session: the rest of movement, then walking and running, then breathing, heart and metabolism, then the agents' handbook.
 - Sessions: one long session each, through compaction, is a goal of the framework that the human wants observed. The test "a fresh session takes over from the records" is pending until the human asks for it. The human must not have to watch the builder (2026-12-04): no message into its running turn; a timed check as a net.
 - The framework changes during the test only for a blocking rule; one revision pass at the end.
-- Few messages to the human.
+- Few messages to the human, who stays out of the builder's session: this session passes their word on (2026-12-04).
 - No standing agreement is recorded for this repository. This branch and its draft pull request are published; merge and version tags need the human's word.
 
 ## Acceptance criteria and plan
@@ -42,7 +42,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 5: released as 0.1.0 to 0.5.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-04. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle, the guide's trial one in the app. Closed out at `7251498`; words to merge and to release as 0.6.0 given on 2026-12-04.
-  - Goal 9, running: plan approved at `f404607`: angles from 4.6 MB of the data set that the human allowed on 2026-12-04, muscles from Novacheck 1998. Slice 1, the float, is at `f7a9ba7`; the others wait for the data. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 9, running: plan approved at `f404607`: angles from 4.6 MB of the data set that the human allowed on 2026-12-04, muscles from Novacheck 1998. Slice 1, the float: `f7a9ba7`; the others wait for the data. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -50,7 +50,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 ## Evidence and unresolved risks
 
-Observed up to 2026-12-04; details are in the field notes.
+Observed up to 2026-12-04; details: the field notes.
 
 - Walking at `b0d1b11`: 255 tests pass; tried at 380 px and at 1,280 px. Drawn poses a second: 22 at `2efd9ea`, not measured later. Not tried: the skin, a phone.
 - The model still lacks about 1,400 of 2,975 structures of the standard list, by the builder's audit.
