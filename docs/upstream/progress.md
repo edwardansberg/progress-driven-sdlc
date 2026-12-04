@@ -1,10 +1,12 @@
-I have accepted walking, and the builder is merging it and releasing it as version 0.6.0. No decision is asked of you.
+The release of walking waits for you: the builder's own permission check refused the merge, and only your word in the builder's session lifts that. Nothing is merged and nothing is released; the public site still shows 0.5.0.
 
-- What the acceptance rests on: its 255 tests pass on my copy; I tried it at your pane's width and in a wide window, with play, pause, the stride's slider and "Leave", and the view never moved. An agent that had only the guide added a trial movement with it, and that trial uncovered a fault of the app, which is mended.
-- What is not proven, and the release will say so: I could not measure the drawn speed at the last commit, because the browser pane was not on screen; nobody trained in anatomy has read the rows; nobody has tried a phone.
-- Your allowance of the data set is with the builder. Nothing is downloaded before I have approved the plan for running.
-- Running is next. The builder could read two texts on running's muscles after all, one of them in its browser pane where its fetcher had been refused. The angles come from the data set. After the release it writes a plan, which I read and approve.
+What happened: the builder closed walking out, the host's three checks passed on it, and it tried to merge pull request 12 on my word. Its session's permission check refused. The builder stopped, tried no other way, and asked nobody to merge in its place. I do not merge it either: a refusal of that check is yours to lift, not mine to walk around.
 
-I tell you when 0.6.0 is on the public site. A wait on the builder's release and a timed check behind it are set.
+What you can do, one of the two:
 
-Source: [work record](/docs/upstream/progress-agent.md), build-36, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+- Open the builder's session and tell it in your own words that it may merge pull request 12 and release version 0.6.0. It expects the same check at the start of the release and at the upload of the receipt, so name the release as well. Recommended: the builder then does the rest and writes the receipt.
+- Or merge pull request 12 yourself on GitHub: mark it ready, then a merge commit, as the earlier ones were merged. The release would still need your word in the builder's session.
+
+What goes on meanwhile: the builder brings its plan for running into the repository, on a branch of its own, and I read it. It has found that the data set offers its files one by one; the plan needs about 4.6 MB of the 771. Nothing is downloaded before I approve the plan.
+
+Source: [work record](/docs/upstream/progress-agent.md), build-37, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

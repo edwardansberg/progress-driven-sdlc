@@ -1,13 +1,13 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-36
+State revision: build-37
 Status: Implementing
-Current gate: The builder's release of walking as version 0.6.0, after this session's acceptance at `e46ef4d`; then its plan for running, goal 9.
-Next action: Human: none. Agent: when the receipt exists, check the public site and tell the human; then read the builder's plan for running. A watch and a timed check run.
+Current gate: The human's word in the builder's session for the merge and the release of walking as 0.6.0, after its permission check refused the merge; beside it, the builder's plan for running.
+Next action: Human: allow the merge and the release in the builder's session, or merge pull request 12 themselves. Agent: read the builder's plan for running; check the public site once the receipt exists.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
-Snapshot observation: 2026-12-01, agent session (Claude). Working tree clean. Local `main` and a second worktree are stale and untouched.
+Snapshot observation: 2026-12-01, agent session (Claude). Local `main` and a second worktree are stale and untouched.
 
 ## Goal and scope
 
@@ -31,7 +31,7 @@ Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-04
 - Direction, the human: the gaps stay listed and published; the standard list's names stay. On 2026-12-02 the human left the order to this session: the rest of movement, then walking and running, then breathing, heart and metabolism, then the agents' handbook.
 - Sessions: one long session each, through compaction, is a goal of the framework that the human wants observed. The test "a fresh session takes over from the records" is pending until the human asks for it. The human must not have to watch the builder (2026-12-04): no message into its running turn; a timed check as a net.
 - The framework changes during the test only for a blocking rule; one revision pass at the end.
-- Direct execution, and few messages to the human.
+- Few messages to the human.
 - No standing agreement is recorded for this repository. This branch and its draft pull request are published; merge and version tags need the human's word.
 
 ## Acceptance criteria and plan
@@ -41,7 +41,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 5: released as 0.1.0 to 0.5.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-04. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
-  - Goal 6, walking: accepted at `e46ef4d` after this session's checks; a drawn floor had shown a fault in the hip's angle, and the guide's trial one in the app. Words to merge and to release as 0.6.0 given on 2026-12-04.
+  - Goal 6, walking: accepted at `e46ef4d` after this session's checks; a drawn floor had shown a fault in the hip's angle, and the guide's trial one in the app. Closed out at `7251498`; words to merge and to release as 0.6.0 given on 2026-12-04.
   - Goal 9, running: next, by this session's order. The human allowed its data set on 2026-12-04 (Fukuchi and others 2017, CC BY 4.0); two texts on its muscles are read. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
