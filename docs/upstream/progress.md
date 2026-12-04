@@ -1,15 +1,14 @@
-I have approved the builder's plan for walking and running, and the building has begun. No decision is asked of you; three of my decisions as owner are below, so that you can object.
+Walking plays in the preview, and one decision is asked of you: whether the builder may download an open data set for running. The work goes on meanwhile.
 
-What you will get first: in the Move mode a movement "Walking" with play and pause, a slider over the stride for stepping through it by hand, the speed of life, half and a quarter, and the working muscles marked on both legs as the stride goes. The body walks on the spot. The view never moves by itself; two buttons turn it to the side and to the front.
+Walking. In the Move mode there is now "Walking" with play and pause, a slider over the stride, three speeds, and the working muscles marked on both legs; under it the app says what each muscle does, whether it pulls, holds or brakes, and where that is written. I tried it at your pane's width: the view never moved while it played, and it drew 21 poses a second.
 
-What I decided:
+One fault is known and is being repaired: at the landing the front foot hangs about 10 cm above the floor. The drawn floor that I had wished for showed it. The cause is how the source counts the angle of the hip. Your preview at http://localhost:5199 shows the state with this fault; no look is asked of you before the repair.
 
-- Sources. The angles and the muscles come from two texts that are free to read but not under an open licence: a chapter by Jacquelin Perry of 1992 and a university course page of 2001. Only numbers and facts are taken, each row naming its source; nothing of their wording or pictures is copied. No data is downloaded.
-- What the model will not show, and the app will say so: the pelvis stays still, so the body does not rise and fall; the arms do not swing until a source for their angles is read. I asked for a drawn floor on which the lower foot stands, as a wish that the builder may decline if it is not small.
-- Running is decided after my look at walking. The builder found no readable source for its angles yet. If it needs a data set downloaded, that is your decision, and I ask you then with its licence and size.
+The decision. Running needs the angles of hip, knee and ankle through a running stride, and the builder found no text that gives them. An open data set has them: Fukuchi, Fukuchi and Duarte, 2017, at Figshare. I read its page myself: licence CC BY 4.0, the same as the model's main source; the whole set is 771 MB. It would be kept outside the repository; only angles worked out from it would go in, with the credit.
 
-One number to know: today the model can set four poses a second for both legs. The plan rebuilds that step and aims at twelve or more; what is reached is measured at every handover.
+- Allow the download. Recommended: it costs no money, and the licence is one the project already uses.
+- Refuse it. Running is then not built in this goal, and the roadmap and the README say why.
 
-Next: the builder hands over walking seen from the side. I try it at your pane's width and hold its rows against my own list; then I show it to you.
+What an allowance does not settle: running also needs a text that says which muscle works when, and none has been read yet. The builder is looking. If none is found, I come back to you with what running could then show.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-32, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-33, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

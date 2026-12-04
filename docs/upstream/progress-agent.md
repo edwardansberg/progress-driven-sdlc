@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-32
+State revision: build-33
 Status: Implementing
-Current gate: The builder's handover of the first slice of goal 6, walking seen from the side; then this session's look.
-Next action: Human: none. Agent: at the handover of slice 1, try it at 380 px and hold its rows against the own sample; then decide on running. A watch and a timed check run meanwhile.
+Current gate: The builder's handover of slice 2 of goal 6 with the hip put right; the human's word on a data set for running.
+Next action: Human: allow or refuse the download of the running data set (CC BY 4.0, 771 MB, kept outside the repository). Agent: at the handover of slice 2, try it at 380 px. A watch and a timed check run meanwhile.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -41,10 +41,9 @@ Human-facing scope: when the project reaches its final release, the human gets a
 
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
-  - Goals 1 and 2: released as 0.1.0 and 0.2.0, receipts `live-2026-12-01` and `live-2026-12-01.2`. Goal 2 was accepted too early.
-  - Goals 3 and 4: accepted at `ce4f33a` and `6fcf353`; released as 0.3.0 and 0.4.0, receipts `live-2026-12-02` and `live-2026-12-03`.
+  - Goals 1 to 4: released as 0.1.0 to 0.4.0, receipts `live-2026-12-01`, `live-2026-12-01.2`, `live-2026-12-02`, `live-2026-12-03`. Goal 2 was accepted too early.
   - Goal 5, movement, second part: accepted at `767b945`; released as 0.5.0, receipt `live-2026-12-04`. "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
-  - Goal 6, walking and running: plan approved at `d168d2a` on 2026-12-04: walking from two cited texts, no download, the pelvis still; running decided after the look at walking. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 6, walking and running: plan approved at `d168d2a`. Slice 1, walking from the side, passed this session's look at `21aa416` but for the hip's angle, which the drawn floor showed. Running needs a data set for its angles and a text for its muscles. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -54,7 +53,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-04; details are in the field notes.
 
-- Version 0.5.0 on the public site at 380 px, 2026-12-04: "About" names it; a slider leaves the view alone; "Show" goes to the joint. Not tried: dragging, a wide window, a phone.
+- Slice 1 of goal 6 at `21aa416`: 255 tests pass; at 380 px the view stays while a stride plays, at 21 drawn poses a second. Not tried: a wide window, the skin, a phone.
 - The model still lacks 1,407 of 2,975 structures of the standard list, by the builder's audit.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
 - Acceptance against the builder's own list failed once, and an outside reference in part; the owner's sample and the human's looks found both, and a third that the owner's wide window hid.
