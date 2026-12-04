@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-35
+State revision: build-36
 Status: Implementing
-Current gate: The builder's handover after slice 4, the guide's trial; then walking is accepted and released alone.
-Next action: Human: none; a look at walking if they like. Agent: at the handover after slice 4, accept walking, then the words to merge and to release as 0.6.0, and pass on the human's allowance of the running data set. A watch and a timed check run.
+Current gate: The builder's release of walking as version 0.6.0, after this session's acceptance at `e46ef4d`; then its plan for running, goal 9.
+Next action: Human: none. Agent: when the receipt exists, check the public site and tell the human; then read the builder's plan for running. A watch and a timed check run.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -41,7 +41,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 5: released as 0.1.0 to 0.5.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-04. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
-  - Goal 6, walking and running: plan approved at `d168d2a`. Walking passed this session's looks at `21aa416` and `2efd9ea`; a drawn floor showed a fault in the hip's angle, now put right. Walking is released alone as 0.6.0; running becomes a goal of its own: the human allowed its data set on 2026-12-04 (Fukuchi and others 2017, CC BY 4.0); a text for its muscles is still missing. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 6, walking: accepted at `e46ef4d` after this session's checks; a drawn floor had shown a fault in the hip's angle, and the guide's trial one in the app. Words to merge and to release as 0.6.0 given on 2026-12-04.
+  - Goal 9, running: next, by this session's order. The human allowed its data set on 2026-12-04 (Fukuchi and others 2017, CC BY 4.0); two texts on its muscles are read. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
@@ -51,7 +52,7 @@ Agent execution: the tester's notes are the [field notes](/docs/upstream/workstr
 
 Observed up to 2026-12-04; details are in the field notes.
 
-- Walking at `2efd9ea`: 255 tests pass; at 380 px both feet meet the floor at the landing, and the view stays while a stride plays at 22 drawn poses a second. Not tried: a wide window, the skin, a phone.
+- Walking at `b0d1b11`: 255 tests pass; tried at 380 px and at 1,280 px; the view stays while a stride plays. Drawn poses a second: 22 at `2efd9ea`, not measured later. Not tried: the skin, a phone.
 - The model still lacks about 1,400 of 2,975 structures of the standard list, by the builder's audit.
 - The framework has no word for a delegate of the human, and its two sentences on relayed agreements conflict. Both cost the human messages.
 - Acceptance against the builder's own list failed once, and an outside reference in part; the owner's sample, the human's looks and a drawn floor found what those hid.
