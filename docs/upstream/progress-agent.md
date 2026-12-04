@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-34
+State revision: build-35
 Status: Implementing
-Current gate: The builder's handover after slice 4, the guide's trial; then walking is accepted and released alone. Open with the human: the data set for running.
-Next action: Human: allow or refuse the download of the running data set (CC BY 4.0, 771 MB); a look at walking if they like. Agent: at the handover after slice 4, accept walking, then the words to merge and to release as 0.6.0. A watch and a timed check run.
+Current gate: The builder's handover after slice 4, the guide's trial; then walking is accepted and released alone.
+Next action: Human: none; a look at walking if they like. Agent: at the handover after slice 4, accept walking, then the words to merge and to release as 0.6.0, and pass on the human's allowance of the running data set. A watch and a timed check run.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -41,7 +41,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 5: released as 0.1.0 to 0.5.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-04. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
-  - Goal 6, walking and running: plan approved at `d168d2a`. Walking passed this session's looks at `21aa416` and `2efd9ea`; a drawn floor showed a fault in the hip's angle, now put right. Walking is released alone as 0.6.0; running becomes a goal of its own, begun when it has a data set for its angles and a text for its muscles. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 6, walking and running: plan approved at `d168d2a`. Walking passed this session's looks at `21aa416` and `2efd9ea`; a drawn floor showed a fault in the hip's angle, now put right. Walking is released alone as 0.6.0; running becomes a goal of its own: the human allowed its data set on 2026-12-04 (Fukuchi and others 2017, CC BY 4.0); a text for its muscles is still missing. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 

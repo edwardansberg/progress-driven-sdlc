@@ -571,3 +571,9 @@ Findings:
 - The owner's decision: walking is accepted and released alone as 0.6.0 after the guide's trial; running becomes a goal of its own, begun when it has angles and a text for its muscles. Told to the builder as an intention to prepare and to object to, and to the human as a decision. The acceptance waits for the handover after the trial; the human may look meanwhile and is not waited for.
 - The builder was pointed to its own browser pane for hosts that refuse a fetcher, with the limit that a check for robots is never passed.
 - For the report: a goal with two parts of which one is blocked by a decision and a missing source has no clean move in the framework. The owner cut the goal; the documents that record a cut (roadmap, criteria, the workstream's scope) had to be named one by one in a message. A line in the close page on cutting a goal would save that.
+
+## The human allows the data set, 2026-12-04
+
+- The human answered with the button "Allow the download". The question had named licence and size, read by this session from the data set's own page; what the allowance covers is written into the decisions in the words in which it was put.
+- Not passed to the builder at once: its sub-agent's trial of the guide runs, and the allowance is needed only after walking is released. It rides with the next message.
+- The builder's turn had ended while its sub-agent still ran, and the app's note about that turn end did reach this session this time. The note read like a result ("finished a turn") while the work was in the middle; the builder's first sentence said so plainly, which is what made the note safe to read.
