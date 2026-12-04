@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-40
+State revision: build-41
 Status: Implementing
-Current gate: The builder tries again what its permission check refused, the merge and release of walking as 0.6.0 and the download of running's data, on the human's word passed on by this session.
-Next action: Human: none, unless the check refuses again. Agent: check the public site once the receipt exists; try running from the side at its handover.
+Current gate: The human's choice of who carries out the two steps that the builder's permission check refused twice, once on a passed-on word: the merge and release of walking as 0.6.0, and the download of running's data.
+Next action: Human: choose: this session carries the refused steps out, or their own word in the builder's session. Agent: check the public site once the receipt exists; try running from the side at its handover.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -19,7 +19,7 @@ Included:
 - The owner's part in the project: product decisions, trying each result, acceptance, the word to merge and to release.
 - The tester's field notes in this workspace, and a report for the human when the project is final.
 
-Excluded: building the product in this repository; a wholesale revision of the framework before the project is final; merge and version tags here without the human's word.
+Excluded: building the product in this repository; a wholesale revision of the framework before the project is final.
 
 ## Decisions and authorization
 
@@ -31,7 +31,7 @@ Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-04
 - Direction, the human: the gaps stay listed and published; the standard list's names stay. On 2026-12-02 the human left the order to this session: the rest of movement, then walking and running, then breathing, heart and metabolism, then the agents' handbook.
 - Sessions: one long session each, through compaction, is a goal of the framework that the human wants observed. The test "a fresh session takes over from the records" is pending until the human asks for it. The human must not have to watch the builder (2026-12-04): no message into its running turn; a timed check as a net.
 - The framework changes during the test only for a blocking rule; one revision pass at the end.
-- Few messages to the human, who stays out of the builder's session: this session passes their word on (2026-12-04).
+- Few messages to the human, who stays out of the builder's session (2026-12-04).
 - No standing agreement is recorded for this repository. This branch and its draft pull request are published; merge and version tags need the human's word.
 
 ## Acceptance criteria and plan
