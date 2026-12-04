@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-38
+State revision: build-39
 Status: Implementing
-Current gate: The human's word in the builder's session for the merge and the release of walking as 0.6.0, after its permission check refused the merge; beside it, the builder's handover of running seen from the side.
-Next action: Human: allow the merge and the release in the builder's session, or merge pull request 12 themselves. Agent: try running from the side at 380 px when it is handed over; check the public site once the receipt exists.
+Current gate: The human's word in the builder's session for two things that its permission check refused: the merge and the release of walking as 0.6.0, and the download of the data for running.
+Next action: Human: in the builder's session, allow the merge and the release, and the download of the 40 files (4.6 MB). Agent: try running from the side at 380 px when it is handed over; check the public site once the receipt exists.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -41,8 +41,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [x] Start: the project's first session, with the kickoff relayed by this session.
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 5: released as 0.1.0 to 0.5.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-04. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
-  - Goal 6, walking: accepted at `e46ef4d`; a drawn floor had shown a fault in the hip's angle, and the guide's trial one in the app. Closed out at `7251498`; words to merge and to release as 0.6.0 given on 2026-12-04.
-  - Goal 9, running: plan approved at `f404607`: angles from 4.6 MB of the data set that the human allowed on 2026-12-04, muscles from Novacheck 1998, the hip's count found by the floor. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle, the guide's trial one in the app. Closed out at `7251498`; words to merge and to release as 0.6.0 given on 2026-12-04.
+  - Goal 9, running: plan approved at `f404607`: angles from 4.6 MB of the data set that the human allowed on 2026-12-04, muscles from Novacheck 1998. Slice 1, the float, is at `f7a9ba7`; the others wait for the data. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
