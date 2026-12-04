@@ -7,6 +7,6 @@ What you can do, one of the two:
 - Open the builder's session and tell it in your own words that it may merge pull request 12 and release version 0.6.0. It expects the same check at the start of the release and at the upload of the receipt, so name the release as well. Recommended: the builder then does the rest and writes the receipt.
 - Or merge pull request 12 yourself on GitHub: mark it ready, then a merge commit, as the earlier ones were merged. The release would still need your word in the builder's session.
 
-What goes on meanwhile: the builder brings its plan for running into the repository, on a branch of its own, and I read it. It has found that the data set offers its files one by one; the plan needs about 4.6 MB of the 771. Nothing is downloaded before I approve the plan.
+What goes on meanwhile: I have approved the builder's plan for running, and it has begun. The data set offers its files one by one, and the plan takes about 4.6 MB of the 771, kept in a folder that Git ignores. The body will leave the ground twice in a stride. What the plan leaves out, and the app will say: the pelvis is still, the trunk does not lean, the arms hang. The first thing I get to see is running from the side.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-37, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-38, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
