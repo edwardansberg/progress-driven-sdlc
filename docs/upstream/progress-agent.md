@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-43
+State revision: build-44
 Status: Implementing
-Current gate: The human sends, in the builder's session, the prompt that this session wrote on their request: their own word for the merge and release of walking as 0.6.0, the download of running's data and the rest of the roadmap.
-Next action: Human: send the prompt, `builder-prompt-2026-12-08.md` in the workspace, in the builder's session. Agent: check the public site once the receipt exists; try running from the side at its handover.
+Current gate: The builder's release of walking as 0.6.0 and its handover of running seen from the side, after the human's own word in its session on 2026-12-08.
+Next action: Human: none. Agent: check the public site once the receipt exists; try running from the side at its handover.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -31,7 +31,7 @@ Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-08
 - Direction, the human: the gaps stay listed and published; the standard list's names stay. On 2026-12-02 the human left the order to this session: the rest of movement, then walking and running, then breathing, heart and metabolism, then the agents' handbook.
 - Sessions: one long session each, through compaction, is a goal of the framework that the human wants observed. The test "a fresh session takes over from the records" is pending until the human asks for it. The human must not have to watch the builder (2026-12-04): no message into its running turn; a timed check as a net.
 - The framework changes during the test only for a blocking rule; one revision pass at the end.
-- Few messages to the human, who stays out of the builder's session (2026-12-04).
+- Few messages to the human, who stays out of the builder's session. On 2026-12-08 they sent it this session's prompt (`builder-prompt-2026-12-08.md`) as their own word, for the refused steps and the rest of the roadmap.
 - No standing agreement is recorded for this repository. This branch and its draft pull request are published; merge and version tags need the human's word.
 
 ## Acceptance criteria and plan

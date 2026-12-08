@@ -648,3 +648,9 @@ Findings:
 - The prompt names the two refused steps, the rest of the roadmap, the owner session's standing, what the human keeps, and what the builder does if its check refuses again. It says inside that the owner session drafted it and that the human sends it as their word. One sentence widens a channel: a later download stays the human's decision but is given in the owner session and passed on. The briefing names that sentence as new and as the human's to strike.
 - The short answer worked where the long briefing had not: one sentence on what happened, one on what does not work, one on what is wanted. The human chose a way that the briefing had named second, and made it better than the owner had put it.
 - For the report, framework use and not set-up: when a host's control wants the human's own word in the acting session, the cheapest form is a text that an agent prepares and the human sends. In the set-up that the human calls normal, an owner who relays between two agents, this is the ordinary channel. The authority page could name it, with two conditions: the text says who drafted it, and anything in it that widens a permission is pointed out to the human before they send it.
+
+## The prompt sent, 2026-12-08
+
+- Eleven minutes after the prompt was handed over the human answered "I sent it"; the builder's session was working at 22:03. The owner sent the builder nothing and set a wait for the receipt, a handover or a refusal, with a timed check behind it.
+- A turn that the human starts in the builder's session ends without a note to this session, by what was seen on 2026-12-04. So the wait on the repository is the only signal here, and the timed check is the net.
+- Not yet known: whether the human sent the text unchanged, and whether the builder's check now lets the merge and the download pass.
