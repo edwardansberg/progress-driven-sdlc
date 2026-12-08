@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-41
+State revision: build-43
 Status: Implementing
-Current gate: The human's choice of who carries out the two steps that the builder's permission check refused twice, once on a passed-on word: the merge and release of walking as 0.6.0, and the download of running's data.
-Next action: Human: choose: this session carries the refused steps out, or their own word in the builder's session. Agent: check the public site once the receipt exists; try running from the side at its handover.
+Current gate: The human sends, in the builder's session, the prompt that this session wrote on their request: their own word for the merge and release of walking as 0.6.0, the download of running's data and the rest of the roadmap.
+Next action: Human: send the prompt, `builder-prompt-2026-12-08.md` in the workspace, in the builder's session. Agent: check the public site once the receipt exists; try running from the side at its handover.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -23,7 +23,7 @@ Excluded: building the product in this repository; a wholesale revision of the f
 
 ## Decisions and authorization
 
-Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-04. Their words: [decisions](/docs/upstream/workstreams/active/chore-field-test-0-9/decisions.md).
+Human reference: repository owner, chat instructions of 2026-11-30 to 2026-12-08. Their words: [decisions](/docs/upstream/workstreams/active/chore-field-test-0-9/decisions.md).
 
 - The field test replaces the second sandbox run. This session controls it and is the tester.
 - This session is the owner of the project, appointed by the human; the building session builds. The human keeps: spending, irrecoverable deletion, downloads beyond the named ones, anything outside that repository, a change of purpose or licence, and the word for version 1.0.

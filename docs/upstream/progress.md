@@ -1,17 +1,15 @@
-The builder's permission check refused both steps again: a passed-on word does not count for it, however exactly I quote you. Nothing is merged, released or downloaded. One choice is needed from you.
+The prompt is written: [the prompt for the builder](/docs/upstream/workstreams/active/chore-field-test-0-9/builder-prompt-2026-12-08.md). Paste it into the builder's session as it is, or change it first. Once you have sent it, it is your word, and I go on controlling the builder as before.
 
-What happened: the builder tried the merge once and the download once, got the same refusal both times, stopped, and tried no other route. The refusal comes from the app's automatic check. Its reason reads "Destructive or Unwanted Actions", and its text ends by leaving the decision to you.
+What it does:
 
-The ways that are left:
+- It gives the two refused steps from you directly: the merge and release of walking as 0.6.0, and the download of the 40 files, about 4.6 MB.
+- It sets the builder on all the rest of the roadmap, in my order: running, then the body's processes (breathing, heart, metabolism), then the agent handbook.
+- It says once more that my approval of a plan, my acceptance and my word to merge and to release count as yours, for every release before version 1.0.
 
-- I carry the refused steps out here, on your word to me. Recommended, because it keeps you away from the builder. It covers this and no more: I mark pull request 12 ready and merge it. I fetch the 40 files of the data set you allowed into the builder's ignored folder and check each against Figshare's checksum: `RBDS001processed.txt` and 38 more of that kind, and `RBDSinfo.txt`, from Figshare's download server, about 4.6 MB in all. And if the builder is refused at the release too, I start the release of 0.6.0 and upload its receipt. The builder does everything else. This changes what I told you before, that I do neither step in its place; I held to that as long as you had not said otherwise. My own session's check may refuse as well; then I stop and tell you.
-- Or you write one sentence in the builder's session: that it may merge pull request 12, release 0.6.0 and download the 40 files. That will probably do; I cannot promise it.
-- Or you merge by hand on pull request 12's page: "Ready for review", then "Create a merge commit". That covers the merge alone; the release and the download would still need one of the first two ways.
+What it keeps for you, unchanged: spending money, deleting what cannot be restored, anything outside the repository and its site, a change of purpose or licence, and the word for version 1.0.
 
-For the first way I need your word in your own sentence: the framework gives no button for a merge or a release.
+One sentence in it is new, and you may strike it: the last of point 4. A later download stays your decision, but you would give it here and I pass it on. Without that sentence, each new download brings you back to the builder's session.
 
-The refusal also names a permission rule in the builder's settings. I do not recommend it and I do not touch those settings: it would loosen the check for good, for the need of one afternoon.
+What I cannot promise: the builder's permission check judges every step by itself. After your own message it will most likely pass. If it refuses a later step all the same, I tell you in one line.
 
-What the builder did meanwhile: it tried the float in a wide window, with the same result as in the narrow one, and wrote down the 40 files with their sizes and checksums. No code changed.
-
-Source: [work record](/docs/upstream/progress-agent.md), build-41, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-43, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
