@@ -654,3 +654,12 @@ Findings:
 - Eleven minutes after the prompt was handed over the human answered "I sent it"; the builder's session was working at 22:03. The owner sent the builder nothing and set a wait for the receipt, a handover or a refusal, with a timed check behind it.
 - A turn that the human starts in the builder's session ends without a note to this session, by what was seen on 2026-12-04. So the wait on the repository is the only signal here, and the timed check is the net.
 - Not yet known: whether the human sent the text unchanged, and whether the builder's check now lets the merge and the download pass.
+
+## Version 0.6.0 released, 2026-12-08
+
+- On the human's own message the builder's check let pass what it had refused twice: the merge of pull request 12 one minute after the message, the 40 files a minute later, the receipt `live-2026-12-08` about forty minutes after. Same builder, same repository, same commands; what differed was who had typed the word in that session. Four days of standstill came from a channel and not from a decision.
+- The builder recorded the human's message in `docs/context.md` word for word (`5747672`); the text is the prompt unchanged, the sentence on later downloads included.
+- The receipt names the released commit and the accepted one, the checks before and after, what was not checked after the release, what did not come out as planned (the four days, and why), and what is poor or unproven in walking, as the owner had asked. One job of the host was cancelled twice in the host's queue; the builder waited for the third start to pass.
+- The owner's check on the public site at 380 by 719: "About" says 0.6.0; walking at the landing stands on the floor, the landing foot 28 mm above it, as the app's own list says; "Play" and "Pause" by real clicks; the stride moved and the view stayed exactly; no overflow; no error in the console. The drawn rate was not measured again: the browser pane was hidden and the page drew 2 frames a second; a pose takes 42 ms to work out.
+- The background wait fired at the receipt. No note came from the builder's turn, as expected for a turn the human started; the builder was still working, on the documents after the release.
+- For the report: a receipt that says what waited and why is the place where a standstill becomes visible to someone who reads only the release. The release page asks for "what did not come out as planned"; that line carried it.
