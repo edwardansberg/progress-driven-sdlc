@@ -1,6 +1,6 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-45
+State revision: build-47
 Status: Implementing
 Current gate: The builder's handover of running seen from the side.
 Next action: Human: none. Agent: try running from the side at 380 px at its handover; then accept, and the words to merge and to release.
@@ -42,7 +42,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 6: released as 0.1.0 to 0.6.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-08. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle, the guide's trial one in the app. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
-  - Goal 9, running: plan approved at `f404607`: angles from 4.6 MB of the data set that the human allowed on 2026-12-04, muscles from Novacheck 1998. Slice 1, the float: `f7a9ba7`; the 40 files were fetched on 2026-12-08. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 9, running: plan approved at `f404607`; the data fetched on 2026-12-08. Decided at `6951280`, 2026-12-09: the hip's count 14, set by the builder; a measured key may pass a joint's limit where it says so; the toes bend. Own yardstick: `acceptance-sample-gait.md`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
