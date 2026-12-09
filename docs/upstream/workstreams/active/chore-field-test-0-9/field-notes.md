@@ -663,3 +663,9 @@ Findings:
 - The owner's check on the public site at 380 by 719: "About" says 0.6.0; walking at the landing stands on the floor, the landing foot 28 mm above it, as the app's own list says; "Play" and "Pause" by real clicks; the stride moved and the view stayed exactly; no overflow; no error in the console. The drawn rate was not measured again: the browser pane was hidden and the page drew 2 frames a second; a pose takes 42 ms to work out.
 - The background wait fired at the receipt. No note came from the builder's turn, as expected for a turn the human started; the builder was still working, on the documents after the release.
 - For the report: a receipt that says what waited and why is the place where a standstill becomes visible to someone who reads only the release. The release page asks for "what did not come out as planned"; that line carried it.
+
+## The seventh usage stop, 2026-12-09
+
+- The builder's turn was cut by the usage limit late on 2026-12-08; the app's note of it reached this session together with the timed check, which the same limit cut. On the human's "Try again" at 09:15 this session inspected first: slice 0 of running is done at `75a894e`, the builder's record stands at its build-3, and pull request 14, the documents after the release, two files, checks passed, waits for the owner's word. The builder was already working again, so nothing was sent to it; the word on pull request 14 waits for the end of its turn.
+- "Try again" was read as before: resume what the stop cut, and no word to restart the builder. None was needed.
+- For the report: the app called the builder "failed"; the builder's own record, written before the stop, said where the work stood. A record kept current before a stop is what makes a stop cheap.
