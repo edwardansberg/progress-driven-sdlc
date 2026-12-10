@@ -698,3 +698,11 @@ Findings:
 - It put four of its own choices to the owner afterwards, each with a recommendation, and said that slice 3 does not wait for them. All four were agreed, one with conditions.
 - Test setup: the review copy in the temporary folder had lost 47 tracked files, by all signs to a cleanup of old files. Its own Git restored them. A clean copy for the owner's check belongs in a place that nothing sweeps.
 - For the report, framework use: the build playbook could say that a thing that moves is checked by watching it move, and that a sceptic of the text is no such check. "Say what you verified and what you did not" worked on both sides: the builder's list of what it had not tried told the owner where to look.
+
+## The ninth usage stop and the app's trust question, 2026-12-10
+
+- The usage limit cut the builder at 00:01, eleven minutes into slice 3, after one saved part: the paper read again, `7830885`. The owner's timed check of 00:53 was cut too. Both sessions stood for nine hours, until the human's "Try again" at 09:10. The background wait had ended by itself with exit code 4 and no output; the cause is not known.
+- The owner's restart message was not delivered. The app's answer: "Workspace requires trust approval before starting a session." The day before, the same kind of message had started the builder at once. What changed in between is not known to the owner.
+- The owner tried no other way to reach the session and answers no such question for the human. The human was asked for that one step, first thing in the briefing, and to say when it is done.
+- For the report, test setup: in 24 hours the builder worked 46 minutes in two turns, and the usage limit ended both. The allowance sets the pace, not the framework. Each stop needs the human's hand, and this one a second hand for a host control. The human's wish to stay out of the builder's session cannot hold against a control that sits in that session.
+- For the report, framework use: the builder's record at build-8 listed what is done and what is open, so a restart needs the record alone. The checkpoint playbook's word on a host control that refuses a step fits here too: name the one step, say what was not tried, and wait.
