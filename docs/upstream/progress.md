@@ -1,9 +1,11 @@
-The builder works again on the rest of running. No step is asked of you.
+One answer is asked of you: may the project's repository hold more numbers worked out from the running data set than joint angles? I recommend yes.
 
-- What happened: after your step the builder's session was already at work when I looked, at 09:13. I sent nothing into its turn. Whether your step started it or the app delivered my held message, I cannot tell.
-- Where running stands: seen from the side it passed my look at `f447496`. Open are the other muscles, the parts of the stride, the credits and a new framing of "From the side" in a wide window.
-- Not proven: the body's height while running does not fit the runners' measured force, and the cause is not established. The app says so.
+- Why I ask: when you allowed the download on 2026-12-04, what I had put to you was that only angles worked out from the data go into the repository, with the credit. The builder also put in the runners' mean force on the ground, the body's rise reckoned from it, the spread between the runners, the moment at which the foot leaves the ground (the mean, the spread, the earliest and the latest runner) and counts of the runners. The builder named this itself at the handover. I had not seen it, and it has been on the public branch since 2026-12-08.
+- What speaks for yes: none of the data set's own files is in the repository; everything is worked out from them and credited; the licence, CC BY 4.0, allows it; the moments with no foot on the ground and the app's words on what does not fit rest on these numbers.
+- If you say no: the builder takes out what the app can do without, and I come back to you with what running loses.
+- Running itself I have accepted, at `13d81ad`: one stride at 3.5 metres a second, nine groups of muscles each with its source, the data set's credit in the app. On my clean copy 314 tests pass. At phone width Play, Pause, the speeds and the two view buttons work by real clicks, and the view never moves by itself. Walking is as released, but for one sentence and for how two buttons frame the body in some wide windows.
+- Not proven: the body's height while running does not fit the runners' measured force, and the cause is not established. The calf is not marked in the push, because the one paper that was read ends its activity in the middle of stance. The app says both. I could not measure the drawn speed this time, because my browser pane was hidden. Nobody trained in anatomy has read the rows, and nobody has tried a phone.
 
-Next: the builder finishes running and hands it to me for acceptance; then come my word to merge and the release as version 0.7.0.
+Next: the builder closes the goal now. After your answer I give the word to merge and to release it as version 0.7.0, and I check the public site.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-50, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-51, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
