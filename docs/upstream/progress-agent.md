@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-49
+State revision: build-50
 Status: Implementing
-Current gate: The human's answer to the app's trust question for the project's folder; then running's handover.
-Next action: Human: answer the app's trust question for the project's folder. Agent: then restart the builder; check running at its handover; accept; the words to merge and to release.
+Current gate: The builder's handover of running after slice 3.
+Next action: Human: none. Agent: the owner's check of running at its handover; then accept, and the words to merge and to release.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
