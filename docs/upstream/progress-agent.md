@@ -1,6 +1,6 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-51
+State revision: build-52
 Status: Implementing
 Current gate: The human's word on the running data in the repository; then the merge and release of 0.7.0.
 Next action: Human: say whether the repository may hold more worked-out numbers of the data set than angles. Agent: then the word to merge and release; check the public site.
@@ -42,7 +42,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 6: released as 0.1.0 to 0.6.0; the receipts are the `live-*` tags of 2026-12-01 to 2026-12-08. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
-  - Goal 9, running: plan approved at `f404607`. Decided at `6951280`: the hip's count 14, set by the builder; a measured key may pass a limit where it says so; the toes bend. Accepted at `13d81ad`, but for the data's letter, the human's. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 9, running: plan approved at `f404607`. Accepted at `13d81ad`, but for the data's letter, the human's. Own yardstick: `acceptance-sample-gait.md`.
+  - Goal 7, the body's processes: plan approved at `0f3f708`, 2026-12-15, up to the result of its trial, slice 0.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
