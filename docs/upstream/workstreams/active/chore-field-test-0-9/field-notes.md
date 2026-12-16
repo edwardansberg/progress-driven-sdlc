@@ -811,3 +811,9 @@ Findings:
 - Asked next: the close without merge or release (the branch stands on running's, which waits for the human), version 0.8.0, then the plan of goal 8, the agent handbook.
 - For the report, framework use: a goal accepted with thirteen criteria, of which two fail as worded and are accepted as named exceptions. The statuses know Passed, Failed, Skipped and Pending; they have no word for "Failed and accepted". The evidence playbook could name it, with who accepted it and when, so that a later reader does not take it for an open failure or for a pass.
 - For the report, framework use: two accepted goals now wait unmerged behind one unanswered question, the second standing on the first's branch. The framework says nothing of work that stands on unmerged work. It held here because the builder kept both pull requests as drafts and named the dependence in each record.
+
+## The fifteenth usage stop: the builder's model to 2026-12-22
+
+- The builder's turn of 16:10, the close of goal 7, ended with an error: the weekly limit of its model, to 2026-12-22 01:00, six days. At 18:24 its working copy held the close half done and not committed: the record, the briefing, the roadmap, the debt register, the release runbook and the workstream's move to the archive. HEAD is still `1a9caca`; nothing was lost, main and the `live-*` tags unchanged.
+- The human switched the owner session to another model. The builder's model is a setting of the builder's session, which the owner does not change without the human's word; the human was asked: switch the builder to the same model, or wait until 2026-12-22.
+- For the report, test setup: the limit is per model and per week, and both sessions ran on one model. Two sessions on two models, or one switch prepared in advance, would have kept the work going; the framework cannot know a tool's limits, but the working agreement could name what happens when the agent's tool stops for days.
