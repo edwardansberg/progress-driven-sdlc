@@ -1,4 +1,4 @@
-One question is asked of you: walking moves only the legs too, and shows only leg muscles. Shall the new goal fill the same gap in walking as in running?
+No step is asked of you now.
 
 Your answers are taken, and both are yes: the running data's other numbers stay in the repository, and the rib angles of Wilson and others, 2001, may enter the app, with the paper named.
 
@@ -13,6 +13,6 @@ What happens next, in this order, once the builder ends its current turn:
 - Running is merged and released as version 0.7.0, and then the body's processes as 0.8.0. I check the public site after each.
 - The agent handbook, now in its last trials, is looked at and accepted or sent back.
 - The deep breath's rib angles come from the 2001 paper instead of the builder's own.
-- The new goal for running's arms, core and back is planned.
+- The new goal is planned: the arms, the core and the back, in running and in walking, as you answered.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-61, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-62, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
