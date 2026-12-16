@@ -8,7 +8,9 @@ One question is asked of you: may the builder search the web and read pages, sav
 
 Also, for you to know:
 
-- The agent handbook is accepted. An AI agent new to the repository added walking backwards using only the documents, with no gap found. It is being released as version 0.9.0; I check the public site after.
+- The agent handbook is released as version 0.9.0, and I checked the public site: the help names walking, running and the four processes.
+- The plan for the arms, the core and the back is approved in the part that needs no new text: the deep breath's rib angles from the 2001 paper, and the groundwork, which makes the play faster and lets a movement mark arm and trunk muscles. The arms and the trunk themselves wait for the sources, and so for your answer.
+- I wrote down what a person watching a walker and a runner expects to see, before anything was built; at the end it is set beside what was built.
 - Running (0.7.0) and the body's processes (0.8.0) are live at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-65, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-66, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
