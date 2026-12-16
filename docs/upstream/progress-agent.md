@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-60
+State revision: build-61
 Status: Implementing
-Current gate: The human's word on the running data in the repository; then the merge and release of 0.7.0.
-Next action: Human: two answers: the running data's numbers; rib angles from a paper. Agent: goal 8's build and trials; then the word to merge and release.
+Current gate: Goal 8's handover; then the merge and release of 0.7.0 and 0.8.0.
+Next action: Human: walking's arms too? Agent: at the builder's idle: merge, release, the new gap planned.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -42,7 +42,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 6: released as 0.1.0 to 0.6.0; receipts: the `live-*` tags of 2026-12-01 to 2026-12-08. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
-  - Goal 9, running: accepted at `13d81ad`, but for the data's letter, the human's. Yardstick: `acceptance-sample-gait.md`.
+  - Goal 9, running: accepted at `13d81ad`; the data's numbers and Wilson's rib angles allowed, the human, 2026-12-16: "yes, on both". New gap: arms, core, back.
   - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; closed at `0792fab`, unmerged; play unseen. Goal 8: plan approved at `4eb3625`.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
