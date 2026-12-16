@@ -9,8 +9,9 @@ One question is asked of you: may the builder search the web and read pages, sav
 Also, for you to know:
 
 - The agent handbook is released as version 0.9.0, and I checked the public site: the help names walking, running and the four processes.
-- The plan for the arms, the core and the back is approved in the part that needs no new text: the deep breath's rib angles from the 2001 paper, and the groundwork, which makes the play faster and lets a movement mark arm and trunk muscles. The arms and the trunk themselves wait for the sources, and so for your answer.
+- The first two parts of the arms, the core and the back are built and accepted. The deep breath now turns its ribs by the 2001 paper's measured angles; the breastbone's end misses them by about a centimetre, which cannot be seen and is said in the app. Walking and running play about one and a half times as smoothly as before, ready for arms; they look the same.
+- The arms and the trunk themselves wait for sources, and so for your answer. The builder is stopped until then.
 - I wrote down what a person watching a walker and a runner expects to see, before anything was built; at the end it is set beside what was built.
 - Running (0.7.0) and the body's processes (0.8.0) are live at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-66, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-67, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
