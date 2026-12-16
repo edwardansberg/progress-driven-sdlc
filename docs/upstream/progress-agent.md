@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-58
+State revision: build-59
 Status: Implementing
 Current gate: The human's word on the running data in the repository; then the merge and release of 0.7.0.
-Next action: Human: the builder's model (limit to 2026-12-22); two answers: the running data's numbers; rib angles from a paper. Agent: then restart the builder, merge, release.
+Next action: Human: two answers: the running data's numbers; rib angles from a paper. Agent: goal 7's close, goal 8's plan; then the word to merge and release.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
