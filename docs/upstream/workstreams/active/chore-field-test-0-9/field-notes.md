@@ -792,3 +792,11 @@ Findings:
 - Found by the look: the fed and the fasting state look almost alike, yellow limbs and a yellow liver in both. What the process is about, storing against giving back, stood only in words. Asked: a second mark, takes up or stores against gives out, each row's mark from its text.
 - The heart accepted; "After a meal" accepted but for that repair. Next: the deep breath on Gray alone, with a trial first, then the guide and the goal's handover.
 - For the report, framework use: twice in two days a reader caught sentences the builder had written from memory although its own notes held the texts. "Listed from the source before the rows are written" held for the order and not for the prose. A rule that can be tested: every sentence of a content file carries the place in the notes it rests on, or the words "set by the builder".
+
+## The deep breath's trial stopped with its numbers, 2026-12-16
+
+- At `f60550f` the builder stopped as asked: the trial of the deep breath, in the page's memory, showed that the bones read well and that the chest's 90 muscle parts tear when they follow the ribs; a pose then takes 77 ms. Nothing of it was built. It put three ways to the owner with what each costs and said of one that it could not promise it.
+- One mark failed by 185 points of 3,392, and the builder offered a dome of 26 mm, which passes, beside Gray's 30. The owner kept the text's number: a number is not chosen for a criterion. The band that makes the sheet fold is the builder's own and may be widened; if the mark still fails it stays failed, and the app says what is drawn.
+- Decided: the deep breath without the muscles' layer, in one slice; the muscles' following into the debt register. Of three marks of the meal the stomach becomes "works": a mark for storing fuel on an organ that holds food would be read wrongly.
+- The second mark of the meal (takes up or stores, gives out, works) is built and reviewed; the owner has not looked at it in the page yet.
+- For the report, framework use: this is the second trial of the goal that stopped work before it was built on a false hope, at the cost of half an hour. The plan playbook has no word for a trial; the build playbook could name it: where a criterion may fail on the material, measure first without changing the product, and stop with the numbers.
