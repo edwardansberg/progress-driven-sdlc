@@ -1,17 +1,14 @@
-No step is asked of you now.
+Running and the body's processes are released, and I checked the public site myself. No step is asked of you now.
 
-Your answers are taken, and both are yes: the running data's other numbers stay in the repository, and the rib angles of Wilson and others, 2001, may enter the app, with the paper named.
+- Version 0.7.0, running, and version 0.8.0, the body's processes, are on the public site since this evening: https://edwardansberg.github.io/open-human-body/
+- I checked there: the page loads without errors, the Move mode names walking, running and the four processes, the About dialog shows 0.8.0, running and the deep breath open as built.
+- Still not seen by anyone's eye: how the processes play. My browser drew two pictures a second; at a screen of your own, you would be the first to see them move.
 
-The gap you found in running is real, and it is wider than the muscles:
+The agent handbook:
 
-- Running and walking move only the hips, knees, ankles and toes. The arms do not swing, and the trunk does not turn. So no muscle of the arms, the shoulders, the belly or the back is shown at work.
-- The running data set holds the lower body only, so the arms' and the trunk's movement needs another source, which the builder will look for and put to me.
-- I treat it as a new goal: the builder plans it, I approve the plan, and it is built and tried like the others.
+- Its third trial: an AI agent new to the repository added walking backwards, a new movement, by the documents alone, with no gap found in them. That is what the roadmap asked for.
+- The second agent, adding chewing, met one false sentence: the handbook said that the README's opening names the processes, and it did not. The builder now makes the README name them and adds a test that keeps it so. I decided against a fourth trial.
 
-What happens now; the builder is working on it:
+Next: the handbook is handed over to me and, once accepted, released as 0.9.0. Then the builder plans the new goal you asked for: the arms, the core and the back in running and in walking. Version 1.0 stays your word.
 
-- Running is merged and released as version 0.7.0, and then the body's processes as 0.8.0. I check the public site after each.
-- The agent handbook failed its second trial: another AI agent, given only the repository, met two places where the documents were silent. The builder mends them and runs a third trial with new tasks.
-- Then the new goal is planned: the arms, the core and the back, in running and in walking, with the deep breath's rib angles from the 2001 paper. The plan comes to me.
-
-Source: [work record](/docs/upstream/progress-agent.md), build-63, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-64, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
