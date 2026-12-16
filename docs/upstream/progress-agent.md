@@ -1,6 +1,6 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-55
+State revision: build-56
 Status: Implementing
 Current gate: The human's word on the running data in the repository; then the merge and release of 0.7.0.
 Next action: Human: two answers: the running data's other numbers; rib angles from a paper without an open licence. Agent: then the word to merge and release; check the public site.
@@ -43,7 +43,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 to 6: released as 0.1.0 to 0.6.0; receipts: the `live-*` tags of 2026-12-01 to 2026-12-08. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
   - Goal 9, running: accepted at `13d81ad`, but for the data's letter, the human's. Yardstick: `acceptance-sample-gait.md`.
-  - Goal 7, the body's processes: plan approved at `0f3f708`; slice 0 at `77106d2`, slice 2 at `2470382` accepted; heart at `6e429ad` hard to read; play unseen.
+  - Goal 7, the body's processes: plan approved at `0f3f708`; accepted: breathing at `2470382`, heart and meal at `7cac735` but one repair; play unseen.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
