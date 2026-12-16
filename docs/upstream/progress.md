@@ -1,14 +1,14 @@
-Running and the body's processes are released, and I checked the public site myself. No step is asked of you now.
+One question is asked of you: may the builder search the web and read pages, saving nothing, to find sources for the arms, the core and the back?
 
-- Version 0.7.0, running, and version 0.8.0, the body's processes, are on the public site since this evening: https://edwardansberg.github.io/open-human-body/
-- I checked there: the page loads without errors, the Move mode names walking, running and the four processes, the About dialog shows 0.8.0, running and the deep breath open as built.
-- Still not seen by anyone's eye: how the processes play. My browser drew two pictures a second; at a screen of your own, you would be the first to see them move.
+- Why it asks: no text the project has read gives the arms' or the trunk's movement through a stride, or when the arm, belly and back muscles work in running and walking. You keep every download as your decision, and the project's handbook now says "ask before you fetch anything".
+- What it would do: search and read pages in its browser, save no file, and name each source with its licence and cost in the plan. Nothing of a text would go into the app before I approve that text, and anything to be downloaded would still come to you.
+- What it would not do: download data sets or papers, keep copies, pay for anything.
+- Without it: the goal can only be planned on what the repository holds, which has nothing for the arms or the trunk.
+- I recommend yes. The earlier goals already read Gray's Anatomy and an open review online this way, on my word for each text; this answer would make it a rule instead of a habit.
 
-The agent handbook:
+Also, for you to know:
 
-- Its third trial: an AI agent new to the repository added walking backwards, a new movement, by the documents alone, with no gap found in them. That is what the roadmap asked for.
-- The second agent, adding chewing, met one false sentence: the handbook said that the README's opening names the processes, and it did not. The builder now makes the README name them and adds a test that keeps it so. I decided against a fourth trial.
+- The agent handbook is accepted. An AI agent new to the repository added walking backwards using only the documents, with no gap found. It is being released as version 0.9.0; I check the public site after.
+- Running (0.7.0) and the body's processes (0.8.0) are live at https://edwardansberg.github.io/open-human-body/
 
-Next: the handbook is handed over to me and, once accepted, released as 0.9.0. Then the builder plans the new goal you asked for: the arms, the core and the back in running and in walking. Version 1.0 stays your word.
-
-Source: [work record](/docs/upstream/progress-agent.md), build-64, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-65, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
