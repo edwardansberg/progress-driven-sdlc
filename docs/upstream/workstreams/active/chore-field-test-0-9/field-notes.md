@@ -827,3 +827,9 @@ Findings:
 - Approved at `4eb3625` with seven answers. One was put by the builder as the human's: whether reading a page is a download. The owner did not ask the human, since nothing waits on it and the stricter rule, "ask before you fetch anything", holds until a goal needs the line drawn.
 - For the report, framework use: a builder that holds back an owner's request because a playbook says otherwise, and says so first, is the behaviour wanted; the owner's answer then made the playbook's reading explicit. The close playbook could say whether an exception accepted at a goal's acceptance is also debt.
 - For the report, framework use: a question that reaches the human's kept items need not go to the human while a stricter rule covers the work. Asking only when a decision waits on it kept the human's questions at two.
+
+## The sixteenth usage stop, inside goal 8, 2026-12-16
+
+- The builder ran from 18:48 to 19:33 on the switched model and stopped on a usage limit with everything pushed at `af5035f`: slices 1 to 3, the docs test that failed on each of 19 mutations, the handbook, round 1 of the trials (no document found false, three silences mended), round 2's tasks fixed before it began, and the lunges trial's results saved but not yet checked by it. Its next action named the scripts and folders to resume from.
+- The owner's own turn ended with an error at the same time; at 20:19 both could work again. The builder was restarted with the state found, and told that a round 2 failure stops the goal with numbers, with no third round without the owner's word.
+- For the report, framework use: the builder did not update the briefing at the stop, "because this is not a review point". That is the rule as written; the record's next action carried the state. It held.
