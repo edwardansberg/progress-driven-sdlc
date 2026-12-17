@@ -960,3 +960,10 @@ Findings:
 - The use agreement, read by the builder on the public project page (notes read by the owner, the page not): the text of the MIT licence, Stanford University; nothing in it against worked-out angles; its condition is about copies of the files, and none enters the repository. Sizes and a list of contents are on no page.
 - Put to the human: download the first runner's file themself, since the account and its details are theirs. The owner sent nothing to the builder; it waits idle.
 - For the report, framework use: the question put to the human three times said "download" and named the agreement, but not that an account is needed, because nobody had checked. The plan playbook could ask that a download be put to the human only with its sign-in, size and terms looked up, or with each marked as not known.
+
+## Subject 01 downloaded by the human, 2026-12-17
+
+- The human signed in and downloaded subject 01's file, pasted the MIT licence text the site showed, and put the file into the project's `dist/data/simtk`.
+- `dist` is ignored by Git and emptied by the project's build, so the file would have been lost at the next check. The builder was told to copy it out first and compare the checksum; the original is not deleted by either agent, only by the build, and the human is told.
+- Owner's look, the archive listed and not unpacked to disk: a zip in a zip, 535 files, no unsafe path, a copyright file; four result files of joint angles, by their names for 2, 3, 4 and 5 metres a second, with the shoulder, elbow and forearm of both sides among the columns. The same files hold the trunk against the pelvis, which the human's yes does not cover.
+- For the report, framework use: a file asked of the human needs its place named with the reason. The owner asked for the Downloads folder; the human chose a folder inside the project that looked right and is wiped by the build. The plan playbook could ask that a handed-over file's place be checked before anything runs.

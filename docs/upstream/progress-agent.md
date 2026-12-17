@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-76
+State revision: build-77
 Status: Implementing
-Current gate: SimTK's sign-in, the human's step, for goal 11's data.
-Next action: Human: download subject 01 from SimTK. Agent: pass its place on; then the plan.
+Current gate: Goal 11's plan, running's arm swing, for my approval.
+Next action: Human: none asked. Agent: read goal 11's plan, from subject 01's file.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
