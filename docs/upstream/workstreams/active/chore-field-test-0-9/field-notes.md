@@ -895,3 +895,11 @@ Findings:
 - My own tool refused to open SimTK's download confirmation page (auto mode, "Destructive or Unwanted Actions"), so the use agreement's text was not read by me. No other route tried; the question to the human says so.
 - For the report, framework use: the builder sorted a source's licence (CC BY-NC) as the human's, while the kept items name the product's licence, not a source's. The owner decided it from a precedent. The framework should say whether a precedent of the human's reaches a like case, and that the owner then tells the human so that they can stop it.
 - For the report, framework use: the owner overrode one recommendation (upright running) because the human's outcome asked for the trunk; a plan's recommendation that leaves the human's named gap open should be marked as such by the builder.
+
+## Goal 10's walking looked at, 2026-12-17
+
+- The builder handed walking over at `aab9a39` with one choice: its plan-2 had said a rocking trunk costs no more than a held lean, and measured 88.7 ms a pose against the 70 ms aim. It named its own mistake and recommended holding the trunk upright.
+- Owner's checks on a clean copy: 472 tests and the smoke check passed; running and the processes byte-equal to `b99280e`. On screen at 380 by 719, the pane shown: 45 frames in 5.1 s, the app's rate 8.5 poses a second against the aim of 12; arms swing, rows marked, nothing seen through the body at 5 and 51 per cent. Which arm is which was not told by eye in the side view; the builder's W1 test is relied on.
+- Decided: way A, trunk upright, the rocking under "Not shown", by the owner's watcher sample and W8; slice 4 next. The SimTK question still with the human.
+- For the report, framework use: a plan's cost claim ("as cheap as a held lean") rested on a measure of a different case. The build playbook could ask that a plan's performance claim name the case measured, so that a reviewer sees it is an estimate.
+- For the report, test setup: the builder cannot see poses drawn a second when the pane is not on screen, and asks the owner to measure; the owner can only when the human's window shows the pane.
