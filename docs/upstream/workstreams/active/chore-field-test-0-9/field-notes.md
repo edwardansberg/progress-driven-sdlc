@@ -992,3 +992,9 @@ Findings:
 - The wisp between the thighs is the posterior femoral cutaneous nerve, hanging free at rest too; TD-014 in the project.
 - Owner's checks: annotated tag on `49c7b5f`, its tree equal to the checked head's; against the accepted `b7cdccc` only running's file and one test differ under `src`, `tools` and `tests`. On the public site at 380 by 719: 0.11.0, a link to running at 25 per cent with "Right arm" and "Left arm" rows, no "Proposed", no console error. Play not seen; W8 still pending, the session in no window.
 - For the report, framework use: from the human's file at 21:11 to the release at about 22:35, one goal ran with the human asked nothing in between. What made it possible: a plan that named its failures, a merge word with its cases spelled out, and one bounded wait per run.
+
+## The trunk data allowed; goal 12 opened; W8 measured, 2026-12-17
+
+- The human, in this session: "yes, absolutely", to: "May the app also use the runner's trunk and pelvis movement from the SimTK file you downloaded?" Passed to the idle builder quoted, as goal 12, a moving trunk in running: pelvis joint (TD-012), trunk from the lumbar columns, this runner's lean beside Carson's, the head (TD-010), smoothness as a first slice, walking's turn if the speed holds; plan first.
+- W8 of goal 11 measured by the owner on the public site at 0.11.0, the session in a window this time, 380 by 719: running played at 15.4 frames and 15.4 new poses a second, the app's rate 14.2. Passed; to be passed to the builder after its turn, not into it.
+- For the report, test setup: the owner's window is open only while the human looks at this session; a measure that needs it is best taken at the first turn the human starts.
