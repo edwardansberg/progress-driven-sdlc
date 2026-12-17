@@ -1013,3 +1013,10 @@ Findings:
 - Owner's decision: no route to the paper from either session. Read the columns by their shape in the data (Z bending, X adduction in stance, Y the turn; left signed like right), and let the floor decide the signs: the stance foot within 20 mm and 4 degrees, else tilt alone with drop and turn under "Not shown", without asking again. The meaning from data goes into the debt register.
 - For the report, framework use: a stop condition written into the plan turned a would-be silent defect (a sliding foot) into a stop with pictures. A physical check can stand in for a missing text when the text is blocked, if the fallback is named in advance.
 - For the report, test setup: when one session's permission check refuses a route, the other session must not try it; the owner had to find a way that needed no reading at all.
+
+## Goal 12 accepted, 2026-12-18
+
+- The floor's gate failed for every sign of the hip columns (slide 86 to 225 mm against 63 with neither), so the builder took the named fallback, the tilt alone, without asking. Slices 3 to 5 followed; handover at `53c5329`, about two hours after the plan's approval.
+- Owner's checks on a clean copy: typecheck, 495 tests, build and smoke passed, run in parallel. W8 on screen at 380 by 719: running 19.5 poses a second, walking 23.0, faster than 0.11.0's 15.4 with more movement. Front and above at 30 and 80 per cent: trunk turns and side bends reverse, head level, nothing through the body, no console error.
+- Accepted with named exceptions: pelvis drop and turn not drawn (TD-015), trunk 9.2 against the room where the runner's was 13, the fresh reader seeing the lean as upright (an open question), no float (TD-003), the hip's 7.5 the builder's. Word given to close, merge and release 0.12.0 on the known terms.
+- For the report, framework use: a fallback named before work starts let the builder pass a failed gate without a round trip. The speed slice first, with a picture-unchanged test, removed the risk the plan feared most.
