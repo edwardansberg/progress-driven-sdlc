@@ -928,3 +928,8 @@ Findings:
 - Owner's correction sent: keep the message as sent, add a dated line that the quote was not word for word, pointing to the exact words in the project's context.md. And the merge word repeated, with leave for one background `gh pr checks --watch` of up to 45 minutes, so that no one has to watch.
 - For the report, framework use: "merge when the checks pass" with an agent that never waits leaves a gap that someone must fill by watching. The publish playbook could allow one bounded wait for the host's checks, as distinct from polling, so that a merge word can be carried out without a further message.
 - For the report, framework use: a word-for-word approval file keeps an owner's misquote of the human. A correction is an added, dated line, never an edit of what was sent; the authority text could say so.
+
+## The macOS runner again, 2026-12-17
+
+- The builder's one allowed wait ended with Ubuntu and Windows passed and macOS cancelled by GitHub after 15 minutes, no runner acquired, no step run, as at goal 8. It stopped before the merge, made no commit, and asked. Owner's answer: re-run only that job, wait once up to 30 minutes; if it passes, merge and release; if cancelled again for capacity, merge and release on Ubuntu and Windows with the reason in the receipt; if a step fails, stop.
+- For the report, framework use: a merge condition "all checks passed" meets a host's cancelled job that is neither pass nor fail of the code. The publish playbook could name that case and let the owner's word say once what it counts as.
