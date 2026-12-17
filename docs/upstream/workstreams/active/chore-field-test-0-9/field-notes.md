@@ -921,3 +921,10 @@ Findings:
 - Owner's error: the message quoted the human's point 3 of 2026-12-08 from the summary of an earlier context, not word for word; the meaning held, the words did not. The builder's own context.md holds the exact text. To be corrected after its turn, not sent into it.
 - For the report, framework use: a quote carried through a context summary is a paraphrase. The authority text could say that a human's words are quoted from a saved file (a record, an approval file), never from memory or a summary.
 - The accidental download: one file of 299,847 bytes in the app's unfinished-downloads folder under the user's local app data; not opened, moved or deleted. Left to the human.
+
+## Goal 10 closed; the merge waits on the host's checks, 2026-12-17
+
+- The builder closed goal 10 at `0ab0540` (archive, TD-012 for the pelvis, the 39 points under TD-008) and stopped before the merge: all three host checks were pending when it read them once, and it does not poll. It saved the owner's acceptance word for word, so the owner's misquote of the human's point 3 is now in the archive's approval file.
+- Owner's correction sent: keep the message as sent, add a dated line that the quote was not word for word, pointing to the exact words in the project's context.md. And the merge word repeated, with leave for one background `gh pr checks --watch` of up to 45 minutes, so that no one has to watch.
+- For the report, framework use: "merge when the checks pass" with an agent that never waits leaves a gap that someone must fill by watching. The publish playbook could allow one bounded wait for the host's checks, as distinct from polling, so that a merge word can be carried out without a further message.
+- For the report, framework use: a word-for-word approval file keeps an owner's misquote of the human. A correction is an added, dated line, never an edit of what was sent; the authority text could say so.

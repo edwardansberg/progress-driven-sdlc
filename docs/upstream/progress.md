@@ -1,4 +1,4 @@
-Goal 10 is accepted: walking swings its arms, running bends its elbows and leans, and the back and belly muscles are marked in both. The builder now merges it once the automatic checks pass, and releases it as version 0.10.0.
+Goal 10 is accepted: walking swings its arms, running bends its elbows and leans, and the back and belly muscles are marked in both. The builder has closed its work and merges it once the automatic checks pass, which were still running at 18:00, then releases it as version 0.10.0.
 
 - I checked it on my copy and on screen: the tests pass, the arms hang near the body, and both movements play smoothly.
 - Named as not done: running's arms do not swing; in running the head tips 3 degrees with the lean; the deep breath's ribs miss their path by about a centimetre. Each is written into the project's list of known problems.
@@ -7,6 +7,6 @@ Goal 10 is accepted: walking swings its arms, running bends its elbows and leans
 
 Live: version 0.9.0 at https://edwardansberg.github.io/open-human-body/ until the release.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-72, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-73, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
 
 May the builder download Hamner and Delp's running data from SimTK, accepting that site's use agreement for it, and put into the app only the arm angles worked out from it?
