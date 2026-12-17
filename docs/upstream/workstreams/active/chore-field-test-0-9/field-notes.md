@@ -903,3 +903,12 @@ Findings:
 - Decided: way A, trunk upright, the rocking under "Not shown", by the owner's watcher sample and W8; slice 4 next. The SimTK question still with the human.
 - For the report, framework use: a plan's cost claim ("as cheap as a held lean") rested on a measure of a different case. The build playbook could ask that a plan's performance claim name the case measured, so that a reviewer sees it is an estimate.
 - For the report, test setup: the builder cannot see poses drawn a second when the pane is not on screen, and asks the owner to measure; the owner can only when the human's window shows the pane.
+
+## Goal 10's running looked at, 2026-12-17
+
+- The builder held walking's trunk upright (42 ms a pose again), then built running at `ef41c8e` and handed it over at `f1bfa47`: elbows at 92 degrees, the trunk's line at Carson's 4.9 degrees, the back's rows from Bach's words, the belly's from Engeler. Two readers found 11 distinct problems, all fixed. One choice: the head bends 3.1 degrees with the lean, against W5's 2.
+- Owner's checks on a clean copy: 475 tests and the smoke check passed; the processes byte-equal. On screen at 380 by 719: the app's rate 15.4 poses a second walking, 16.4 running, both over 12. Running at 34 per cent: elbows bent, a small lean, belly marked, nothing seen through the body; with the shoulders at rest both forearms point forward together.
+- Decided: the head left as measured, W5 named as not met by 1.1 degrees; slice 5, the handover for 0.10.0, next.
+- The builder reported that opening a picture's address on a journal site started a download in its Browser pane, not saved or used, it says. Asked to write where the file went and to name any copy's path for the human; told not to delete it itself.
+- For the report, framework use: the builder held to "no number of mine to pass a mark" and asked; the yardstick's limit came from the owner's own sample. An owner's yardstick written before the sources were read can ask for what no source supports; the plan playbook could say that such a mark is revised with the sources, not passed by invention.
+- For the report, framework use: an accidental download by a reading tool is not covered by "reading and notes" or by "a download is the human's". The authority text could say that an unintended download is reported with its path and left for the human.
