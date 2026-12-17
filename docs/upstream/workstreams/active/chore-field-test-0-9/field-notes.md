@@ -998,3 +998,10 @@ Findings:
 - The human, in this session: "yes, absolutely", to: "May the app also use the runner's trunk and pelvis movement from the SimTK file you downloaded?" Passed to the idle builder quoted, as goal 12, a moving trunk in running: pelvis joint (TD-012), trunk from the lumbar columns, this runner's lean beside Carson's, the head (TD-010), smoothness as a first slice, walking's turn if the speed holds; plan first.
 - W8 of goal 11 measured by the owner on the public site at 0.11.0, the session in a window this time, 380 by 719: running played at 15.4 frames and 15.4 new poses a second, the app's rate 14.2. Passed; to be passed to the builder after its turn, not into it.
 - For the report, test setup: the owner's window is open only while the human looks at this session; a measure that needs it is best taken at the first turn the human starts.
+
+## Goal 12's plan-1 approved, 2026-12-18
+
+- Plan-1 at `e2b5ad2`, about 80 minutes after the word: pelvis as a turn of the whole body, the trunk from the lumbar columns, the runner's own lean (line about 10.1 against his 10.9), head held level by the neck, walking's turn and rock, the spine's bend moved to the graphics card first. Two readers, 24 findings, one rejected with reasons. Six questions, each with a recommendation.
+- Owner's own check on the file, strides cut at the right hip's peak: pelvis turn 5.8 as the plan's, lumbar turn about 9.7 against 9.2, pelvis drop about 4.0 against 3.7, tilt wobble about 1.8 against 1.25. Close; the builder is to show each before and after its symmetry rule.
+- Approved with all six recommendations. Using the 39 runners' sideways and turning hip columns was decided by the owner as within the human's yes to that data set, for angles. The speed slice in its own commits with a stop on failure; this runner's legs remain the human's.
+- For the report, framework use: the builder now asks its owner, not the human, about new uses of data already allowed. The owner needs the exact words of the old allowance to decide that, and found them in the project's context in one search.
