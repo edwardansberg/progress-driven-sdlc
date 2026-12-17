@@ -985,3 +985,10 @@ Findings:
 - The fresh reader's first complaint is the rigid trunk, "the main reason it looks like a puppet". The study's file holds the trunk and the pelvis; their use is put to the human.
 - For the report, framework use: a blind reader ranked what is still wrong better than the plan's checks did, and so named the next goal. The checkpoint playbook could ask that a fresh reader's first unanswered complaint be offered as the next goal.
 - For the report, test setup: a measure that needs the human's window cannot be taken while they are away; it should be a named pending item with an estimate, not a stop.
+
+## 0.11.0 released and checked, 2026-12-17
+
+- The builder closed goal 11, merged pull request 20 as `49c7b5f` with all three host checks passed, and released 0.11.0 with receipt `live-2026-12-17.2`. All in one go on one word, with no question back: the conditions had named both runs and the cancelled-runner case.
+- The wisp between the thighs is the posterior femoral cutaneous nerve, hanging free at rest too; TD-014 in the project.
+- Owner's checks: annotated tag on `49c7b5f`, its tree equal to the checked head's; against the accepted `b7cdccc` only running's file and one test differ under `src`, `tools` and `tests`. On the public site at 380 by 719: 0.11.0, a link to running at 25 per cent with "Right arm" and "Left arm" rows, no "Proposed", no console error. Play not seen; W8 still pending, the session in no window.
+- For the report, framework use: from the human's file at 21:11 to the release at about 22:35, one goal ran with the human asked nothing in between. What made it possible: a plan that named its failures, a merge word with its cases spelled out, and one bounded wait per run.

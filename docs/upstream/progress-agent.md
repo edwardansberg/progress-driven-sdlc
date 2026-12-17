@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-79
+State revision: build-80
 Status: Implementing
-Current gate: 0.11.0's receipt; the human's word on the study's trunk data.
-Next action: Human: may the app use the trunk data? Agent: check the site; measure W8.
+Current gate: The human's word on the study's trunk data; no goal open.
+Next action: Human: may the app use the trunk data? Agent: measure W8 once on screen.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -43,7 +43,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 to 7 and 9: released as 0.1.0 to 0.8.0; receipts: the `live-*` tags. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
   - Goal 9, running: accepted at `13d81ad`; the data's numbers and Wilson's rib angles allowed, the human, 2026-12-16: "yes, on both".
-  - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goal 8: accepted at `879037a`, released as 0.9.0. Goal 10: accepted at `64ac685`, exceptions named; released as 0.10.0. Goal 11: SimTK data, arms only; accepted at `b7cdccc`, W8 pending.
+  - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goal 8: accepted at `879037a`, released as 0.9.0. Goal 10: accepted at `64ac685`, exceptions named; released as 0.10.0. Goal 11: accepted at `b7cdccc`, released as 0.11.0, site checked; W8 pending.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 

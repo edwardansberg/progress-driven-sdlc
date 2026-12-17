@@ -7,9 +7,9 @@ One question is asked of you: may the app also use what your SimTK file says abo
 
 Also, for you to know:
 
-- Running's arms now swing opposite the legs, and the muscles of the shoulder, the chest, the upper arm and the forearm are marked as they work. I accepted it, and the builder is releasing it as version 0.11.0.
+- Running's arms now swing opposite the legs, and the muscles of the shoulder, the chest, the upper arm and the forearm are marked as they work. I accepted it, it is released as version 0.11.0, and I checked it on the public site.
 - How smoothly it plays is not measured yet, because this session was not open in a window. I expect about 14 pictures a second, over our aim of 12, and measure it when the page is on screen.
 
-Live: version 0.10.0 at https://edwardansberg.github.io/open-human-body/ until the release.
+Live: version 0.11.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-79, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-80, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
