@@ -946,3 +946,10 @@ Findings:
 - The macOS job re-run after the fact on `973c7a4` passed (checked by the owner with `gh run view`). The runbook note (pull request 19) was made true and merged as `a4565ee` on the owner's second case (macOS cancelled for capacity again). The builder kept the pushed receipt tag as it is and wrote the late result into the runbook, saying the tag does not hold it.
 - For the report, framework use: a receipt that is an immutable annotated tag cannot take a result learned after it; the release playbook could name where such a later result goes.
 - Nothing of goal 10 is open. The one open item is the human's answer on the SimTK download.
+
+## The human allows the SimTK download; goal 11 opened, 2026-12-17
+
+- The human, in this session: "yes, absolutely, go ahead", to: "May the builder download Hamner and Delp's running data from SimTK, accepting that site's use agreement for it, and put into the app only the arm angles worked out from it?"
+- Passed to the idle builder with question and answer quoted. Named as not covered: any other number from the data, an account or personal details, any other download. The owner's own limits: the agreement read before it is accepted, and not accepted if it forbids derived numbers in an MIT project; one runner first, 5 GB in all; files outside the repository; a refused step is a stop.
+- Told to the builder: the owner's permission check had refused the confirmation page before the human's yes. The yes answers that refusal; the builder's own check still decides for itself.
+- Goal 11, running's arm swing (TD-009): sources and a plan first, nothing drawn before the owner's approval.
