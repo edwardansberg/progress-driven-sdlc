@@ -940,3 +940,9 @@ Findings:
 - Owner's checks: the tag annotated on `973c7a4`; its tree equal to `878e2db`'s. On the public site at 380 by 719: About 0.10.0; a link to walking at 60 per cent with the arm and trunk rows; running from the chooser with its trunk rows; no console error. Play not seen.
 - Owner's answer: the reading accepted; one macOS re-run on main as a check after the fact; the runbook note's "with every step as written" made true; then pull request 19 merged on the same terms, no release.
 - For the report, framework use: an owner's conditional word ("if cancelled for capacity, release on two") was applied by the builder to a second, unnamed run. The word was right in spirit; the publish and release playbooks could ask that a condition name the runs it covers.
+
+## Goal 10's last loose ends, 2026-12-17
+
+- The macOS job re-run after the fact on `973c7a4` passed (checked by the owner with `gh run view`). The runbook note (pull request 19) was made true and merged as `a4565ee` on the owner's second case (macOS cancelled for capacity again). The builder kept the pushed receipt tag as it is and wrote the late result into the runbook, saying the tag does not hold it.
+- For the report, framework use: a receipt that is an immutable annotated tag cannot take a result learned after it; the release playbook could name where such a later result goes.
+- Nothing of goal 10 is open. The one open item is the human's answer on the SimTK download.
