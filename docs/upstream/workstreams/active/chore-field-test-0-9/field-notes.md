@@ -1005,3 +1005,11 @@ Findings:
 - Owner's own check on the file, strides cut at the right hip's peak: pelvis turn 5.8 as the plan's, lumbar turn about 9.7 against 9.2, pelvis drop about 4.0 against 3.7, tilt wobble about 1.8 against 1.25. Close; the builder is to show each before and after its symmetry rule.
 - Approved with all six recommendations. Using the 39 runners' sideways and turning hip columns was decided by the owner as within the human's yes to that data set, for angles. The speed slice in its own commits with a stop on failure; this runner's legs remain the human's.
 - For the report, framework use: the builder now asks its owner, not the human, about new uses of data already allowed. The owner needs the exact words of the old allowance to decide that, and found them in the project's context in one search.
+
+## Goal 12 stopped at the foot; decided from the data, 2026-12-18
+
+- Slice 1 (`a53c8b7`): the spine's bend on the graphics card; pictures and picks unchanged by its tests; 55.8 ms a frame running and 48.5 walking with a moving trunk, against the gate of 63 (101 and 93 before). On-screen count pending, the owner's.
+- Slice 2 (`dcbdf7b`) stopped as the plan said it should: with the pelvis's drop and turn the standing foot slid 63 mm and pivoted 11 degrees. The planned remedy needed the 39 runners' hip columns' meaning from their paper: the page answered 403, and a second route, Europe PMC, was refused by the builder's permission check. It tried nothing further.
+- Owner's decision: no route to the paper from either session. Read the columns by their shape in the data (Z bending, X adduction in stance, Y the turn; left signed like right), and let the floor decide the signs: the stance foot within 20 mm and 4 degrees, else tilt alone with drop and turn under "Not shown", without asking again. The meaning from data goes into the debt register.
+- For the report, framework use: a stop condition written into the plan turned a would-be silent defect (a sliding foot) into a stop with pictures. A physical check can stand in for a missing text when the text is blocked, if the fallback is named in advance.
+- For the report, test setup: when one session's permission check refuses a route, the other session must not try it; the owner had to find a way that needed no reading at all.

@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-82
+State revision: build-83
 Status: Implementing
-Current gate: Goal 12, a moving trunk, being built; speed slice first.
-Next action: Human: none asked. Agent: check goal 12's speed gate.
+Current gate: Goal 12 being built; hip columns read from data.
+Next action: Human: none asked. Agent: check goal 12's foot gate.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
