@@ -953,3 +953,10 @@ Findings:
 - Passed to the idle builder with question and answer quoted. Named as not covered: any other number from the data, an account or personal details, any other download. The owner's own limits: the agreement read before it is accepted, and not accepted if it forbids derived numbers in an MIT project; one runner first, 5 GB in all; files outside the repository; a refused step is a stop.
 - Told to the builder: the owner's permission check had refused the confirmation page before the human's yes. The yes answers that refusal; the builder's own check still decides for itself.
 - Goal 11, running's arm swing (TD-009): sources and a plan first, nothing drawn before the owner's approval.
+
+## SimTK asks for a sign-in, 2026-12-17
+
+- The builder opened goal 11 on `dev/feat-running-arms` and stopped at `85e259b`: SimTK's page before the file asks for an account. It did not sign in, tried no other address and looked for no copy. Nothing downloaded, no plan yet.
+- The use agreement, read by the builder on the public project page (notes read by the owner, the page not): the text of the MIT licence, Stanford University; nothing in it against worked-out angles; its condition is about copies of the files, and none enters the repository. Sizes and a list of contents are on no page.
+- Put to the human: download the first runner's file themself, since the account and its details are theirs. The owner sent nothing to the builder; it waits idle.
+- For the report, framework use: the question put to the human three times said "download" and named the agreement, but not that an account is needed, because nobody had checked. The plan playbook could ask that a download be put to the human only with its sign-in, size and terms looked up, or with each marked as not known.
