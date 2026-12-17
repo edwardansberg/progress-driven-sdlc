@@ -912,3 +912,12 @@ Findings:
 - The builder reported that opening a picture's address on a journal site started a download in its Browser pane, not saved or used, it says. Asked to write where the file went and to name any copy's path for the human; told not to delete it itself.
 - For the report, framework use: the builder held to "no number of mine to pass a mark" and asked; the yardstick's limit came from the owner's own sample. An owner's yardstick written before the sources were read can ask for what no source supports; the plan playbook could say that such a mark is revised with the sources, not passed by invention.
 - For the report, framework use: an accidental download by a reading tool is not covered by "reading and notes" or by "a download is the human's". The authority text could say that an unintended download is reported with its path and left for the human.
+
+## Goal 10 accepted, 2026-12-17
+
+- Handed over at `64ac685` for 0.10.0: a fresh reader's W10 caught walking's arms held out in an A-shape, the builder's counting error (the model's arm already 11.0 degrees out at rest), fixed; TD-009 to TD-011 opened for the accepted exceptions; two decisions asked (the deep breath's 39 points; a debt item for the pelvis).
+- Owner's checks on a clean copy after `npm ci`: 475 tests and the smoke check passed; version 0.10.0; processes byte-equal. On screen: from a link to walking, "Working" gone about 2.7 s after the page began; from the front the arms hang near the body; 1280 by 800 as before. Not seen: the deep breath's drawn rate. Host checks at reading: Ubuntu passed, macOS and Windows pending.
+- Accepted with named exceptions; the word given to close, to merge once all three host checks pass, and to release 0.10.0; never 1.0.
+- Owner's error: the message quoted the human's point 3 of 2026-12-08 from the summary of an earlier context, not word for word; the meaning held, the words did not. The builder's own context.md holds the exact text. To be corrected after its turn, not sent into it.
+- For the report, framework use: a quote carried through a context summary is a paraphrase. The authority text could say that a human's words are quoted from a saved file (a record, an approval file), never from memory or a summary.
+- The accidental download: one file of 299,847 bytes in the app's unfinished-downloads folder under the user's local app data; not opened, moved or deleted. Left to the human.
