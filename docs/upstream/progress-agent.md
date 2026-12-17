@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-68
+State revision: build-69
 Status: Implementing
-Current gate: Goal 10's sources and plan-2, for my approval.
-Next action: Human: none asked. Agent: approve goal 10's texts and plan-2, or change them.
+Current gate: The human's word on a SimTK download for running's arms.
+Next action: Human: may the builder download runners' data from SimTK? Agent: look at walking's handover.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -42,8 +42,8 @@ Human-facing scope: when the project reaches its final release, the human gets a
 - [ ] Follow each project goal from plan to release, with a field-notes entry for each turn that shows something.
   - Goals 1 to 7 and 9: released as 0.1.0 to 0.8.0; receipts: the `live-*` tags. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
-  - Goal 9, running: accepted at `13d81ad`; the data's numbers and Wilson's rib angles allowed, the human, 2026-12-16: "yes, on both". New gap: arms, core, back, in running and walking.
-  - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goal 8: accepted at `879037a`, released as 0.9.0. Goal 10: slices 1 and 2 accepted at `b99280e`.
+  - Goal 9, running: accepted at `13d81ad`; the data's numbers and Wilson's rib angles allowed, the human, 2026-12-16: "yes, on both".
+  - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goal 8: accepted at `879037a`, released as 0.9.0. Goal 10: slices 1 and 2 accepted at `b99280e`; plan-2 approved at `359d48f` but running's arm swing.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 

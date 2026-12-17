@@ -1,11 +1,17 @@
-No step is asked of you now. The builder is looking for sources for the arms, the core and the back, on your word.
+One question is asked of you, about running's arms; walking's arms and trunk are being built meanwhile.
 
-- Your answer is passed on in your words: it may search the web, read pages and keep what it finds in notes.
-- I read one limit into it, and told the builder so: downloading files, such as data sets or papers, and keeping a whole copy of a text that is not openly licensed, still come to you.
-- Each source comes to me with its licence and cost before anything from it enters the app. Then the builder plans the arms and the trunk for walking and running, and that plan comes to me.
+- No text that could be read gives how far a runner's arm swings. One study's data does: Hamner and Delp, 2013, ten runners at four speeds, on SimTK, Stanford's site for such data.
+- Getting it means downloading one or more of its packages and accepting the site's use agreement. The builder names it the "MIT Use Agreement"; the sizes are not listed; no price is shown. My own tool refused to open the agreement's page, so I have not read its terms.
+- Only the arm angles worked out from it would enter the app, with the study named, as with the running data before. The download itself stays outside the repository.
+- My recommendation: yes. Without it, running's arms stay still, with words saying that a source is missing.
 
-Done so far in this goal: the deep breath turns its ribs by the 2001 paper's angles, and walking and running play about one and a half times as smoothly, ready for arms.
+Also, for you to know:
+
+- Two studies under a non-commercial licence give walking's and running's belly muscles. I allowed their facts, in the app's own words with the papers named, as you allowed the 2001 rib paper. Say so if you want them out.
+- Running's trunk leans forward at the least lean a study gives, 4.9 degrees, with words that runners lean more as they go faster. The trunk's small turn is not drawn in either; it costs smoothness and would hardly be seen.
 
 Live: version 0.9.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-68, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-69, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+
+May the builder download Hamner and Delp's running data from SimTK, accepting that site's use agreement for it, and put into the app only the arm angles worked out from it?
