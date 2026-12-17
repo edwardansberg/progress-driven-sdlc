@@ -933,3 +933,10 @@ Findings:
 
 - The builder's one allowed wait ended with Ubuntu and Windows passed and macOS cancelled by GitHub after 15 minutes, no runner acquired, no step run, as at goal 8. It stopped before the merge, made no commit, and asked. Owner's answer: re-run only that job, wait once up to 30 minutes; if it passes, merge and release; if cancelled again for capacity, merge and release on Ubuntu and Windows with the reason in the receipt; if a step fails, stop.
 - For the report, framework use: a merge condition "all checks passed" meets a host's cancelled job that is neither pass nor fail of the code. The publish playbook could name that case and let the owner's word say once what it counts as.
+
+## 0.10.0 released and checked, 2026-12-17
+
+- The macOS re-run at `878e2db` passed; the builder merged pull request 18 as `973c7a4` (a first merge call got the host's error, checked, then repeated), released 0.10.0 with receipt `live-2026-12-17`. On main the macOS job was cancelled again for capacity; the builder released on Ubuntu and Windows, reading the owner's word as covering it, against its runbook's re-run rule, and said so in the receipt.
+- Owner's checks: the tag annotated on `973c7a4`; its tree equal to `878e2db`'s. On the public site at 380 by 719: About 0.10.0; a link to walking at 60 per cent with the arm and trunk rows; running from the chooser with its trunk rows; no console error. Play not seen.
+- Owner's answer: the reading accepted; one macOS re-run on main as a check after the fact; the runbook note's "with every step as written" made true; then pull request 19 merged on the same terms, no release.
+- For the report, framework use: an owner's conditional word ("if cancelled for capacity, release on two") was applied by the builder to a second, unnamed run. The word was right in spirit; the publish and release playbooks could ask that a condition name the runs it covers.
