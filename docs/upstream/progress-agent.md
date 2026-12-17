@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-67
+State revision: build-68
 Status: Implementing
-Current gate: The human's word on reading web pages for goal 10's sources.
-Next action: Human: may the builder read web pages, saving nothing? Agent: with the answer, goal 10's sources and plan-2.
+Current gate: Goal 10's sources and plan-2, for my approval.
+Next action: Human: none asked. Agent: approve goal 10's texts and plan-2, or change them.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
