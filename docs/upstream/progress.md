@@ -1,12 +1,15 @@
-No step is asked of you now. I approved the plan for running's arm swing, and the builder is putting it into the app.
+One question is asked of you: may the app also use what your SimTK file says about the runner's trunk and pelvis, so that the body no longer runs with a stiff trunk?
 
-- Your one file is enough. The arms will swing opposite the legs, the elbows will open and close, and the palms will face the body. No further download is needed.
-- The app will say that the arms are one runner's. His two arms differ, so it draws their mean. That mean comes forward a little early against the leg, by 8 hundredths of a stride; I accepted that rather than bend the measurement.
-- His hand does not swing back past the hip, though his elbow does. I had expected the hand to; the measurement decides.
-- No arm muscle can be marked in running yet, because no text read so far says when they work. The builder makes one more search for one.
+- You allowed the arm angles only, so nothing else from the file is used.
+- A reader who knew nothing of the project looked at pictures of running. It believed the arms, and named the stiff trunk as the main reason why the body still looks like a puppet.
+- With your yes, the next goal gives the pelvis a joint and lets the trunk turn. It is larger work, because a turning trunk also makes the play less smooth, and that has to be solved with it.
+- My recommendation: yes. No new download is needed. Without it, the trunk stays stiff until another source turns up.
 
-Yours to decide whenever you like: the file the builder's browser downloaded by accident, about 300 KB, is still in this app's folder of unfinished downloads.
+Also, for you to know:
 
-Live: version 0.10.0 at https://edwardansberg.github.io/open-human-body/
+- Running's arms now swing opposite the legs, and the muscles of the shoulder, the chest, the upper arm and the forearm are marked as they work. I accepted it, and the builder is releasing it as version 0.11.0.
+- How smoothly it plays is not measured yet, because this session was not open in a window. I expect about 14 pictures a second, over our aim of 12, and measure it when the page is on screen.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-78, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Live: version 0.10.0 at https://edwardansberg.github.io/open-human-body/ until the release.
+
+Source: [work record](/docs/upstream/progress-agent.md), build-79, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

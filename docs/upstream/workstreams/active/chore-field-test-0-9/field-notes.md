@@ -975,3 +975,13 @@ Findings:
 - Approved: one runner, said to be one; W1 an exception; the mean of both arms; the moving elbow. Added: one bounded search for a text on the arm's muscles in running, since the human named that gap. Trunk and pelvis not put to the human now: little gain, and the turn costs smoothness. Work goes through to the handover.
 - For the report, framework use: the plan named a check that would fail, why, and what it would not do to pass it. That let the owner decide before any building; the plan playbook could ask for expected failures by name.
 - For the report, framework use: the owner read the source itself with a short script and learned what the builder had left unknown (whose timing is off). An owner's check from the source, not from the notes, is worth its few minutes where a result rests on one file.
+
+## Goal 11 accepted, 2026-12-17
+
+- Handed over at `b7cdccc`, about twenty minutes after the plan's approval: five measured arm angles, four proposed rows of arm muscles from the abstract of Hinrichs' thesis of 1982 (the lead came from the owner's memory, marked as unchecked), a fresh reader's blind look, a second reader's ten findings answered.
+- Owner's checks on a clean copy: 485 tests and the smoke check passed; only running's file changed under `src`; looked at from the side at 25, 50 and 90 per cent and from the front at 90: arms opposite the legs, elbows open and close, nothing seen through the body.
+- W8, poses on screen, not measured: the owner's session was in no window. A comparison in the hidden page, 63 ms a pose against 54 with the released file that drew 16.4 a second, gives about 14 expected. Accepted as pending.
+- Decided: all four muscle rows; W1, the moving elbows, the hand at the hip and the head as named exceptions; the stray wisp between the thighs to be identified, not repaired. The word given to close, merge and release 0.11.0, with the cancelled-macOS case covering both runs by name.
+- The fresh reader's first complaint is the rigid trunk, "the main reason it looks like a puppet". The study's file holds the trunk and the pelvis; their use is put to the human.
+- For the report, framework use: a blind reader ranked what is still wrong better than the plan's checks did, and so named the next goal. The checkpoint playbook could ask that a fresh reader's first unanswered complaint be offered as the next goal.
+- For the report, test setup: a measure that needs the human's window cannot be taken while they are away; it should be a named pending item with an estimate, not a stop.
