@@ -1,11 +1,12 @@
-No step is asked of you now. I approved the builder's plan for running with your runner's own legs, so that his pelvis can also drop and turn with each step, as it did.
+No step is asked of you now. Running now uses your runner's own legs under his own pelvis, which drops and turns with each step as his did. I accepted it, and the builder is releasing it as version 0.13.0.
 
-- The first test is the floor: the standing foot may move no more than your runner's own foot did, about 2.5 cm while the heel is down. If it moves more, the builder stops and shows me pictures.
-- It also measures whether the body's small rise and fall comes closer to a real runner's with one person's matched legs and pelvis.
-- The plan comes to me before anything is drawn. Walking stays as it is.
+- The standing foot stays about as still as his own foot did, and the feet never cross.
+- The shoulders now turn against the room about as far as his did, 12 degrees each way against his 13.
+- Still not right: the body rises and falls about half as much as a real runner's, and late in each step the foot turns outward where his turned inward. The app says so under "Not shown".
+- How smoothly it plays is not counted yet, because this session was not on your screen. I expect about 19 pictures a second, over our aim of 12, and count it next time.
 
 Yours to decide whenever you like: the file the builder's browser downloaded by accident, about 300 KB, is still in this app's folder of unfinished downloads.
 
-Live: version 0.12.0 at https://edwardansberg.github.io/open-human-body/
+Live: version 0.12.0 at https://edwardansberg.github.io/open-human-body/ until the release.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-88, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-89, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
