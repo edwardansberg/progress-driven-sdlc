@@ -1062,3 +1062,9 @@ Findings:
 
 - The human, in this session: "allow the builder do it", to the question whether they merge pull request 25 themself or allow the builder. Passed quoted to the builder: ready and merge as two commands pinned to the head, then the release; if refused again, stop, change no setting, and report the words.
 - For the report, framework use: a human's allowance reaches the builder only as a quotation through the owner. Whether the builder's permission check honours it is outside the framework; the framework can only say what happens on a second refusal.
+
+## The builder's merge refused again, 2026-12-18
+
+- With the human's allowance quoted, the builder's permission check refused `gh pr ready 25`, the first of the two commands, with the same reason. It stopped, tried nothing else and changed no setting. It held the human's words back from the branch so as not to move the pinned head, to save them in the documents after the release.
+- Brought back to the human as theirs: merge on GitHub (ready, then "Create a merge commit"), or a permission rule they set themself in the builder's session. Recommended: the GitHub merge, as one step with nothing left standing.
+- For the report, test setup: an allowance quoted between sessions does not reach the builder's permission check; only the human's own action does. A project that wants the agent to merge should settle this in its settings at the start, not per pull request.
