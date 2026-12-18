@@ -1030,6 +1030,7 @@ Findings:
 ## An accepted exception corrected, 2026-12-18
 
 - The builder, after the release, pointed out that my fourth exception was wrong twice: running has a float (at 43 per cent both feet 5 to 34 mm up), and TD-003 is the hip's 7.5, not the float. I had copied the label from the builder's own briefing without checking it. Corrected by a dated note beside my words in the archive; the words themselves stay.
+- On reading the register: TD-003 also records the small rise and fall (23.2 mm against 79.7), which is why the float goes unseen. So the label was half right. The note in the project's pull request 24 says so too, and I gave the word to merge it, documents only.
 - Asked the human: may the legs take this runner's own movement, so that the pelvis's drop and turn can be drawn? Recommendation not given; both ways stated.
 - For the report, framework use: the acceptance message lists exceptions by debt number. A wrong number passes silently unless someone reads the register; the checkpoint could ask that each named exception quote its register line, not only its number.
 - For the report, test setup: the builder checked my acceptance against the register and said so plainly, without changing my words. That is the behaviour wanted from the second agent.
