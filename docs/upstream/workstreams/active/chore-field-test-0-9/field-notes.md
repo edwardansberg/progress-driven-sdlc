@@ -1110,3 +1110,8 @@ Findings:
 
 - The builder ran `gh pr ready` and `gh pr merge --match-head-commit` as two commands; both were accepted under the allow rule the human wrote in the project's ignored local settings. I checked: main `4dcbebb`, parents `55965dd` and `c4d7803`, tree equal to `c4d7803`.
 - For the report, test setup: in auto mode the merge was refused twice when the human's word came only through the owner session; a narrow allow rule written by the human made it pass. The framework's delegated merge needs the host's own permission, not only a quoted word.
+
+## 0.14.0 released and checked on the public site, 2026-12-19
+
+- Receipt `live-2026-12-19`, an annotated tag on `4dcbebb`. I checked the public site: page 200, About 0.14.0, Help with First steps, no console error. The builder's runbook checks all passed.
+- Release notes in PR 28 (three documents): my word to merge on its checks. The builder then stays idle; no new goal until the human speaks on OpenStax and on what 1.0 must hold. The timed net ended.

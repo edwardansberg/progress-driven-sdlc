@@ -1,8 +1,10 @@
-I accepted goal 14: what a new user meets first is repaired. The builder now closes it as version 0.14.0, merges it and puts it on the public site. The merge also tests the permission rule you added.
+Version 0.14.0 is on the public site, and I checked it: what a new user meets first is repaired. Your permission rule worked; the builder merged without a refusal.
 
-- Not built: running's big toe and the foot's late outward turn. Each was tried and failed its test, so each stays on the list of known problems.
-- Open with you: the textbook rows (OpenStax), and what 1.0 should hold before you call it finished.
+Two things wait for you before any new goal starts:
 
-Live: version 0.13.0 at https://edwardansberg.github.io/open-human-body/
+- The 24 textbook rows that name OpenStax: move them to StatPearls (my recommendation), leave them, or ask OpenStax's publisher yourself.
+- What version 1.0 must hold before you call it finished, in your own words.
 
-Source: [work record](/docs/upstream/progress-agent.md), build-98, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Live: version 0.14.0 at https://edwardansberg.github.io/open-human-body/
+
+Source: [work record](/docs/upstream/progress-agent.md), build-99, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

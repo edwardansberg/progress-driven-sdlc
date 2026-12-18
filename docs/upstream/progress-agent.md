@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-98
+State revision: build-99
 Status: Implementing
-Current gate: Goal 14 accepted; builder closes, 0.14.0.
-Next action: Human: OpenStax; 1.0. Agent: check release.
+Current gate: The human's word on OpenStax and on 1.0.
+Next action: Human: OpenStax; 1.0. Agent: wait.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -43,7 +43,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goals 1 to 7 and 9: released as 0.1.0 to 0.8.0; receipts: the `live-*` tags. Goal 2 was accepted too early. In force from goal 5: "Show" turns to the movement; no view moves by itself (the human, 2026-12-04).
   - Goal 6, walking: accepted at `e46ef4d`; a drawn floor showed a fault in the hip's angle. Released four days late: the builder's permission check refused the merge until the human's own word reached its session.
   - Goal 9, running: accepted at `13d81ad`; the data's numbers and Wilson's rib angles allowed, the human, 2026-12-16: "yes, on both".
-  - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goal 8: accepted at `879037a`, released as 0.9.0. Goal 10: accepted at `64ac685`, exceptions named; released as 0.10.0. Goal 11: accepted at `b7cdccc`, released as 0.11.0; W8 14 to 15 on screen. Goal 12: released as 0.12.0. Goal 13: released, 0.13.0.
+  - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goal 8: accepted at `879037a`, released as 0.9.0. Goal 10: accepted at `64ac685`, exceptions named; released as 0.10.0. Goal 11: accepted at `b7cdccc`, released as 0.11.0; W8 14 to 15 on screen. Goal 12: released as 0.12.0. Goal 13: 0.13.0. Goal 14: 0.14.0.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
 - [ ] The report, and a proposal for the next revision.
 
