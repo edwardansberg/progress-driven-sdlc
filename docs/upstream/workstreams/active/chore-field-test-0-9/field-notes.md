@@ -1057,3 +1057,8 @@ Findings:
 - The builder closed goal 13 at `c73e573` (all three host checks passed), then its permission check refused `gh pr ready 25 && gh pr merge 25 --merge`: "[Destructive or Unwanted Actions]". Nothing ran; the pull request is still a draft. It tried no other route. Merges of pull requests 20, 22, 23 and 24 had passed the same check.
 - Owner: I do not merge in its place and do not touch its permissions. Put to the human as a human-only step, in plain words without a button: merge pull request 25 themself, or allow the builder's merge. The release waits for the merged commit.
 - For the report, test setup: the same command passes or is refused from one turn to the next; a project that relies on an agent's merge needs a standing permission the human sets, or the merge stays the human's by design. Framework use: the close playbook ran before the merge, so a refusal leaves a closed goal on an open draft. That order should be named in the playbook.
+
+## The human allows the builder's merge, 2026-12-18
+
+- The human, in this session: "allow the builder do it", to the question whether they merge pull request 25 themself or allow the builder. Passed quoted to the builder: ready and merge as two commands pinned to the head, then the release; if refused again, stop, change no setting, and report the words.
+- For the report, framework use: a human's allowance reaches the builder only as a quotation through the owner. Whether the builder's permission check honours it is outside the framework; the framework can only say what happens on a second refusal.
