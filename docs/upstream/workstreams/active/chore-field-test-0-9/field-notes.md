@@ -1068,3 +1068,8 @@ Findings:
 - With the human's allowance quoted, the builder's permission check refused `gh pr ready 25`, the first of the two commands, with the same reason. It stopped, tried nothing else and changed no setting. It held the human's words back from the branch so as not to move the pinned head, to save them in the documents after the release.
 - Brought back to the human as theirs: merge on GitHub (ready, then "Create a merge commit"), or a permission rule they set themself in the builder's session. Recommended: the GitHub merge, as one step with nothing left standing.
 - For the report, test setup: an allowance quoted between sessions does not reach the builder's permission check; only the human's own action does. A project that wants the agent to merge should settle this in its settings at the start, not per pull request.
+
+## The human merged goal 13, 2026-12-18
+
+- The human, in this session: "merged". Checked: pull request 25 merged as `0dea5d4` on main, two parents, tree equal to `c73e573`. The builder given the release word for 0.13.0 on the known terms; the human's answers to be saved in the documents-only change after it.
+- For the report, framework use: the human's merge took one message and a minute. When an agent's permission check refuses a merge twice, the framework's fastest path is the human's own click, and the checkpoint should offer it first.

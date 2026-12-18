@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-92
+State revision: build-93
 Status: Implementing
-Current gate: PR 25's merge, refused twice; the human's.
-Next action: Human: merge PR 25? Agent: then the release.
+Current gate: 0.13.0's receipt; PR 25 merged by the human.
+Next action: Human: none asked. Agent: check the site; W8.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
