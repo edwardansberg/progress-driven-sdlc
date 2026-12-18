@@ -1105,3 +1105,8 @@ Findings:
 - Handover at `bda2ed3`, result `572976a`. My clean copy: npm ci (lock changed), typecheck, 529 tests in 28 files, build and smoke passed. In the page: Help at its top with First steps; Move's heading in view from a scrolled panel; the heart's beat says where to go and the view stays; skin covers all; no console error. W8 counted with the pane shown: running 19.2, walking 25.7.
 - Accepted with exceptions: the big toe not built (no limit set by eye), TD-017 open with its trial, 13 left/right parts across the middle line left for an anatomist. Word to close at 0.14.0, merge under the human's rule, release.
 - For the report, framework use: a trial that fails its own pre-set gates and is not built is a good outcome, and the briefing said so plainly; the gate written before the trial did its work.
+
+## The human's permission rule held at goal 14's merge, 2026-12-19
+
+- The builder ran `gh pr ready` and `gh pr merge --match-head-commit` as two commands; both were accepted under the allow rule the human wrote in the project's ignored local settings. I checked: main `4dcbebb`, parents `55965dd` and `c4d7803`, tree equal to `c4d7803`.
+- For the report, test setup: in auto mode the merge was refused twice when the human's word came only through the owner session; a narrow allow rule written by the human made it pass. The framework's delegated merge needs the host's own permission, not only a quoted word.
