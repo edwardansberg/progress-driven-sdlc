@@ -1039,3 +1039,9 @@ Findings:
 
 - The human, in this session: "Yes, use his legs", by the answer button, to: "Should the legs use your runner's own movement, so the pelvis can drop and turn too?" Passed quoted to the idle builder as goal 13: subject 01's hip, knee and ankle with the pelvis's drop and turn; the floor's gate as the first slice with a stop and no self-chosen fallback; TD-003's misfit measured again; the muscles' timing against his stride's events; plan first; 0.13.0.
 - For the report, framework use: the answer came through a reply button the app drew from my wrap-up. A decision about data use is no human-only action under the checkpoint rule, so a button was allowed; the human's own words are then the button's label, and the record must quote the question with it.
+
+## Goal 13's plan-1 approved, 2026-12-18
+
+- Plan-1 at `109d9d2`: before writing, the builder turned the model's legs by his angles outside the app and measured the floor. Standing foot 33.2 mm over all of stance, 21.6 mm while the heel is down; his own foot by markers 37.1 and 23.9. Rise and fall 47 mm against 0.12.0's 25 and the force's 80 to 84. The hip's 7.5 becomes 7.01, from his own pelvis. Two readers, 27 findings.
+- Owner's decision: my 20 mm was a number of mine, so the gate is now set against his own foot: heel-down slide at most 25 mm, pivot at most 4 degrees, whole stance reported without a gate; the change written into the evidence with its reason. 7.01 accepted; a foot trial only with figures and pictures first; his events (toe-off 35, 0.705 s) with the muscle rows checked against them. Stride time checked myself: 0.705.
+- For the report, framework use: a gate set by the owner without a measure met a measure that put it in doubt. The owner should be able to change its own gate, but only in writing and with the reason, before the measure on the page is taken.
