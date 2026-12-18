@@ -1,13 +1,11 @@
-No step is asked of you now. You merged pull request 26 and set the merge rule; thank you. The next goal is getting ready for version 1.0.
+Three questions are asked of you, about version 1.0. My recommendation for each:
 
-- The builder reviews every known problem in the project's list: what a user sees, whether it should be fixed before 1.0, and what it would cost.
-- The ones that need nothing from you go into this goal. The ones that need your word, such as a download, come to you as a few plain questions, each with a recommendation.
-- A fresh reader also tries the whole app as a new user would.
-- The plan comes to me first. Your merge rule gets its first test when this goal is merged.
-- Version 1.0 itself stays your word alone.
+1. 24 rows in the app compare the 1918 textbook with today's, and name OpenStax as today's text, which you set aside. I recommend moving them to StatPearls, a medical reference by the US National Library of Medicine, in a short goal after this one. A few marks may go.
+2. May 1.0 be called finished with its limits written down: one male body, about half of a standard anatomy list missing, no reading by a trained anatomist, and tried only by AI models in one desktop browser? I recommend yes, after you try the app on your phone for ten minutes.
+3. Should new measured data come in before 1.0, such as muscle timings for running? Each would be a new download or source. I recommend none before 1.0.
 
-Yours to decide whenever you like: the file the builder's browser downloaded by accident, about 300 KB, is still in this app's folder of unfinished downloads.
+Meanwhile the builder repairs what a new user meets first: Move's controls out of view, Help opening at its end, muscles showing through the skin, the loose nerve between the thighs, and running's toes. The fresh reader's whole list and the plan came to me first, and I approved them.
 
 Live: version 0.13.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-95, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-96, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

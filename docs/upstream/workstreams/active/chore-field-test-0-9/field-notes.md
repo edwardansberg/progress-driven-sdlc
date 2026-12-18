@@ -1086,3 +1086,10 @@ Findings:
 - The human asked what exactly to do to approve merging. I gave two ways (their own GitHub merge, or a narrow permission rule they write into the project's ignored local settings) and wrote no setting myself. They did both: "this time merged the pr myself. also, created the file. please proceed". Checked: PR 26 merged as `55965dd`, documents only; the file allows `gh pr ready` and `gh pr merge`, nothing else.
 - "Please proceed" with the roadmap empty but for 1.0 on the human's word: I opened goal 14, getting ready for 1.0: a review of every open debt item, the repairs that need nothing of the human, the rest grouped into few questions for the human, and a fresh reader's look at the whole app. The rule's first test is this goal's merge.
 - For the report, framework use: when the roadmap runs out, the framework has no step that leads toward the final release. The debt register's "before 1.0" triggers served as one; a release-readiness review could be a named playbook step.
+
+## Goal 14's plan-1 approved; three questions to the human, 2026-12-19
+
+- Plan-1 at `99a6205`: four readers over the debt register, a checker that corrected six reviews and found five gaps, a fresh reader's 21 ranked faults (four confirmed by the builder in the page), six slices. Of the register only TD-014 reads as broken to a newcomer; the first ten minutes hold more (Move's controls out of view, Help and About opening at their end, muscles through the skin).
+- Approved with fault 3 changed: the builder proposed that choosing a process moves the view, reversing a rule that came from the human's own requirement; I kept the rule and took its alternative. No small product choices added.
+- Put to the human: OpenStax's 24 rows to StatPearls in a later short goal; 1.0 called finished with its limits written, after the human tries it on a phone; no new measured data before 1.0. Each with my recommendation, in one question.
+- For the report, framework use: a fresh reader's first ten minutes found what fourteen goals of measured checks had not: the faults a newcomer meets. Such a look could be required once before a 1.0, not only per goal.
