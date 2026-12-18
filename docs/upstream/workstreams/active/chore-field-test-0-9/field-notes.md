@@ -1073,3 +1073,10 @@ Findings:
 
 - The human, in this session: "merged". Checked: pull request 25 merged as `0dea5d4` on main, two parents, tree equal to `c73e573`. The builder given the release word for 0.13.0 on the known terms; the human's answers to be saved in the documents-only change after it.
 - For the report, framework use: the human's merge took one message and a minute. When an agent's permission check refuses a merge twice, the framework's fastest path is the human's own click, and the checkpoint should offer it first.
+
+## 0.13.0 released and checked, 2026-12-18
+
+- Released from the human's merge `0dea5d4` with receipt `live-2026-12-18.2` (annotated, on that commit); main's three checks and the release workflow passed at the first try.
+- Owner on the public site at 380 by 719: version 0.13.0; running at 26 per cent gives pelvis tilt 6.8, list -1, turn -0.3, as the builder predicted; at 43 per cent "No foot on the ground"; no console error. W8 not counted: the pane was hidden again (1.5 frames a second); still pending on the estimate of about 18.8.
+- The runbook note and the human's answers are in the project's draft pull request 26, documents only, all three checks passed; the builder's check refused to mark it ready. Its merge is the human's now, not urgent.
+- For the report, test setup: from this point every merge in the project is the human's in practice, though the standing agreement gives it to the builder. The agreement and the tool's permission no longer match; one of them should be changed by the human, not worked around.
