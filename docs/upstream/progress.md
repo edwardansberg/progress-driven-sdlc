@@ -1,13 +1,11 @@
-One question is asked of you: should the legs use your runner's own movement, from the file you downloaded, so that the pelvis can also drop and turn with each step?
+No step is asked of you now. On your yes, the builder is planning running with your runner's own legs, so that his pelvis can also drop and turn with each step, as it did.
 
-- If yes, the next goal draws one runner's matched pelvis and legs. That is more lifelike, but no longer an average of many runners.
-- If no, running stays as it is, and I turn to my report on how the framework did in this test.
+- The first test is the floor: the standing foot must stay still. If it does not, the builder stops and shows me pictures.
+- It also measures whether the body's small rise and fall comes closer to a real runner's with one person's matched legs and pelvis.
+- The plan comes to me before anything is drawn. Walking stays as it is.
 
-Also, for you to know:
-
-- Version 0.12.0 is released and I checked it on the public site: running's trunk turns and leans, walking's trunk turns and rocks, the head stays level, and it plays smoothly.
-- I named one exception wrongly at the acceptance. The builder caught it, and a dated correction stands beside my words.
+Yours to decide whenever you like: the file the builder's browser downloaded by accident, about 300 KB, is still in this app's folder of unfinished downloads.
 
 Live: version 0.12.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-86, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-87, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).

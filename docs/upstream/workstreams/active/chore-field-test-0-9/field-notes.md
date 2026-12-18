@@ -1034,3 +1034,8 @@ Findings:
 - Asked the human: may the legs take this runner's own movement, so that the pelvis's drop and turn can be drawn? Recommendation not given; both ways stated.
 - For the report, framework use: the acceptance message lists exceptions by debt number. A wrong number passes silently unless someone reads the register; the checkpoint could ask that each named exception quote its register line, not only its number.
 - For the report, test setup: the builder checked my acceptance against the register and said so plainly, without changing my words. That is the behaviour wanted from the second agent.
+
+## This runner's legs allowed; goal 13 opened, 2026-12-18
+
+- The human, in this session: "Yes, use his legs", by the answer button, to: "Should the legs use your runner's own movement, so the pelvis can drop and turn too?" Passed quoted to the idle builder as goal 13: subject 01's hip, knee and ankle with the pelvis's drop and turn; the floor's gate as the first slice with a stop and no self-chosen fallback; TD-003's misfit measured again; the muscles' timing against his stride's events; plan first; 0.13.0.
+- For the report, framework use: the answer came through a reply button the app drew from my wrap-up. A decision about data use is no human-only action under the checkpoint rule, so a button was allowed; the human's own words are then the button's label, and the record must quote the question with it.
