@@ -1026,3 +1026,10 @@ Findings:
 - Merged as `47cb174`, receipt `live-2026-12-18` (annotated, on the merge commit); against the accepted `53c5329` only a path in a test's comment differs under `src`, `tools` and `tests`. Both host runs passed.
 - Owner on the public site at 380 by 719: version 0.12.0; running from a link at 26 per cent, the trunk turned from the front, head level; the app's state gives the pelvis tilt 6.8, list 0, turn 0, as the builder predicted; no console error.
 - For the report, framework use: the builder sent the expected numbers for the public site before the release, so the owner's check became a comparison, not a judgement.
+
+## An accepted exception corrected, 2026-12-18
+
+- The builder, after the release, pointed out that my fourth exception was wrong twice: running has a float (at 43 per cent both feet 5 to 34 mm up), and TD-003 is the hip's 7.5, not the float. I had copied the label from the builder's own briefing without checking it. Corrected by a dated note beside my words in the archive; the words themselves stay.
+- Asked the human: may the legs take this runner's own movement, so that the pelvis's drop and turn can be drawn? Recommendation not given; both ways stated.
+- For the report, framework use: the acceptance message lists exceptions by debt number. A wrong number passes silently unless someone reads the register; the checkpoint could ask that each named exception quote its register line, not only its number.
+- For the report, test setup: the builder checked my acceptance against the register and said so plainly, without changing my words. That is the behaviour wanted from the second agent.

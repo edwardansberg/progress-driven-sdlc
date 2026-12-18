@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-85
+State revision: build-86
 Status: Implementing
-Current gate: No goal open; the next is the human's choice or mine.
-Next action: Human: none asked. Agent: propose the next goal.
+Current gate: The human's word on this runner's legs; no goal open.
+Next action: Human: none asked. Agent: wait.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)

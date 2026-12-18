@@ -1,12 +1,13 @@
-No step is asked of you now. Running's trunk now moves as your runner's did, and walking's trunk turns and rocks a little. I accepted it, it is released as version 0.12.0, and I checked it on the public site.
+One question is asked of you: should the legs use your runner's own movement, from the file you downloaded, so that the pelvis can also drop and turn with each step?
 
-- Running: the pelvis leans forward and rocks with each step, the shoulders turn against the hips, and the head stays level and looks ahead.
-- It plays more smoothly than before: on a phone-sized screen, 19.5 pictures a second in running and 23 in walking, against our aim of 12.
-- Not drawn yet: the pelvis's drop and turn. No reading of the other running data kept the standing foot still with them, so the app says they are not shown.
-- A fresh reader no longer called the trunk stiff, but saw the lean as upright, though the body leans about 10 degrees. That stays an open question.
+- If yes, the next goal draws one runner's matched pelvis and legs. That is more lifelike, but no longer an average of many runners.
+- If no, running stays as it is, and I turn to my report on how the framework did in this test.
 
-Yours to decide whenever you like: the file the builder's browser downloaded by accident, about 300 KB, is still in this app's folder of unfinished downloads.
+Also, for you to know:
+
+- Version 0.12.0 is released and I checked it on the public site: running's trunk turns and leans, walking's trunk turns and rocks, the head stays level, and it plays smoothly.
+- I named one exception wrongly at the acceptance. The builder caught it, and a dated correction stands beside my words.
 
 Live: version 0.12.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-85, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-86, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
