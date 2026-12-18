@@ -1020,3 +1020,9 @@ Findings:
 - Owner's checks on a clean copy: typecheck, 495 tests, build and smoke passed, run in parallel. W8 on screen at 380 by 719: running 19.5 poses a second, walking 23.0, faster than 0.11.0's 15.4 with more movement. Front and above at 30 and 80 per cent: trunk turns and side bends reverse, head level, nothing through the body, no console error.
 - Accepted with named exceptions: pelvis drop and turn not drawn (TD-015), trunk 9.2 against the room where the runner's was 13, the fresh reader seeing the lean as upright (an open question), no float (TD-003), the hip's 7.5 the builder's. Word given to close, merge and release 0.12.0 on the known terms.
 - For the report, framework use: a fallback named before work starts let the builder pass a failed gate without a round trip. The speed slice first, with a picture-unchanged test, removed the risk the plan feared most.
+
+## 0.12.0 released and checked, 2026-12-18
+
+- Merged as `47cb174`, receipt `live-2026-12-18` (annotated, on the merge commit); against the accepted `53c5329` only a path in a test's comment differs under `src`, `tools` and `tests`. Both host runs passed.
+- Owner on the public site at 380 by 719: version 0.12.0; running from a link at 26 per cent, the trunk turned from the front, head level; the app's state gives the pelvis tilt 6.8, list 0, turn 0, as the builder predicted; no console error.
+- For the report, framework use: the builder sent the expected numbers for the public site before the release, so the owner's check became a comparison, not a judgement.
