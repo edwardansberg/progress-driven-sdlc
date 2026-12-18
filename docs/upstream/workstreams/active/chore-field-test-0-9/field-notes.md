@@ -1093,3 +1093,9 @@ Findings:
 - Approved with fault 3 changed: the builder proposed that choosing a process moves the view, reversing a rule that came from the human's own requirement; I kept the rule and took its alternative. No small product choices added.
 - Put to the human: OpenStax's 24 rows to StatPearls in a later short goal; 1.0 called finished with its limits written, after the human tries it on a phone; no new measured data before 1.0. Each with my recommendation, in one question.
 - For the report, framework use: a fresh reader's first ten minutes found what fourteen goals of measured checks had not: the faults a newcomer meets. Such a look could be required once before a 1.0, not only per goal.
+
+## The human's answers on 1.0, 2026-12-19
+
+- The human: "1. what does that mean exactly? i was not following on that to be honest. 2. i would not call 1.0 finished yet. what does "half of standard anatomy list missing" mean? 3. agreed." So: no new measured data before 1.0 (to pass to the builder when idle); 1.0 is not to be called finished now; OpenStax and the list explained again from TD-006, TD-001 and the README.
+- My briefing had said OpenStax was set aside by the human; TD-006 shows the rule was the owner session's of 2026-12-15, pending the human's word. Corrected in my answer.
+- For the report, framework use: a question built on a decision taken two goals back, in the agents' words, lost the human. Questions to the human should restate the background in two plain sentences, and must not credit the human with a decision that was the owner's.
