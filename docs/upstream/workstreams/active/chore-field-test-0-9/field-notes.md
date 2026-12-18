@@ -1080,3 +1080,9 @@ Findings:
 - Owner on the public site at 380 by 719: version 0.13.0; running at 26 per cent gives pelvis tilt 6.8, list -1, turn -0.3, as the builder predicted; at 43 per cent "No foot on the ground"; no console error. W8 not counted: the pane was hidden again (1.5 frames a second); still pending on the estimate of about 18.8.
 - The runbook note and the human's answers are in the project's draft pull request 26, documents only, all three checks passed; the builder's check refused to mark it ready. Its merge is the human's now, not urgent.
 - For the report, test setup: from this point every merge in the project is the human's in practice, though the standing agreement gives it to the builder. The agreement and the tool's permission no longer match; one of them should be changed by the human, not worked around.
+
+## The human merged PR 26 and set a merge rule; goal 14 opened, 2026-12-18
+
+- The human asked what exactly to do to approve merging. I gave two ways (their own GitHub merge, or a narrow permission rule they write into the project's ignored local settings) and wrote no setting myself. They did both: "this time merged the pr myself. also, created the file. please proceed". Checked: PR 26 merged as `55965dd`, documents only; the file allows `gh pr ready` and `gh pr merge`, nothing else.
+- "Please proceed" with the roadmap empty but for 1.0 on the human's word: I opened goal 14, getting ready for 1.0: a review of every open debt item, the repairs that need nothing of the human, the rest grouped into few questions for the human, and a fresh reader's look at the whole app. The rule's first test is this goal's merge.
+- For the report, framework use: when the roadmap runs out, the framework has no step that leads toward the final release. The debt register's "before 1.0" triggers served as one; a release-readiness review could be a named playbook step.
