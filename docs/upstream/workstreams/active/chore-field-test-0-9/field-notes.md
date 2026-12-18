@@ -1099,3 +1099,9 @@ Findings:
 - The human: "1. what does that mean exactly? i was not following on that to be honest. 2. i would not call 1.0 finished yet. what does "half of standard anatomy list missing" mean? 3. agreed." So: no new measured data before 1.0 (to pass to the builder when idle); 1.0 is not to be called finished now; OpenStax and the list explained again from TD-006, TD-001 and the README.
 - My briefing had said OpenStax was set aside by the human; TD-006 shows the rule was the owner session's of 2026-12-15, pending the human's word. Corrected in my answer.
 - For the report, framework use: a question built on a decision taken two goals back, in the agents' words, lost the human. Questions to the human should restate the background in two plain sentences, and must not credit the human with a decision that was the owner's.
+
+## Goal 14 accepted, 2026-12-19
+
+- Handover at `bda2ed3`, result `572976a`. My clean copy: npm ci (lock changed), typecheck, 529 tests in 28 files, build and smoke passed. In the page: Help at its top with First steps; Move's heading in view from a scrolled panel; the heart's beat says where to go and the view stays; skin covers all; no console error. W8 counted with the pane shown: running 19.2, walking 25.7.
+- Accepted with exceptions: the big toe not built (no limit set by eye), TD-017 open with its trial, 13 left/right parts across the middle line left for an anatomist. Word to close at 0.14.0, merge under the human's rule, release.
+- For the report, framework use: a trial that fails its own pre-set gates and is not built is a good outcome, and the briefing said so plainly; the gate written before the trial did its work.
