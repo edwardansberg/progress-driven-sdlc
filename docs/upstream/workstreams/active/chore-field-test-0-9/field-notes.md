@@ -1143,3 +1143,8 @@ Findings:
 - Handover at `7e046e2`. My clean copy: npm ci (lock changed), typecheck, 543 tests in 30 files, build and smoke passed. In the page at 1280 and 380 with the neck moved: matches the plan's after-pictures. One repair named: the fold "How Move works" touches the heading MOVEMENTS, a gap of 0 px against the section step the plan promises. W8 not counted, the pane hidden.
 - Accepted on that repair, with exceptions (no screen reader or Safari, the rest mark in Safari, question 5 open). Close as 0.15.0, goal 15 parked. Three as-built pictures sent to the human.
 - For the report, framework use: the builder's own as-built pictures matched the trial, yet a measurement in the page found a spacing the pictures' eye passed. A number in the page beats a look at a picture.
+
+## 0.15.0 released and checked on the public site, 2026-12-19
+
+- Goal 16 closed as 0.15.0; the repair measured at 12 px and held by a test (a later rule had set every fold's margin to 0). Receipt `live-2026-12-19.2` on `78f5558`. I checked: page 200, About 0.15.0, no console error. W8 not counted, the pane hidden.
+- Release notes in PR 30 (three documents): my word to merge. Then the builder is idle; goal 15 waits for the human.

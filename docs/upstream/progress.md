@@ -1,8 +1,8 @@
-I accepted the new interface: it is built as the pictures you approved showed, and every check passed. After one small fix of spacing, the builder puts it on the public site as version 0.15.0.
+The new interface is on the public site as version 0.15.0, and I checked it there.
 
-- Still open with you: goal 15 (StatPearls), behind NCBI's robot check: pass it yourself in my browser pane, or drop the 24 marks.
+- Waiting for you: goal 15 (StatPearls), behind NCBI's robot check: pass it yourself in my browser pane, or drop the 24 marks. Nothing else starts until then.
 - Helpful, not needed: your browser and its zoom.
 
-Live: version 0.14.0 at https://edwardansberg.github.io/open-human-body/
+Live: version 0.15.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-104, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-105, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
