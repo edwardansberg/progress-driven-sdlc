@@ -1132,3 +1132,8 @@ Findings:
 
 - Plan-1 at `7eb289f` (draft PR 29): five readers over 92 public pages (one site refused with 403; the reader stopped), ten changes C1 to C10, 14 pairs of pictures from a trial stylesheet over the running app, an independent reader's 14 findings answered. No app file changed.
 - My reading: the pictures answer the human's arrow and bracket (chooser in two even columns under headings, each slider a card with Show beside the track, method paragraphs folded). My leanings on the builder's questions: yes to the button in place of the line, the wider panel, the edges and 32-pixel phone targets. Five pictures sent to the human for taste, with one question on their browser and zoom.
+
+## The human approved goal 16's pictures, 2026-12-19
+
+- The human, after five pictures: "Build it". I approved plan-1 at `7eb289f` with the builder's questions 1 to 4 answered yes; their browser and zoom (question 5) still open, not blocking.
+- For the report, framework use: showing pictures at plan time turned a matter of taste into a two-word answer. A plan whose result is visual could be required to carry pictures.
