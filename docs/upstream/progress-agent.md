@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-99
+State revision: build-100
 Status: Implementing
-Current gate: The human's word on OpenStax and on 1.0.
-Next action: Human: OpenStax; 1.0. Agent: wait.
+Current gate: Goal 15 (StatPearls) plan, for my approval.
+Next action: Human: none. Agent: plans 15, 16.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)

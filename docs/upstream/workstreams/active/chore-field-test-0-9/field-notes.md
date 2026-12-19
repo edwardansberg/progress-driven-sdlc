@@ -1115,3 +1115,9 @@ Findings:
 
 - Receipt `live-2026-12-19`, an annotated tag on `4dcbebb`. I checked the public site: page 200, About 0.14.0, Help with First steps, no console error. The builder's runbook checks all passed.
 - Release notes in PR 28 (three documents): my word to merge on its checks. The builder then stays idle; no new goal until the human speaks on OpenStax and on what 1.0 must hold. The timed net ended.
+
+## The human's answers: StatPearls, and a polished interface, 2026-12-19
+
+- The human: "1. move to statpearls. 2. app should have a way better and compelling ui. i would not suggest a full rework. rather go for components adjustment and polishing. left-side panel elements look stacked. the description text (movement) and control look like they could be positioned better. just put an emphasis on researching UX and improving it." With a screenshot of the Move panel: the Processes buttons wrapping out of line, the slider rows crowded.
+- Opened: goal 15, the 24 rows to StatPearls, reading its and NCBI Bookshelf's terms on AI first; goal 16 after 15 is released, interface polish with UX research first and before-and-after pictures that I will show the human before approving.
+- For the report, framework use: fourteen goals of measured checks and two fresh readers passed an interface the human finds unconvincing at a glance. Checks of truth and function do not cover taste; a picture shown to the human at plan time would have caught it earlier.

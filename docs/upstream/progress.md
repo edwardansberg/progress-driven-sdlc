@@ -1,10 +1,8 @@
-Version 0.14.0 is on the public site, and I checked it: what a new user meets first is repaired. Your permission rule worked; the builder merged without a refusal.
+Your two answers are with the builder, as two goals, one after the other:
 
-Two things wait for you before any new goal starts:
-
-- The 24 textbook rows that name OpenStax: move them to StatPearls (my recommendation), leave them, or ask OpenStax's publisher yourself.
-- What version 1.0 must hold before you call it finished, in your own words.
+- Goal 15: the 24 textbook rows move to StatPearls. The builder first reads StatPearls' own terms on use by AI; if they forbid it, it stops and reports. Rows no readable source supports lose their "differ" mark.
+- Goal 16: a better interface, by polishing what is there. UX research comes first; the plan will show pictures before and after, and I will bring them to you before anything is built.
 
 Live: version 0.14.0 at https://edwardansberg.github.io/open-human-body/
 
-Source: [work record](/docs/upstream/progress-agent.md), build-99, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
+Source: [work record](/docs/upstream/progress-agent.md), build-100, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
