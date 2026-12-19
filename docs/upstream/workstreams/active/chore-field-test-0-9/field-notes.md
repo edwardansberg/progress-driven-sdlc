@@ -1164,3 +1164,8 @@ Findings:
 - NCBI's reCAPTCHA met the builder on StatPearls' first page; it clicked nothing and read nothing (`2427fce`; main merged in as `5e08bbc`). Its point: the check is NCBI's own judgement that a model's reading is automated, which its terms forbid.
 - My decision: no human click and no reading in my pane, since either would read past NCBI's judgement. Europe PMC, which hosts the same text, with its terms read first and its own documented route; stop at any refusal, including the builder's permission check; the fallback is dropping the 24 marks.
 - For the report, framework use: my earlier note that 'no check appeared' for me invited a workaround; the builder named it. A site's robot check is a statement about agents, not about one browser, and the framework's stop rule should say so.
+
+## Goal 15's plan-1 approved, 2026-12-19
+
+- Europe PMC's terms read first (terms.md): no crawlers for batches; its REST and other services are the named routes for automated retrieval; AI not named. The builder read the 24 articles through the REST API, one at a time, with no check or refusal.
+- Plan-1 at `4a7c46e`: 20 rows keep their mark and name a StatPearls article via Europe PMC; 2 lose the mark (semispinalis capitis agrees with Gray); 2 lose their place. Approved with three answers: the ankle row keeps only the calcaneofibular ligament; the deltoid-ligament row goes; the twelve older StatPearls rows wait for a later goal, noted in the debt register.
