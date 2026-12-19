@@ -1121,3 +1121,9 @@ Findings:
 - The human: "1. move to statpearls. 2. app should have a way better and compelling ui. i would not suggest a full rework. rather go for components adjustment and polishing. left-side panel elements look stacked. the description text (movement) and control look like they could be positioned better. just put an emphasis on researching UX and improving it." With a screenshot of the Move panel: the Processes buttons wrapping out of line, the slider rows crowded.
 - Opened: goal 15, the 24 rows to StatPearls, reading its and NCBI Bookshelf's terms on AI first; goal 16 after 15 is released, interface polish with UX research first and before-and-after pictures that I will show the human before approving.
 - For the report, framework use: fourteen goals of measured checks and two fresh readers passed an interface the human finds unconvincing at a glance. Checks of truth and function do not cover taste; a picture shown to the human at plan time would have caught it earlier.
+
+## Goal 15 blocked by NCBI's robot check; goal 16 first, 2026-12-19
+
+- The builder opened NCBI Bookshelf's copyright page and met a reCAPTCHA; it stopped, clicked nothing, read nothing (saved at `834a0a1`, no PR). My own browser pane got the same check on the same page; I clicked nothing.
+- My decision: goal 15 parked as Blocked; goal 16 opened first (the order is mine). The way on is the human's: pass the check themselves, or drop the marks without a source.
+- For the report, framework use: the stop rule worked at its first meeting with a robot check. The plan's pre-named fallback (no readable source: the row loses its mark) gave a ready second option.
