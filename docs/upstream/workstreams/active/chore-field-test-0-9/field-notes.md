@@ -1158,3 +1158,9 @@ Findings:
 ## W8 counted on the public site at 0.15.0, 2026-12-19
 
 - With the pane shown, at 380 by 719: running 13.6 frames a second, walking 18.8; the bar is 12, so both pass. Lower than 19.2 and 25.7 on my review copy of goal 14; the same machine under other load, so the margin over the bar is thinner than it looked.
+
+## Goal 15 blocked again; Europe PMC chosen, 2026-12-19
+
+- NCBI's reCAPTCHA met the builder on StatPearls' first page; it clicked nothing and read nothing (`2427fce`; main merged in as `5e08bbc`). Its point: the check is NCBI's own judgement that a model's reading is automated, which its terms forbid.
+- My decision: no human click and no reading in my pane, since either would read past NCBI's judgement. Europe PMC, which hosts the same text, with its terms read first and its own documented route; stop at any refusal, including the builder's permission check; the fallback is dropping the 24 marks.
+- For the report, framework use: my earlier note that 'no check appeared' for me invited a workaround; the builder named it. A site's robot check is a statement about agents, not about one browser, and the framework's stop rule should say so.
