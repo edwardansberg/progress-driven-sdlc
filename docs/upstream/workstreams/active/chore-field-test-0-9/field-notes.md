@@ -1154,3 +1154,7 @@ Findings:
 - The human: "I'll pass the check". When I opened NCBI's copyright page in my pane, no check appeared; I clicked nothing. I read: Bookshelf forbids crawlers and automated processes for systematic retrieval (FTP of the open subset is the only automated route); each page's licence governs; StatPearls is CC BY-NC-ND 4.0. Neither names AI.
 - My decision: the builder reads the 24 articles one at a time through its browser pane, no script, fetch tool, PDF or FTP; facts in our words, with title, NBK number and date; stop at any check or refusal. Goal 15 resumes with main merged in; 0.16.0.
 - Earlier detail cut from the record's goals line to keep it at 6,000 bytes: goal 8 `879037a`, goal 10 `64ac685`, goal 11 `b7cdccc` with W8 14 to 15.
+
+## W8 counted on the public site at 0.15.0, 2026-12-19
+
+- With the pane shown, at 380 by 719: running 13.6 frames a second, walking 18.8; the bar is 12, so both pass. Lower than 19.2 and 25.7 on my review copy of goal 14; the same machine under other load, so the margin over the bar is thinner than it looked.
