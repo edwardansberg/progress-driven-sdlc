@@ -1175,3 +1175,9 @@ Findings:
 - Handover at `632b283` (PR 31). My clean copy: npm ci, typecheck, 544 tests, build and smoke passed; no file under src names OpenStax.
 - My sample through Europe PMC's REST API, one article at a time: tensor fasciae latae (NBK499870), lateral pterygoid (NBK549799) and calcaneofibular ligament (NBK557378) each say what their rows say. Accepted; word to close as 0.16.0, release, and merge the release notes on documents only.
 - For the report, framework use: the owner's own sample of the source, read by the same named route, is a cheap check that a reviewer's character-by-character match of titles cannot give.
+
+## 0.16.0 released and checked on the public site, 2026-12-19
+
+- Goal 15 closed as 0.16.0, receipt `live-2026-12-19.3` on `f98ca94` (tree equal to its head). The release notes merged as `c35f283` on my word given in advance (documents only). I checked: page 200, About 0.16.0, no page names OpenStax, no console error.
+- No goal is open; the roadmap names none. The builder is idle. Both of the human's answers of the day are built and live.
+- For the report, framework use: giving the word for the release-notes merge in advance, on a documents-only condition, saved a round with no loss of control.
