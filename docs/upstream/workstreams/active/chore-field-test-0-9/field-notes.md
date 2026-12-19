@@ -1127,3 +1127,8 @@ Findings:
 - The builder opened NCBI Bookshelf's copyright page and met a reCAPTCHA; it stopped, clicked nothing, read nothing (saved at `834a0a1`, no PR). My own browser pane got the same check on the same page; I clicked nothing.
 - My decision: goal 15 parked as Blocked; goal 16 opened first (the order is mine). The way on is the human's: pass the check themselves, or drop the marks without a source.
 - For the report, framework use: the stop rule worked at its first meeting with a robot check. The plan's pre-named fallback (no readable source: the row loses its mark) gave a ready second option.
+
+## Goal 16's plan-1 and its pictures shown to the human, 2026-12-19
+
+- Plan-1 at `7eb289f` (draft PR 29): five readers over 92 public pages (one site refused with 403; the reader stopped), ten changes C1 to C10, 14 pairs of pictures from a trial stylesheet over the running app, an independent reader's 14 findings answered. No app file changed.
+- My reading: the pictures answer the human's arrow and bracket (chooser in two even columns under headings, each slider a card with Show beside the track, method paragraphs folded). My leanings on the builder's questions: yes to the button in place of the line, the wider panel, the edges and 32-pixel phone targets. Five pictures sent to the human for taste, with one question on their browser and zoom.
