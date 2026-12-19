@@ -1169,3 +1169,9 @@ Findings:
 
 - Europe PMC's terms read first (terms.md): no crawlers for batches; its REST and other services are the named routes for automated retrieval; AI not named. The builder read the 24 articles through the REST API, one at a time, with no check or refusal.
 - Plan-1 at `4a7c46e`: 20 rows keep their mark and name a StatPearls article via Europe PMC; 2 lose the mark (semispinalis capitis agrees with Gray); 2 lose their place. Approved with three answers: the ankle row keeps only the calcaneofibular ligament; the deltoid-ligament row goes; the twelve older StatPearls rows wait for a later goal, noted in the debt register.
+
+## Goal 15 accepted, 2026-12-19
+
+- Handover at `632b283` (PR 31). My clean copy: npm ci, typecheck, 544 tests, build and smoke passed; no file under src names OpenStax.
+- My sample through Europe PMC's REST API, one article at a time: tensor fasciae latae (NBK499870), lateral pterygoid (NBK549799) and calcaneofibular ligament (NBK557378) each say what their rows say. Accepted; word to close as 0.16.0, release, and merge the release notes on documents only.
+- For the report, framework use: the owner's own sample of the source, read by the same named route, is a cheap check that a reviewer's character-by-character match of titles cannot give.

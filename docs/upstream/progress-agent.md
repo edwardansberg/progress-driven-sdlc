@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-107
+State revision: build-108
 Status: Implementing
-Current gate: Goal 15 (StatPearls via Europe PMC) being built.
-Next action: Human: none. Agent: handover of 15.
+Current gate: Goal 15 accepted; builder closes, 0.16.0.
+Next action: Human: none. Agent: check the release.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
