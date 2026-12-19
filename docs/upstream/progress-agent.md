@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-103
+State revision: build-104
 Status: Implementing
-Current gate: Goal 16 being built; goal 15 blocked.
-Next action: Human: NCBI; zoom. Agent: handover.
+Current gate: Goal 16 accepted; builder closes, 0.15.0.
+Next action: Human: NCBI; zoom. Agent: check release.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
