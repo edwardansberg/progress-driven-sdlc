@@ -1,3 +1,10 @@
-You accepted the framework for release as version 0.9.0, and the work is finished and filed in the project's history. It is an experimental version: its rules ran once in a small live test, and the corrections from that test have not run yet. The next step is the field test in a real project, the 3D model of the human body, which I own and build as the framework's tester. To start it, open the new project's folder in a fresh session and paste the kickoff prompt from the filed test plan; after that the work goes on without you until a release is out or one of your reserved decisions comes up.
+The report on our experiment is written. It sums up twenty days, sixteen goals and sixteen releases of open-human-body under the framework: what held, where it was weak, what came from the test setup, and a proposal for the framework's next revision.
 
-Source: [work record](/docs/upstream/progress-agent.md), close-1, and the [filed test plan](/docs/upstream/workstreams/archive/2026/2026-11-30-refactor-lean-context-release-receipts/live-test.md#next-a-field-test-in-a-real-project).
+- In short, the framework's skeleton held under heavy strain. Its weak points were knowing that a result is right (your eyes caught what all our checks missed, more than once), permission carried by one agent for another, missing words for real states, and the size limits.
+- Development of open-human-body is paused. Next are your questions about the facts the app states. The revision pass of the framework waits for your word.
+
+Report: [report.md](/docs/upstream/workstreams/active/chore-field-test-0-9/report.md)
+
+Live: version 0.16.0 at https://edwardansberg.github.io/open-human-body/
+
+Source: [work record](/docs/upstream/progress-agent.md), build-110, and the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md).
