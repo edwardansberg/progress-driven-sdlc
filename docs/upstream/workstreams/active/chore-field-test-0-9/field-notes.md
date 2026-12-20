@@ -1181,3 +1181,8 @@ Findings:
 - Goal 15 closed as 0.16.0, receipt `live-2026-12-19.3` on `f98ca94` (tree equal to its head). The release notes merged as `c35f283` on my word given in advance (documents only). I checked: page 200, About 0.16.0, no page names OpenStax, no console error.
 - No goal is open; the roadmap names none. The builder is idle. Both of the human's answers of the day are built and live.
 - For the report, framework use: giving the word for the release-notes merge in advance, on a documents-only condition, saved a round with no loss of control.
+
+## The report written, 2026-12-20
+
+- The human asked for the report before their questions on the app's facts. Four read-only sub-agents read all of my notes (in three parts) and the builder's notes with the project's history; I merged their findings and checked the counts that carry weight myself. The report is [report.md](report.md).
+- Found while writing it, framework use: the project's `context.md` has been over its 6,000-byte limit since `706518e` (2026-12-08, 8,529 bytes; 8,845 now), when the human's message was saved in full. No one flagged it, I included. The framework gives an application no size check; the agents measure by hand.

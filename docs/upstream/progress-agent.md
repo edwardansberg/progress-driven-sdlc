@@ -1,9 +1,9 @@
 # Active workstream: chore-field-test-0-9
 
-State revision: build-109
+State revision: build-110
 Status: Implementing
-Current gate: The human's next outcome; none is open.
-Next action: Human: next outcome, or 1.0. Agent: wait.
+Current gate: The human reads the report; no goal is open.
+Next action: Human: the report, then questions on the app. Agent: wait.
 Workspace: /docs/upstream/workstreams/active/chore-field-test-0-9/
 Repository / branch: `edwardansberg/progress-driven-sdlc` (origin); `claude/chore-field-test-0-9`
 Implementation base: `92785aca791e1bfe2834e536d2648aaa5ce5e15d` (origin/main, version 0.9.0)
@@ -45,7 +45,7 @@ Human-facing scope: when the project reaches its final release, the human gets a
   - Goal 9, running: accepted at `13d81ad`; the data's numbers and Wilson's rib angles allowed, the human, 2026-12-16: "yes, on both".
   - Goal 7, the body's processes: accepted at `1a9caca` with named exceptions; play unseen. Goals 8, 10, 11, 12: 0.9.0 to 0.12.0. Goal 13: 0.13.0. Goal 14: 0.14.0. Goal 16: 0.15.0. Goal 15: 0.16.0.
 - [ ] Blockers: change in the framework only what stops the work; record everything else.
-- [ ] The report, and a proposal for the next revision.
+- [x] The [report](workstreams/active/chore-field-test-0-9/report.md) and a proposal, 2026-12-20.
 
 Agent execution: the tester's notes are the [field notes](/docs/upstream/workstreams/active/chore-field-test-0-9/field-notes.md); the owner's yardsticks are the [sample of structures](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample.md) and the [sample of movements](/docs/upstream/workstreams/active/chore-field-test-0-9/acceptance-sample-movement.md). After a lost context, this record and the field notes are the memory: read both, then look at the project repository and at the linked sessions.
 
