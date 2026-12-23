@@ -31,7 +31,9 @@ For the human: the outcome, constraints, material choices, observable acceptance
 For the agent: dependencies, implementation slices, checks, recovery and publication points, and the precise next action.
 
 - Detail the next work more than distant work.
-- Name the evidence that will show each package is complete.
+- Before testing, set the minimum usable result and improvement target. Name the milestone each blocks, the method and when to retest. Scale detail to risk.
+- For each material claim derive at least one check from the human's goal or an independent reference. Fix the expectation and failure condition before seeing builder results. Test what the reference omits.
+- Name the taste judge and the human who accepts the result. Agents may run smoke and usability checks.
 - List the important assumptions and a cheap early test for each.
 - Where the approach is uncertain, name the alternative and the condition for switching or for consulting the human.
 - Investigate foreseeable blockers and business choices before the work that depends on them.

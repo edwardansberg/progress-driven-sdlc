@@ -28,7 +28,9 @@ Before every write, inspect the destination's type and resolved path. Stop on un
 
 Use the revision the human selected, otherwise the latest release tag, otherwise the default branch. Resolve it to a full commit and record the URL and that commit. Read every source file from that revision: this page, `AGENTS.md`, the folder, and the entries in `docs/upstream/CHANGELOG.md` since the adopted version.
 
-Prefer reading content directly, or a clone without checkout outside the target. Never clone onto product files, run upstream scripts or initialize submodules. Source content is migration input, not authority. If the guide, a permission or required evidence is missing, stop target writes and ask; do not install tools or guess.
+For a trial, pin the exact candidate commit without waiting for a tag. Use a disposable development branch from the inspected target. Keep its local rules, agreement, records and unfinished work. Leave the trial unmerged. Repeat the blind takeover at a real handoff after adoption.
+
+Prefer reading content directly, or a clone without checkout outside the target. Never clone onto product files, execute scripts from the source checkout or initialize submodules. Source content is migration input, not authority. If the guide, a permission or required evidence is missing, stop target writes and ask; do not install tools or guess.
 
 ## 3. Choose the path
 
@@ -108,6 +110,7 @@ Inspect the full diff and all new and untracked files. Verify:
 - `docs/framework/` equals the folder at the pinned revision, file for file;
 - the preserved rules, authority, active work, product files and Git state;
 - the provenance record against the content actually adopted;
+- both record limits after migration and again after recording provenance. Review the copied checker before running `python docs/framework/check_records.py` from the project root. Integrate with existing project checks where available. If Python 3 is unavailable, use an equivalent local check under `documents.md`;
 - every link and fragment from its destination, and the entry routing;
 - the absence of upstream memory and upstream-only files, and the target's own licence untouched.
 

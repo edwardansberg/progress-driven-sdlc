@@ -1,8 +1,8 @@
 # Agent Instructions
 
-This repository uses Progress-Driven SDLC. One human and one coding agent share a small set of documents. The human chooses outcomes, makes material decisions and accepts results. The agent plans, builds, verifies, publishes and keeps the documents true.
+Progress-Driven SDLC is for one human and one coding agent. The human chooses outcomes, makes material decisions and accepts results. The agent plans, builds, verifies, publishes and maintains the records.
 
-This file is enough for routine work. Read other documents only at the triggers below. A link is not a read.
+For routine work follow this file. Open other documents only at their triggers.
 
 ## Authority
 
@@ -24,7 +24,7 @@ Human only, unless the agreement or the current request names the action: a new 
 
 1. Inspect the repository, branch, HEAD and staged, unstaged and untracked changes. Preserve work you did not create.
 2. Read the [work record](docs/progress-agent.md) and the relevant parts of [context](docs/context.md). Compare them with what you inspected; the repository wins over stale prose. If you are not sure that you know every open constraint, read more before you act.
-3. Resume compatible authorized work. Ask before replacing unrelated unfinished work.
+3. Resume authorized work. Reconcile missed handoffs with saved results and in-flight operations before acting. Ask before replacing unrelated unfinished work.
 
 After your context is compacted or summarized, repeat these steps.
 
@@ -43,12 +43,12 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 
 ## Rules that always apply
 
-- Work in substantial stretches. Continue through implementation, checks, fixes and publication until the agreed review point, a missing material decision or a real limit. A commit, a passed check or a progress update is not a stopping point. Do not ask "should I continue?", and do not invent extra tasks.
+- Carry implementation, checks, fixes and publication through to review, a missing material decision or a real limit. Never ask "should I continue?" or invent extra tasks.
 - Ask the human only for material decisions: business behavior, security, data, compatibility, cost or irreversible effects. Give options, consequences and a recommendation. Decide reversible technical details yourself from evidence.
 - Write to the human in their language, in plain words.
 - At a review point, decision or handoff, update the work record first, then the [briefing](docs/progress.md), and send the saved briefing. A reply that changes neither the status nor the human's next step needs a record line, not a new briefing.
 - Records state decisions and observations, each tied to a revision or date. Never write the current status of something Git or the host already tracks: pushed, pull request state, merged, deployed. Ask the tool when you need it.
-- Say what you verified and what you did not. Passed, Failed, Skipped and Pending are different results; an unknown result is Pending until you inspect it. Another agent's report is not your own check.
+- Report checks and limits. Unknown results stay Pending until inspected. Another agent's report is not your own check. Stop unsafe work immediately and continue safe independent tasks.
 - Never force-push, rewrite shared history, bypass hooks, or reset, stash, clean or overwrite changes that are not yours.
 - Never act as the human: do not click approvals or write acceptance for them. Stop means stop; pause means no new actions.
 - Keep secrets, raw production logs and unnecessary personal details out of every file and message.
@@ -56,9 +56,9 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 
 ## Where things live
 
-- [docs/progress-agent.md](docs/progress-agent.md): the one active work record. Scope, authority, plan, evidence, next action. At most 6,000 bytes.
+- [docs/progress-agent.md](docs/progress-agent.md): the one active work record. Keep the next action, authority and restrictions visible.
 - [docs/progress.md](docs/progress.md): the short briefing for the human, derived from the record.
-- [docs/context.md](docs/context.md): durable project facts, the working agreement and the framework version.
+- [docs/context.md](docs/context.md): durable project facts, the agreement and framework version. Context and work record each allow 7,800 bytes.
 - [docs/roadmap.md](docs/roadmap.md): human-confirmed direction. [docs/techdebt.md](docs/techdebt.md): accepted, postponed problems.
 - Release state: release receipts, by default `live-*` tags; the release playbook describes them.
 - `docs/framework/`: the framework's own text. An application reads it and never edits it. Definitions sit there in one short file per topic; open one only when you need it: `authority.md`, `statuses.md`, `evidence.md`, `documents.md`, `collaboration.md`.

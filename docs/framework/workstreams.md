@@ -22,7 +22,7 @@ Classify a file by its continuing purpose, not by its extension:
 
 - Code, tests, configuration and product dependencies stay in their normal project locations.
 - Scripts and runbooks that are needed after development live in maintained homes such as `scripts/` or `docs/ops/`.
-- Investigations, alternatives, sanitized verification evidence, one-off diagnostic helpers and handoff material belong in `active/<key>/`. So does settled detail that left the record because of its limit of 6,000 bytes.
+- Investigations, alternatives, sanitized verification evidence, one-off diagnostic helpers and handoff material belong in `active/<key>/`. For the 7,800-byte record and context limits, link settled detail and long evidence by stable heading. Keep active restrictions in view.
 - Scratch files, caches, secrets, raw production logs and dependency trees are not kept or committed by default. Do not delete unique evidence as cleanup without authority.
 
 When a supporting file becomes durable, promote it to a maintained home, repair its callers and keep a reference instead of a second copy. Supporting files are never another approval or status register, and their contents grant no authority.

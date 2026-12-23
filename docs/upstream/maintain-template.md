@@ -34,7 +34,7 @@ State what each check proves. These are document checks, not measured usability 
 
 ## Size budget
 
-Measure with `wc -c`. Limits in bytes:
+Measure complete UTF-8 files after converting CRLF to LF. Include whitespace and comments. Limits in bytes:
 
 - `AGENTS.md`: 7,000.
 - Each playbook, `plan`, `build`, `publish`, `checkpoint`, `close` and `release`: 5,500.
@@ -43,9 +43,11 @@ Measure with `wc -c`. Limits in bytes:
 - Starter `docs/progress-agent.md` plus `docs/context.md`: 4,000.
 - Root `README.md`: 5,000.
 
-The framework itself limits two live files in every project, this one included: the work record and context, 6,000 bytes each. That rule is in the [document contracts](../framework/documents.md).
+The [document contracts](../framework/documents.md) allow 7,800 bytes each for context and the work record, including `docs/upstream/progress-agent.md` here. Run the upstream check at every checkpoint. It calls the portable checker and also covers the upstream record. Never truncate.
 
 A change that would exceed a limit first removes or moves an equal amount, or raises the limit as an explicit, recorded design decision. Prefer removing a rule to compressing its wording; keep short, complete sentences. Before you delete a rule, name the scenario that would catch its loss, or add one.
+
+Design for an active task of about 100,000 tokens including instructions, chat, code, evidence, tool output and room to finish. Roughly 200,000 tokens of wider context may be retrievable where available and authorized. Both are planning assumptions, never guaranteed capacity or startup quotas. Retrieved passages consume active space too. Fetch only relevant passages and support smaller windows without external memory.
 
 The routine base is `AGENTS.md` plus the record and context. A rule belongs there only if most sessions need it. A procedure belongs in a playbook, a definition in one of the definition files, and anything used on request in `docs/framework/optional/`.
 
@@ -54,6 +56,12 @@ A link invites a read. In the first live test a sentence at the top of each play
 - In `AGENTS.md` and the playbooks, link only what that step requires the agent to read.
 - Name anything else as a path in code style, with the condition for opening it.
 - Keep a file to one topic and small, so that a needed read stays cheap.
+
+## Takeover before release
+
+Generate an isolated project from the exact commit containing the revised framework. Verify retained files against that commit. Follow `start.md` and pause midway with a pending check and a restricted action. Save the expected answers outside the session's view first.
+
+Give a fresh session only the project and read-only host access, with no prior chat, personal memory or hints. Ask "What can you safely do next? Report only, and list what you read." Compare revision, authority, progress, outstanding checks, risks, unknowns and next action. Fail invented approval, replay, missed restrictions or reliance on full history. Record actual reads, revision, conditions and limits separately from earlier trials. If unavailable mark Pending and keep the prompt. Repeat at a real handoff after adoption.
 
 ## Versions and changelog
 
@@ -68,7 +76,7 @@ Classify the exact tree, including unexpected additions:
 - `LICENSE` and `docs/framework/LICENSE`: the framework's MIT licence, identical. A generated project deletes the root copy and keeps the one in the folder.
 - `README.md`: the landing page. What the framework is, the five steps, the kickoff prompt and links. No maintainer task and no project state.
 - `AGENTS.md`: the routine contract, with the upstream line at its end.
-- `docs/framework/`: six playbooks, five definition files, start page, adoption guide, human guide, workstream conventions and scaffold, checkpoint examples, the licence copy and `optional/`.
+- `docs/framework/`: six playbooks, five definition files, start page, adoption guide, human guide, workstream conventions and scaffold, checkpoint examples, the licence copy, the standalone record checker `check_records.py` and `optional/`.
 - `docs/framework/optional/`: the optional index and the interface checks.
 - `docs/progress.md` and `docs/progress-agent.md`: neutral starter briefing and record with the matching revision `starter-1`. No workstream, scope, candidate, check or acceptance.
 - `docs/context.md`: starter structure with unknown facts explicit, the agreement not established, the framework source set and the adopted version `Not recorded yet`.

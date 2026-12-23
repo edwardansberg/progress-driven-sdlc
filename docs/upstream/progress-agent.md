@@ -1,9 +1,9 @@
 # Active workstream: feat-stage-acceptance
 
-State revision: plan-1
+State revision: build-1
 Status: Implementing
 Current gate: Verify the framework revision before human review.
-Next action: Agent prepares the report patch and implements the six decisions.
+Next action: Agent generates an isolated project from the framework commit, verifies boundaries and runs the blind trial.
 Repository / branch: edwardansberg/progress-driven-sdlc / codex/feat-stage-acceptance
 Implementation base: v0.9.0, `92785aca791e1bfe2834e536d2648aaa5ce5e15d`
 Snapshot observation: 2026-12-23, Codex inspected a clean field-test checkout and the origin refs. PR #12 matched reviewed `ce71422b10c5837631a681502ef85583510971c9`. Its ten changed files concern the field test alone. Preserve that branch, the other worktree and local main.
@@ -14,9 +14,9 @@ Owner's December 23 goal and publication reply authorize implementation, isolate
 
 ## Acceptance criteria and plan
 
-- [ ] Supply a separate patch against the December 20 report. Check application and preserve observations and counts. Distinguish two sessions resuming from a fresh takeover.
-- [ ] Revise coordination, independent tests, recovery, takeover, record limits and milestone checks only. Run the upstream checks and inspect inventory, scenarios, reading cost and starter neutrality. Publish a verified candidate.
-- [ ] Generate a project from that exact commit, run the portable checks, compare the same continuation task and try a blind read-only handoff. Record limits and give pinned adoption and blind prompts. Stop for owner review.
+- [x] Supply a separate patch against the December 20 report. Check application and preserve observations and counts. Distinguish two sessions resuming from a fresh takeover.
+- [x] Revise coordination, independent tests, recovery, takeover, record limits and milestone checks only. Run the upstream checks including starter neutrality.
+- [ ] Generate a project from that exact commit, run the portable checks, inspect inventory and scenarios, compare the same continuation task and try a blind read-only handoff. Record limits and give pinned adoption and blind prompts. Stop for owner review.
 
 ## Independent expectations from the goal
 
@@ -26,4 +26,4 @@ Release requires a separate takeover trial. Fix expected answers outside the pro
 
 ## Evidence and risk
 
-2026-12-23 on the base, Windows and Python 3.14: upstream check Passed, definitions 15,836 of 16,000. Document checks alone cannot prove live behavior. Review the saved results and decide whether the revision meets the goal.
+2026-12-23 on the base, Windows and Python 3.14: upstream check Passed, definitions 15,836 of 16,000. The author patch applied cleanly to the reviewed report in isolation with observations and counts retained. Document checks alone cannot prove live behavior. Review the saved results and decide whether the revision meets the goal.

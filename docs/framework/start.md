@@ -12,6 +12,7 @@ Read in the first session of a repository that was generated from the template w
    - replace the root `README.md` with a short introduction to this product;
    - delete the root `LICENSE`. It is the framework's licence, and its copy in `docs/framework/LICENSE` stays. The product's own licence is the human's decision.
 6. Leave `docs/framework/` exactly as it is. An application reads that folder and never edits it; the project's own rules belong in context.
-7. Start the first workstream with the [plan playbook](plan.md). The initialization changes travel on that workstream's branch.
+7. Run `python docs/framework/check_records.py` from the root and integrate it with existing project checks where available. Use a local equivalent if Python 3 is unavailable.
+8. Start the first workstream with the [plan playbook](plan.md). The initialization changes travel on that workstream's branch.
 
 Cloning the upstream repository keeps the framework's history. It is for studying or developing the framework, not for starting a project.

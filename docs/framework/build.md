@@ -16,9 +16,9 @@ Raise blocking or time-sensitive issues at once, and consult the human earlier a
 
 ## 3. Verify
 
-Use existing tools, the smallest meaningful checks and every mandatory project check. Broaden the checks for affected dependencies, a failure, changed evidence or an unresolved risk. Stop checking when the agreed criteria and required checks are satisfied. An optional suggestion neither extends the scope nor becomes accepted debt.
+Use existing tools, the smallest meaningful checks and every mandatory project check. Broaden the checks for affected dependencies, a failure, changed evidence or an unresolved risk. Stop checking when the current milestone criteria and required checks are satisfied. An optional suggestion neither extends the scope nor becomes accepted debt.
 
-Record each relevant result in the work record as Check, Basis, Scope, Result and Limitations. Scope names the revision and the environment. Results are Passed, Failed, Skipped or Pending. After a change, recheck the evidence it affects and keep unaffected evidence with its original scope. When the record passes 6,000 bytes, move superseded results to the workspace and leave a line with a link.
+Check each milestone against its planned criteria. Record Check, Basis, Scope (revision and environment), Result and Limitations in the work record. For outcome rules and exceptions see `evidence.md`. A required failure blocks its milestone. Stop unsafe work immediately, continue safe independent tasks and retest when the planned condition holds. Recheck affected evidence after changes and preserve unaffected results with their original scope.
 
 ## 4. Try it in a test environment
 
@@ -32,7 +32,7 @@ This is an observation about one commit in one environment. It is not a live rel
 
 ## 5. Hand over for review
 
-When the agreed work and required checks are complete:
+When the agreed review scope is complete and its required checks have passed, disclose any later gates still open.
 
 1. Set the status to Ready for user validation and state the candidate commit. For a repeated review, also state the commit that was reviewed before.
 2. Give the human concrete things to try and what they should see, plus how to recover if something looks wrong. Use the review path that context names. If the human cannot run the project themselves, start it for them or show the result, and say which you did.

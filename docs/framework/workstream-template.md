@@ -2,8 +2,8 @@
 work and never overwrite unrelated unfinished work. Replace the prompts with
 evidence. Delete the sections and comments you do not need. Link to files
 outside the workspace with root-relative paths such as /docs/context.md, so
-that archiving needs no link rewriting. Keep the record under 6,000 bytes:
-settled detail moves to the workspace. -->
+that archiving needs no link rewriting. Record and context each allow 7,800 bytes.
+Link settled detail by heading. Keep authority and restrictions visible. -->
 
 # Active workstream: [type]-[short-name]
 
@@ -29,7 +29,7 @@ decisions. Name any action that still needs authority.]
 
 ## Acceptance criteria and plan
 
-Human-facing scope: [Outcomes, material choices, constraints, observable acceptance criteria and review points.]
+Human-facing scope: [Outcomes, material choices, constraints, minimum and target by milestone, independent expectation and failure condition, retest trigger, taste judge and acceptor.]
 
 - [ ] [One coherent package: implementation, checks, corrections, documents and publication; the evidence that completes it.]
 
