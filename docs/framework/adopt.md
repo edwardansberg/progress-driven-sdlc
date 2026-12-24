@@ -4,7 +4,7 @@ Purpose: bring the framework into an existing project, or update it there, witho
 
 Source: `https://github.com/edwardansberg/progress-driven-sdlc`.
 
-A repository that was just generated from the template uses [start](start.md) instead. Read this whole page before the first write.
+For a requested adoption or update, read this whole guide before writing. Ordinary takeover requires neither procedure. For a new template kickoff use `start.md` instead.
 
 ## What belongs to whom
 
@@ -51,7 +51,7 @@ Apply the [standing agreement](authority.md#standing-working-agreement) from the
 
 ### The folder
 
-Copy `docs/framework/` from the pinned revision as a whole, licence file included. Leave nothing out and add nothing.
+Copy the complete pinned `docs/framework/` folder, including its licence. Add nothing. Inspecting and copying optional files during adoption leaves their features off unless requested.
 
 ### `AGENTS.md`
 

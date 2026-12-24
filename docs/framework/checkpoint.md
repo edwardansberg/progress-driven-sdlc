@@ -1,6 +1,6 @@
 # Checkpoint
 
-Read when you report to the human at a review point, a decision, a handoff or the end of a session's work. Short progress notes during work need none of this; they are not approval requests and not stopping points.
+Read for a review point, decision, handoff or end-of-work briefing. A read-only assessment of the next step is an ordinary answer. Short progress notes neither request approval nor stop work.
 
 ## When a new briefing is needed
 

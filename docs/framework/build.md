@@ -42,4 +42,4 @@ Then stop for review. Do not invent extra tasks or review rounds. Feedback insid
 
 ## If you must stop early
 
-When context, tools or access end the session before the review point, save a resumable state in the work record: scope, the snapshot, completed steps, outstanding checks, pending operations and the next owner and action. Publish it if you can, and say plainly what remains. Promise background or future work only through a mechanism that exists and is authorized.
+If interrupted, save scope, snapshot, progress, outstanding checks and operations, next owner and action in the work record. For consequential operations follow `collaboration.md` under Handoff and resumption. Publish if authorized and possible. State what remains. Promise future work only through an available, authorized mechanism.

@@ -20,7 +20,7 @@ Record it once in [context](../context.md#standing-working-agreement): the human
 
 The default coverage and the actions that stay with the human have one home: [Authority in AGENTS.md](../../AGENTS.md#authority). The human may add any human-only action, once or as a standing choice.
 
-The agreement persists across sessions and goals until revoked, changed or invalidated by a material change such as a new remote. Each goal needs human authority. At kickoff and resumption summarize the agreement. Follow local conventions and stricter choices, including local-only work. An update never expands permission. Unattended or recurring sessions need the human's approval.
+The agreement persists across sessions and goals until revoked, changed or invalidated by a material change such as a new remote. Each goal needs human authority. Summarize the agreement at kickoff. Follow local conventions and stricter choices, including local-only work. An update never expands permission. Unattended or recurring sessions need the human's approval.
 
 ## Approval scope
 

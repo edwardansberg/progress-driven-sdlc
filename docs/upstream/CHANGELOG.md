@@ -6,10 +6,12 @@ Versions of the framework. An application records the version it adopted in its 
 
 Review before updating from 0.9.0. No paths or anchors moved.
 
+- A link is not a read. Assessing existing work starts with session checks. Open other documents for the current procedure or a specific gap. Initialization, adoption, implementation and parallel work each have their own trigger.
+- Reconcile all material restrictions before recommending or resuming work. Tell the human which limits affect the immediate choice. For a consequential interruption, use the recovery guidance in `collaboration.md` and record which permissions were used and what a restart requires.
 - Agents coordinate within the current agreement, reconcile missed handoffs and respect host refusals and robot checks. Relays grant no permission.
 - Plan independent failure cases and minimum and improvement targets by milestone. Humans retain acceptance. Review who judges taste and which requirements block review, closure or release. Preserve results separately from exceptions, cancelled runs and withdrawn evidence.
 - The work record and context each allow 7,800 normalized UTF-8 bytes. Keep restrictions visible, move long evidence behind stable links and run the included `docs/framework/check_records.py` at checkpoints. Integrate it with existing checks or use an equivalent.
-- The December 20 test showed two continuing sessions resuming after interruptions. Fresh takeover was untested. Test the exact framework commit separately before release and repeat at a real handoff after adoption. A trial needs no tag. Follow `docs/framework/adopt.md` and retain local rules and records.
+- The December 20 test showed two continuing sessions resuming after interruptions. Fresh takeover was untested. Test the exact framework commit before release and repeat at a real handoff after adoption. Assess the initial answer separately from any follow-up. A trial needs no tag. Follow `docs/framework/adopt.md` and retain local rules and records.
 
 ## 0.9.0
 
