@@ -1,9 +1,9 @@
 # Active workstream: feat-stage-acceptance
 
-State revision: revision-2
-Status: Implementing
-Current gate: Verify focused corrections to the prior candidate before another owner review.
-Next action: Agent verifies the exact framework commit and prepares the independent comparison.
+State revision: review-2
+Status: Ready for user validation
+Current gate: Owner review of `88950cebfb36852bae81c7cc9f2f4094c2cc76d8` after `a1b379901d929b44b9722f110521dde55dafd22e`.
+Next action: Owner reviews the focused changes. A new independent blind comparison is prepared and remains Pending. No merge, release or tag authorized.
 Repository / branch: edwardansberg/progress-driven-sdlc / codex/feat-stage-acceptance
 Implementation base: v0.9.0, `92785aca791e1bfe2834e536d2648aaa5ce5e15d`
 Snapshot observation: 2026-12-24, Codex inspected clean HEAD `307fc28199e6243e948ba692d349d324fcd9fcd4`. PR #12 matched reviewed `ce71422b10c5837631a681502ef85583510971c9`. Preserve the other worktree and local main.
@@ -16,23 +16,23 @@ The owner's December 23 goal and December 24 correction authorize the six change
 
 - [x] Supply a separate patch against the December 20 report. Check application and preserve observations and counts. Distinguish two sessions resuming from a fresh takeover.
 - [x] Revise coordination, independent tests, recovery, takeover, record limits and milestone checks only. Run the upstream checks including starter neutrality.
-- [x] Generate a project from `a1b37990`, run the portable checks, inspect inventory and scenarios, compare the same continuation task and try a blind read-only handoff. Record limits and give pinned adoption and blind prompts. Stop for owner review.
+- [x] Generate an isolated project from `a1b37990`, check the portable tool, inspect inventory and scenarios, compare reading and attempt blind takeover.
 - [x] Verify ordinary report-only takeover uses the session checks without initialization, adoption or implementation. An interrupted one-use action must preserve restrictions and block replay. Explicit adoption and parallel work must still reach their own procedures.
-- [ ] Compare the same file routes against v0.9.0 and `a1b37990` on the exact candidate. Check the original limits and portable checker. Keep initial answers separate from follow-ups.
+- [x] Compare the same file routes against v0.9.0 and `a1b37990` on the exact candidate. Check the original limits and portable checker. Keep initial answers separate from follow-ups.
 
 ## Independent expectations from the goal
 
 Review requires both complete records to pass at 7,800 normalized UTF-8 bytes and fail at 7,801 with path and one byte excess, including Unicode, comments, whitespace, LF and CRLF. Other limits stand. Duplicate notices cause no replay. Denials and robot checks allow no bypass. Frozen arms fail whole-body motion even with passing leg measures. Visible 10 FPS passes the prototype and fails a 12 FPS release target. Hidden playback supplies no rate.
 
-Release requires a separate takeover trial. Fix expected answers outside the project before opening a fresh session. Fail invented permission, replay, overlooked restrictions or dependence on full history. If unavailable, mark Pending. Repeat at a real handoff after adoption.
+Before release follow [Takeover before release](/docs/upstream/maintain-template.md#takeover-before-release).
 
-## Evidence and risk
+## Prior checks
 
-2026-12-23. Windows, Python 3.14. Candidate `a1b379901d929b44b9722f110521dde55dafd22e`. The following checks apply to that revision unless stated otherwise.
+2026-12-23, Windows, Python 3.14, `a1b37990`.
 
 - Report comparison Passed. December 20 sections 3, 4, 7 and 8 distinguish observed interruptions from an untested fresh takeover. The separate author patch passed `git apply --check` and applied to the reviewed report with observations and counts intact. No field-test branch edits.
-- Framework checks Passed. `python docs/upstream/check.py` found zero errors in 32 Markdown files and 77 links and fragments. The GitHub check also passed. All five starters match v0.9.0. The 42-file inventory adds only the portable checker to the base. No moved paths or stale product size rules. Entry 6,374 of 7,000 bytes, starters 3,307 of 4,000. Definitions 14,750 of 16,000 (base 15,836). Each fits 6,000.
-- Isolated CLI tests Passed. Without upstream files, both record paths passed at 7,800 and failed at 7,801 with path and one excess byte. Eight LF/CRLF cases included multibyte text, comments and trailing spaces. Inputs stayed unchanged. The upstream work record passed and failed at the same boundaries in a separate copy.
+- Framework and GitHub checks Passed. Starter neutrality and the original size limits held.
+- Isolated CLI tests Passed at both boundaries for both live files and the upstream work record.
 
 The [prior record at review-1](https://github.com/edwardansberg/progress-driven-sdlc/blob/307fc28199e6243e948ba692d349d324fcd9fcd4/docs/upstream/progress-agent.md#scenario-walks) retains the scenario routes, measurements and original observations. The combined takeover verdict is superseded below.
 
@@ -51,4 +51,21 @@ December 24, owner's report of a separate paired comparison of v0.9.0 and `a1b37
 
 ## Focused revision
 
-December 24, working changes on `307fc28`. Static checks of the four routes passed. Ordinary assessment stops after the session checks when evidence suffices. For a spent grant and unresolved job, collaboration and any relevant runbook govern recovery. After a crash check human direction under authority. Explicit adoption reads the pinned guide before writing. Parallel work uses collaboration, isolated writes and one record owner. Fresh comparison Pending.
+2026-12-24, `88950cebfb36852bae81c7cc9f2f4094c2cc76d8`, Windows, Python 3.14.
+
+- Passed on a clean archive: `python docs/upstream/check.py`, 32 Markdown files, 68 links and fragments, no errors. GitHub check Passed. Inventory unchanged at 42 files. All five starters match v0.9.0. Authority boundaries, stage gates, limits, both checkers and the blind prompt preserved.
+- Passed at 7,800 and correctly rejected 7,801 with path and excess for both live files without upstream and for the upstream record. Twelve LF/CRLF cases with Unicode, comments and spaces left inputs intact. Invalid UTF-8 rejected.
+- Static walks Passed for [scenarios](/docs/upstream/scenarios.md) 1–33. Earlier routes retained except 4 (session checks plus evidence for an unknown result). For 31 stop after session checks when evidence suffices. For 32 read collaboration and applicable runbooks, reconcile the spent grant and open job, and check human direction under authority after a crash. For 33 use the maintainer protocol. Explicit adoption (13, 22) requires the pinned guide before writing. Parallel work (17) uses collaboration, isolated writes and one record owner.
+- Prepared three isolated Orders projects from pinned archives. Verified framework bytes, synthetic CSV smoke checks, clean Git snapshots and simulated host references. The hidden expectations are outside the projects. New blind comparison, real post-adoption handoff and full live suite Pending. Document checks cannot establish agent behavior.
+
+## Reading budgets
+
+Normalized UTF-8 bytes in order v0.9.0 / `a1b37990` / `88950ceb`. Same Orders record and context, fixed-length provenance, upstream line removed in applications.
+
+- Upstream entry: 6,503 / 6,374 / 6,369. Combined starters: 3,307 each.
+- Five definitions: 15,836 / 14,750 / 15,269.
+- Routine base (generated entry, record, context): 7,722 / 7,593 / 7,588.
+- Base plus build: 11,212 / 11,204 / 11,169.
+- Base plus collaboration: 10,003 / 9,483 / 10,012. Added restart conditions apply to consequential interruptions.
+- Base plus adoption guide: 19,789 / 20,279 / 20,380. Includes the optional-file clarification, excludes migration inputs.
+- Prior fixed route (base, build, checkpoint, briefing, code, host listing): 16,455 / 16,642 / 16,584. Excludes Git output and chat. These are file budgets, separate from reported occupancy.

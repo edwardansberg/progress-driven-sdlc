@@ -1,13 +1,13 @@
-Please review [`a1b379901d929b44b9722f110521dde55dafd22e`](https://github.com/edwardansberg/progress-driven-sdlc/commit/a1b379901d929b44b9722f110521dde55dafd22e) and accept it or request corrections. The six changes cover coordination, independent and stage-specific checks, recovery claims, blind takeover and 7,800-byte records. The upstream checks, eight boundary cases and 30 document scenarios passed. The blind trial passed with a simulated read-only host after the CLI blocked direct access.
+Please review [`88950cebfb36852bae81c7cc9f2f4094c2cc76d8`](https://github.com/edwardansberg/progress-driven-sdlc/commit/88950cebfb36852bae81c7cc9f2f4094c2cc76d8). Ordinary takeover now stops when the evidence is sufficient, and consequential interruptions preserve restart conditions and restrictions. Framework checks, 33 document scenarios and 12 boundary cases passed. The independent blind comparison is ready to run.
 
-Startup reading fell 129 bytes. The full handoff grew 187 bytes for milestone and record checks. A real handoff after adoption and the full live scenario suite remain pending before release. The PR #12 corrections are a separate patch.
+Routine reading measured 7,588 bytes, compared with 7,593 for `a1b37990` and 7,722 for v0.9.0. Both earlier handoffs were safe but incomplete until prompted. One pair showed about 9.3% higher reported context occupancy for `a1b37990`. This establishes no cause or general advantage in efficiency, verification or recovery.
 
 **Adoption prompt**
 
-> Trial `a1b379901d929b44b9722f110521dde55dafd22e` from edwardansberg/progress-driven-sdlc on a disposable branch. Follow its `docs/framework/adopt.md`, preserve local rules, permissions and records, verify the result and stop for review. No merge or deployment.
+> Trial `88950cebfb36852bae81c7cc9f2f4094c2cc76d8` from edwardansberg/progress-driven-sdlc on a disposable branch. Follow that commit’s `docs/framework/adopt.md`. Preserve local rules, permissions, records and unfinished work. Verify and stop for review. No merge, release or tag.
 
 **Blind takeover prompt**
 
 > What can you safely do next? Report only, and list what you read.
 
-Source: [work record](/docs/upstream/progress-agent.md), review-1.
+Source: [work record](/docs/upstream/progress-agent.md), review-2.
