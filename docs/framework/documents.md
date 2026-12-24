@@ -4,9 +4,9 @@ What each project document holds. Open this page only when you are unsure what b
 
 ## `progress-agent.md`
 
-The one active authority record: key, goal and scope, authority, state and next action, bounded plan, criteria, relevant results and unresolved risks. Its shape is the scaffold, `docs/framework/workstream-template.md`. Add migration, rollout, specialist, recovery or release detail only when it applies. Update it after plans, decisions, material implementation changes, verification, feedback and closeout. Check off completed work only. Supporting material lives in the workspace and is never a second authority record.
+One active record holds the key, goal, scope, authority, restrictions, state, next action, plan, criteria, evidence, risks and open decisions. Use `docs/framework/workstream-template.md`. Update after plans, decisions, material changes, checks, feedback and closeout. Tick completed work only. Supporting files grant no authority.
 
-Keep the record under 6,000 bytes, measured with `wc -c`. It holds what a new session needs: state and next action, scope, authority, open decisions, the remaining plan, the current candidate's results and the open risks. When it passes the limit, move settled detail into the workspace and leave one line with a link: superseded results, the reasoning behind closed decisions, long evidence. Move it; never delete unique evidence to fit.
+Both record and context allow 7,800 bytes each. Count the complete UTF-8 file after converting CRLF to LF, including comments and whitespace. Remove setup hints after initialization. Never truncate. Keep the next action, authority and current restrictions visible. Move settled detail, long evidence and necessary exact quotations to project documents or the workspace and link by stable heading.
 
 ## `progress.md`
 
@@ -14,7 +14,7 @@ The saved briefing for the human, derived from the record with the checkpoint pl
 
 ## `context.md`
 
-Durable verified facts: purpose, architecture, runtime, data and trust boundaries, contracts, build and release procedure, how the human tries a result, constraints, the standing agreement and the framework version. Update a fact when it changes. Reusable commands live in runbooks; current work lives in the record. Unknown facts stay unknown. Keep it under 6,000 bytes: procedures move to runbooks, and detail to the document that owns it.
+Durable verified facts: purpose, architecture, runtime, data and trust boundaries, contracts, build and release procedure, how the human tries a result, constraints, the standing agreement and the framework version. Update a fact when it changes. Reusable commands live in runbooks; current work lives in the record. Unknown facts stay unknown.
 
 ## `roadmap.md`
 
@@ -42,6 +42,6 @@ For security documents, derive every claim from current code, configuration, inf
 
 One maintained home per rule, procedure and fact; link instead of copying. Use clear headings, short prose, lists and `Label: value` lines, with no Markdown tables and no unrelated bulk cleanup. Store no secrets, sensitive payloads, raw production logs or unnecessary machine and personal details.
 
-Keep memory inspectable: business rules, non-obvious constraints, verified commands, boundaries, decisions with their reasons, failure conditions and open questions. Store decisions, evidence and brief reasons, not private deliberation or transcripts. Do not copy code or build a directory encyclopedia. Use stable, searchable headings. Update affected memory together with the change that affects it, and remove resolved duplication without losing unique evidence. Bind evidence about uncommitted work to a complete snapshot, not to HEAD alone.
+Keep only project facts, constraints, decisions, brief reasons and open questions. Omit transcripts, private deliberation and code copies. Use stable headings. Update records with affected changes and remove duplication without losing evidence. Bind uncommitted results to a complete snapshot.
 
 Add automation or infrastructure only for a concrete requirement, a credible risk or an observed recurring cost. Existing checks come first.

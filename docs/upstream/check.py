@@ -14,6 +14,7 @@ Exit status 1 when any check fails.
 """
 from pathlib import Path
 import re
+from runpy import run_path
 import sys
 from urllib.parse import unquote, urlsplit
 
@@ -77,8 +78,25 @@ print(f'links: {len(files)} Markdown files, {checked} local links and fragments'
 # 2. Budget
 playbooks = ['plan', 'build', 'publish', 'checkpoint', 'close', 'release']
 definitions = ['authority', 'statuses', 'evidence', 'documents', 'collaboration']
-limits = {'AGENTS.md': 7000, 'README.md': 5000, 'docs/framework/start.md': 2500,
-          'docs/upstream/progress-agent.md': 6000}
+# Use the checker beside this script, never code from a supplied target root.
+records = run_path(str(Path(__file__).resolve().parents[1] / 'framework/check_records.py'))
+errors.extend(records['check'](root, (*records['RECORDS'], 'docs/upstream/progress-agent.md')))
+# Boundary fixtures include multibyte text, comments and trailing whitespace.
+for name in records['RECORDS']:
+    sample = '<!-- café -->\n'.encode('utf-8').ljust(7800)
+    for ending in (b'\n', b'\r\n'):
+        data = sample.replace(b'\n', ending)
+        if records['measure'](name, data) != 7800:
+            errors.append(f'boundary: {name} should fit exactly')
+        try:
+            records['measure'](name, data + b' ')
+        except ValueError as exc:
+            if name not in str(exc) or 'excess 1 byte' not in str(exc):
+                errors.append(f'boundary: incomplete error for {name}')
+        else:
+            errors.append(f'boundary: {name} accepted 7801 bytes')
+
+limits = {'AGENTS.md': 7000, 'README.md': 5000, 'docs/framework/start.md': 2500}
 limits.update({f'docs/framework/{name}.md': 5500 for name in playbooks})
 limits.update({f'docs/framework/{name}.md': 6000 for name in definitions})
 for name, limit in limits.items():

@@ -6,7 +6,7 @@ Default order: accept, close out on the workstream branch, merge, release. The d
 
 ## 1. Confirm the outcome
 
-Successful closeout needs the human's actual acceptance of an identified candidate, and every required check Passed. A Failed required check blocks it. Pending and Skipped never count as Passed. Acceptance covers the final cumulative candidate; it need not repeat superseded checklists.
+Close successfully only after the human accepts the identified cumulative candidate and all required checks for this milestone have Passed. Keep exceptions separate under `evidence.md`. Carry later requirements into the release plan. Acceptance neither changes a result nor clears a required failure.
 
 A human who wants to see live behavior before calling the work finished accepts the candidate for release. The live checks then belong to the release plan, and a failure is handled as a failed release.
 

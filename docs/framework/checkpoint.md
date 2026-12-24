@@ -1,6 +1,6 @@
 # Checkpoint
 
-Read when you report to the human at a review point, a decision, a handoff or the end of a session's work. Short progress notes during work need none of this; they are not approval requests and not stopping points.
+Read for a review point, decision, handoff or end-of-work briefing. A read-only assessment of the next step is an ordinary answer. Short progress notes neither request approval nor stop work.
 
 ## When a new briefing is needed
 
@@ -46,7 +46,7 @@ This format covers operational checkpoints and handoffs. It does not shorten req
 
 ## Save, then send
 
-1. Bring the work record up to date first: actual work, evidence, authority, status and state revision. Keep it under its limit of 6,000 bytes.
+1. Update the record first with work, evidence, authority, status and revision. From the project root run `python docs/framework/check_records.py` at each checkpoint or use an equivalent local check. Both files must fit 7,800 bytes each. Move detail and recheck as described in `documents.md`. Report unresolved excess without truncation.
 2. Save the complete briefing, with its options, in `docs/progress.md`. End it with a source line that names the record and its revision.
 3. Compare the briefing with the record: status, qualifications, risks, pending decisions and next owner must agree.
 4. [Publish](publish.md) if the agreement covers it.

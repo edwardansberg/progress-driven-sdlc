@@ -1,8 +1,8 @@
 # Agent Instructions
 
-This repository uses Progress-Driven SDLC. One human and one coding agent share a small set of documents. The human chooses outcomes, makes material decisions and accepts results. The agent plans, builds, verifies, publishes and keeps the documents true.
+One human chooses outcomes, makes material decisions and accepts results. One coding agent plans, builds, verifies, publishes and maintains the records.
 
-This file is enough for routine work. Read other documents only at the triggers below. A link is not a read.
+A link is not a read. After session checks, read more only for the current procedure or a specific open question. Stop once evidence supports the authorized action. Never skip safety or authority checks. Reuse current, applicable instructions already supplied in full.
 
 ## Authority
 
@@ -23,19 +23,24 @@ Human only, unless the agreement or the current request names the action: a new 
 ## Every session
 
 1. Inspect the repository, branch, HEAD and staged, unstaged and untracked changes. Preserve work you did not create.
-2. Read the [work record](docs/progress-agent.md) and the relevant parts of [context](docs/context.md). Compare them with what you inspected; the repository wins over stale prose. If you are not sure that you know every open constraint, read more before you act.
-3. Resume compatible authorized work. Ask before replacing unrelated unfinished work.
+2. Read the [work record](docs/progress-agent.md) and relevant [context](docs/context.md). Check saved results and in-flight work. Prefer current repository and permitted host evidence over stale prose.
+3. Reconcile authority and all material restrictions before recommending or resuming work. Hold affected steps until gaps are resolved. Resume only authorized, unfinished work. Ask before replacing unrelated work.
 
-After your context is compacted or summarized, repeat these steps.
+Repeat after compaction or summary. Status alone triggers no procedure. For a report-only takeover, answer briefly and stop.
+
+- Recommend the next safe step. Name the concrete risk it addresses, what remains unknown and any limits or approvals that affect it.
+- If prior checks matter, compare the checked revision with HEAD and local changes. State each recorded outcome, what changed, which results still apply and what you verified yourself. Flag anything you could not verify.
+- State whether human acceptance is recorded for this result.
+- If work is pending, say how to recheck it without repeating it and what can proceed independently.
 
 ## How work moves
 
-Planning, Awaiting plan approval, Implementing, Ready for user validation, Completed. Read one playbook when you enter its step:
+Planning, Awaiting plan approval, Implementing, Ready for user validation, Completed. Read the playbook for the step you enter.
 
-- Starting or re-planning a workstream: [plan](docs/framework/plan.md).
-- Implementing and checking: [build](docs/framework/build.md).
-- Committing, pushing or updating a pull request: [publish](docs/framework/publish.md).
-- Reporting to the human: [checkpoint](docs/framework/checkpoint.md).
+- Plan or re-plan a workstream: [plan](docs/framework/plan.md).
+- Implement or test an authorized plan: [build](docs/framework/build.md).
+- Commit, push or update a pull request: [publish](docs/framework/publish.md).
+- Report a decision, review point or handoff: [checkpoint](docs/framework/checkpoint.md). Skip this playbook for a report-only next-step question.
 - After acceptance, to archive and merge: [close](docs/framework/close.md).
 - On the human's word to release: [release](docs/framework/release.md).
 
@@ -43,12 +48,12 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 
 ## Rules that always apply
 
-- Work in substantial stretches. Continue through implementation, checks, fixes and publication until the agreed review point, a missing material decision or a real limit. A commit, a passed check or a progress update is not a stopping point. Do not ask "should I continue?", and do not invent extra tasks.
+- Carry implementation, checks, fixes and publication through to review, a missing material decision or a real limit. Never ask "should I continue?" or invent extra tasks.
 - Ask the human only for material decisions: business behavior, security, data, compatibility, cost or irreversible effects. Give options, consequences and a recommendation. Decide reversible technical details yourself from evidence.
-- Write to the human in their language, in plain words.
-- At a review point, decision or handoff, update the work record first, then the [briefing](docs/progress.md), and send the saved briefing. A reply that changes neither the status nor the human's next step needs a record line, not a new briefing.
-- Records state decisions and observations, each tied to a revision or date. Never write the current status of something Git or the host already tracks: pushed, pull request state, merged, deployed. Ask the tool when you need it.
-- Say what you verified and what you did not. Passed, Failed, Skipped and Pending are different results; an unknown result is Pending until you inspect it. Another agent's report is not your own check.
+- Use plain words in the human's language. State the restrictions that affect the immediate decision.
+- At decisions, review points and handoffs, update the record, then save and send the briefing. If result, evidence, status and next step stay unchanged, a record line suffices.
+- Tie decisions and observations to a revision or date. Query Git or the host for current push, pull request, merge and deployment status. Never store that status.
+- Report checks and limits. Unknown results stay Pending until inspected. Another agent's report is not your own check. Stop unsafe work immediately and continue safe independent tasks.
 - Never force-push, rewrite shared history, bypass hooks, or reset, stash, clean or overwrite changes that are not yours.
 - Never act as the human: do not click approvals or write acceptance for them. Stop means stop; pause means no new actions.
 - Keep secrets, raw production logs and unnecessary personal details out of every file and message.
@@ -56,17 +61,19 @@ A small, clear, reversible, low-risk change needs no workstream: inspect, change
 
 ## Where things live
 
-- [docs/progress-agent.md](docs/progress-agent.md): the one active work record. Scope, authority, plan, evidence, next action. At most 6,000 bytes.
-- [docs/progress.md](docs/progress.md): the short briefing for the human, derived from the record.
-- [docs/context.md](docs/context.md): durable project facts, the working agreement and the framework version.
-- [docs/roadmap.md](docs/roadmap.md): human-confirmed direction. [docs/techdebt.md](docs/techdebt.md): accepted, postponed problems.
-- Release state: release receipts, by default `live-*` tags; the release playbook describes them.
-- `docs/framework/`: the framework's own text. An application reads it and never edits it. Definitions sit there in one short file per topic; open one only when you need it: `authority.md`, `statuses.md`, `evidence.md`, `documents.md`, `collaboration.md`.
+- `docs/progress-agent.md`: one record with next action, authority and restrictions visible.
+- `docs/progress.md`: human briefing derived from the record.
+- `docs/context.md`: durable facts, agreement and framework version. Context and record each allow 7,800 bytes.
+- `docs/roadmap.md`: confirmed direction. `docs/techdebt.md`: accepted postponements.
+- Release receipts (default `live-*` tags) track release state.
+- `docs/framework/` is read-only for applications. For open questions use `authority.md`, `statuses.md`, `evidence.md` or `documents.md` by topic.
 
 ## Read only when triggered
 
-- First session in a new project: [start](docs/framework/start.md). Existing project or framework update: [adoption](docs/framework/adopt.md).
-- Deployment, recovery or incidents: the runbooks in `docs/ops/`. Trust boundaries and secrets: `docs/security/`.
+- Template kickoff: [start](docs/framework/start.md). Requested framework adoption or update: [adoption](docs/framework/adopt.md). Skip both on ordinary takeover.
+- Parallel work, agent reviews, missed handoffs or consequential interruptions: `docs/framework/collaboration.md`.
+- Before resuming after a crash: `docs/framework/authority.md` (Human controls).
+- Deployment, recovery or incidents: relevant `docs/ops/` runbooks. Trust boundaries and secrets: `docs/security/`.
 - Choosing direction or closing work: roadmap and debt.
-- Only when the human asks: [optional features](docs/framework/optional/README.md), off otherwise.
+- Optional features only on human request: `docs/framework/optional/README.md`.
 - In the upstream framework repository only: its record, briefing and workspaces are in `docs/upstream/`, and the files above are product starters. Read [template maintenance](docs/upstream/maintain-template.md). Applications delete `docs/upstream/` and this line.

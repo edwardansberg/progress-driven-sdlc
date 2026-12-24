@@ -12,7 +12,7 @@ Inspect the working changes and the index. Stage the in-scope code, tests, confi
 
 ## 3. Commit coherent units
 
-Commit a meaningful verified increment: not one commit per edit, and not everything at the end of the session. A change to the work record alone travels with the next increment, unless a review point, a handoff or the end of the session comes first. Run the required checks and inspect the staged diff first; stop when a check fails. Never bypass hooks or gates.
+Commit a meaningful verified increment: not one commit per edit, and not everything at the end of the session. A change to the work record alone travels with the next increment, unless a review point, a handoff or the end of the session comes first. Run the checks required for publication and inspect the staged diff first. A required failure blocks that milestone. Never bypass hooks or gates.
 
 A safe unfinished checkpoint is allowed where branch policy permits it. Its message states the failed or pending checks, and it claims no readiness.
 

@@ -12,7 +12,7 @@ Classify by consequence and uncertainty, not by file count. Every safeguard, doc
 
 ## Statuses
 
-Normal sequence: Planning, Awaiting plan approval, Implementing, Ready for user validation, Completed. Direct execution skips the approval wait. Authorized fixes return to Implementing; a material change needs new approval. Pause does not close work.
+Direct execution skips the approval wait. Authorized fixes return to Implementing. Material changes need new approval. Pause keeps work open.
 
 - `No active workstream`: no development is active.
 - `Planning`: investigating and preparing the plan.
@@ -23,4 +23,4 @@ Normal sequence: Planning, Awaiting plan approval, Implementing, Ready for user 
 - `Blocked`: human input or an external change is needed.
 - `Cancelled`, `Rejected`, `Superseded`: the work was stopped, declined or replaced on purpose.
 
-Status describes development, not release. Release state lives in release receipts, which the release playbook describes. An existing record that says `Awaiting release approval` or `Released` keeps those words as written. Never reinterpret an old record or change an agreed acceptance gate silently.
+Keep development state separate from check outcomes (`evidence.md`), owner decisions and release receipts. Cancelling one run leaves the goal open. Preserve old statuses and agreed gates.

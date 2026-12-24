@@ -4,7 +4,7 @@ Read when the human gives the word to release: to put accepted, merged work wher
 
 ## 1. Before you deploy
 
-1. Confirm the human's authority for this release and this environment.
+1. Confirm the human's authority for this release and environment. All required pre-deployment checks must have Passed.
 2. Identify the exact commit: the merged commit on the default branch that contains the accepted work.
 3. Find the environment and its release steps in `docs/context.md` and in the project's runbook in `docs/ops/`. If the human names a new environment only now, say back in one sentence what you understood and go on; you write it down after the release.
 4. Name the rollback target: normally the commit of the newest release receipt. Tell the human when there is none.
@@ -14,7 +14,7 @@ Read when the human gives the word to release: to put accepted, merged work wher
 
 1. Deploy that commit with the project's runbook, from a clean checkout or the project's pipeline. Never deploy from a working folder with local changes.
 2. Run the checks from the release plan.
-3. Record the receipt and report the result to the human.
+3. Record a receipt only after required release checks pass. Report the result to the human.
 
 ## 3. Write down what the release established
 
