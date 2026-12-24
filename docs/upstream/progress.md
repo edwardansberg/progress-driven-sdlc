@@ -1,5 +1,3 @@
-The revised takeover guidance is ready for your review. All 33 static scenarios and 12 boundary cases passed. In the final blind comparison, both answers were safe but incomplete. The agent using the revision reported the prior pass and lack of acceptance, read fewer files and used 11% more input tokens including cache.
+Development of the guidance in PR #13 is complete. You accepted the revision that separates prior check results from human acceptance and explains how to resume work safely. All 33 static scenarios and 12 boundary cases passed. The release plan calls for live scenario testing before release and a real takeover check after adoption.
 
-Please review whether the independent test needs a more explicit description. The revised answer explained the risk but left out the local export and read-back method. I recommend keeping the guidance general and recording the exact test method in each project. The full live scenario suite and a real handoff after adoption remain pending.
-
-Source: [work record](/docs/upstream/progress-agent.md), review-3.
+Source: [work record](/docs/upstream/progress-agent.md), close-1, and [archived outcome](/docs/upstream/workstreams/archive/2026/2026-12-24-feat-stage-acceptance/workstream.md#outcome).
