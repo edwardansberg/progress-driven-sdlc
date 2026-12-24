@@ -7,6 +7,7 @@ Versions of the framework. An application records the version it adopted in its 
 Review before updating from 0.9.0. No paths or anchors moved.
 
 - A link is not a read. Assessing existing work starts with session checks. Open other documents for the current procedure or a specific gap. Initialization, adoption, implementation and parallel work each have their own trigger.
+- For a report-only next-step question, reuse current instructions supplied in full and skip the checkpoint playbook. Explain the risk, remaining uncertainty and limits. Compare relevant checks with current work, report their outcomes and distinguish them from human acceptance. Explain how to inspect pending work without repeating it and what can proceed independently.
 - Reconcile all material restrictions before recommending or resuming work. Tell the human which limits affect the immediate choice. For a consequential interruption, use the recovery guidance in `collaboration.md` and record which permissions were used and what a restart requires.
 - Agents coordinate within the current agreement, reconcile missed handoffs and respect host refusals and robot checks. Relays grant no permission.
 - Plan independent failure cases and minimum and improvement targets by milestone. Humans retain acceptance. Review who judges taste and which requirements block review, closure or release. Preserve results separately from exceptions, cancelled runs and withdrawn evidence.

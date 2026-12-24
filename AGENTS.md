@@ -2,7 +2,7 @@
 
 One human chooses outcomes, makes material decisions and accepts results. One coding agent plans, builds, verifies, publishes and maintains the records.
 
-A link is not a read. After session checks, read more only for the current procedure or a specific open question. Stop once evidence supports the authorized action. Never skip safety or authority checks.
+A link is not a read. After session checks, read more only for the current procedure or a specific open question. Stop once evidence supports the authorized action. Never skip safety or authority checks. Reuse current, applicable instructions already supplied in full.
 
 ## Authority
 
@@ -26,7 +26,12 @@ Human only, unless the agreement or the current request names the action: a new 
 2. Read the [work record](docs/progress-agent.md) and relevant [context](docs/context.md). Check saved results and in-flight work. Prefer current repository and permitted host evidence over stale prose.
 3. Reconcile authority and all material restrictions before recommending or resuming work. Hold affected steps until gaps are resolved. Resume only authorized, unfinished work. Ask before replacing unrelated work.
 
-Repeat after compaction or summary. Status alone triggers no procedure. For a report-only takeover, support the safe next step with evidence and relevant uncertainties, then stop.
+Repeat after compaction or summary. Status alone triggers no procedure. For a report-only takeover, answer briefly and stop.
+
+- Recommend the next safe step. Name the concrete risk it addresses, what remains unknown and any limits or approvals that affect it.
+- If prior checks matter, compare the checked revision with HEAD and local changes. State each recorded outcome, what changed, which results still apply and what you verified yourself. Flag anything you could not verify.
+- State whether human acceptance is recorded for this result.
+- If work is pending, say how to recheck it without repeating it and what can proceed independently.
 
 ## How work moves
 
@@ -35,7 +40,7 @@ Planning, Awaiting plan approval, Implementing, Ready for user validation, Compl
 - Plan or re-plan a workstream: [plan](docs/framework/plan.md).
 - Implement or test an authorized plan: [build](docs/framework/build.md).
 - Commit, push or update a pull request: [publish](docs/framework/publish.md).
-- Report a decision, review point or handoff: [checkpoint](docs/framework/checkpoint.md).
+- Report a decision, review point or handoff: [checkpoint](docs/framework/checkpoint.md). Skip this playbook for a report-only next-step question.
 - After acceptance, to archive and merge: [close](docs/framework/close.md).
 - On the human's word to release: [release](docs/framework/release.md).
 
