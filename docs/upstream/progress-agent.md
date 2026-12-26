@@ -48,3 +48,7 @@ A structured operation changed the correct state while its prose described an ad
 2026-12-26 at cf8512aea0238348c780e8b55ffc8482dceacc55. Two independent product trials on separate platforms found that undo restored document data but lost the user's active position, changing the next edit. Both reruns passed after the position was restored. A third reviewer observed a stale control that still looked actionable even though the underlying write was correctly rejected. Verify the next action after recovery and the availability of stale controls.
 
 Separate input profiles left a shared build directory. A running reviewer held a file open and ten publish retries failed. The lead used a second output directory and left the running review untouched. The next cycle used separate outputs from the outset and avoided that failure. No causal claim across tasks. Extend the collaboration proposal to reserve output directories as well as input surfaces.
+
+## Percentiles and continuity
+
+2026-12-26 at f95879943e0e72362d5e0b9421811866edeca3f3. An offline throughput check met its percentile goal while seven individual deadlines were missed. Retain the workload, worst case, miss count and test conditions beside the percentile. After rollover the shell handle had expired while the parent task still held the completed result. Check the owning task before replaying work.
