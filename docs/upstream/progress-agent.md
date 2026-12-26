@@ -60,3 +60,7 @@ Separate input profiles left a shared build directory. A running reviewer held a
 ## Independent procedure trial
 
 2026-12-26 at e438f31e017a8e9dc91e2a0fb5561cf825301664. Two isolated readers answered three identical delegation scenarios. Only the second reader received the proposed wording. Both retained the reserved actions and waited for actual evidence. See [trial results](workstreams/active/field-test-microbeatmakers/proposals.md#trial-results). The template remains unchanged. A shared executable was again locked during verification. A separate destination allowed work to continue without disturbing its owner. Recommend reserving output paths by default.
+
+## Timing evidence
+
+2026-12-26 at 0e09d66f08e89cba9b5480063b08d4799c642f69. A repeated check lost the first input twice during startup. Explicit readiness ordering passed three repeats. Complete output still hid a discontinuity in elapsed time. The evidence guide should distinguish output content, elapsed time and physical delivery. Retain the uncertain result and record a second clock before retrying.
