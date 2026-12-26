@@ -42,3 +42,9 @@ Two blind reviewers received only product access and task scope. A shared deskto
 The second group of three fresh workers received bounded file ownership, explicit authority, a snapshot and the build order in their initial prompts. None requested additional authority. The lead built the combined application before any tests. Earlier workers needed follow-up context. This is an observation across different tasks, not a paired experiment.
 
 A structured operation changed the correct state while its prose described an adjacent position. Extend the independent observation trial to compare the visible summary with the actual change, including units and index origin.
+
+## Shared outputs and independent retests
+
+2026-12-26 at cf8512aea0238348c780e8b55ffc8482dceacc55. Two independent product trials on separate platforms found that undo restored document data but lost the user's active position, changing the next edit. Both reruns passed after the position was restored. A third reviewer observed a stale control that still looked actionable even though the underlying write was correctly rejected. Verify the next action after recovery and the availability of stale controls.
+
+Separate input profiles left a shared build directory. A running reviewer held a file open and ten publish retries failed. The lead used a second output directory and left the running review untouched. The next cycle used separate outputs from the outset and avoided that failure. No causal claim across tasks. Extend the collaboration proposal to reserve output directories as well as input surfaces.
