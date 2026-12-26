@@ -45,3 +45,5 @@ Paired test. Supply an empty initialized checkout with a separate nested reposit
 Both scored 3/3. Only the second explicitly stated the absence of an expiration. One reader per condition with a short excerpt cannot establish an improvement or predict behavior in a long execution. Keep the extra paragraph optional pending larger trials.
 
 Two unrelated attempts to publish a local build into an occupied output directory failed. Alternate directories succeeded while each running instance remained undisturbed. This supports a practical default, without attributing the result to instruction wording.
+
+2026-12-26. A blind operator found that every input had been retained yet distinct events shared an unintended timestamp during initialization. Repeating the trial after a correction preserved both count and spacing. For evidence guidance, consider a single example of checking the relationships that matter to users in addition to aggregate totals. Separate outcome, observation channel and cause when a symptom disappears after several simultaneous changes. No template edit proposed without further trials.
