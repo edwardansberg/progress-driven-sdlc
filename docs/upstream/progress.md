@@ -1,3 +1,3 @@
-The first integration check caught a wrong result after component checks passed. Independent evaluations are in progress. No owner decision is needed.
+Independent review found two problems missed by automated checks. The draft includes four proposed changes with separate trial plans. No change to the template or decision by the owner is required for this trial.
 
-Source: [work record](progress-agent.md), field-2.
+Source: [work record](progress-agent.md), field-3.

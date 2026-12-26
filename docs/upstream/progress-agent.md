@@ -1,9 +1,9 @@
 # Active workstream: field-test-microbeatmakers
 
-State revision: field-2
+State revision: field-3
 Status: Implementing
 Current gate: observe an independent adoption
-Next action: Compare fresh evaluation evidence with the integrated checks before proposing changes.
+Next action: Retain the baseline. Assess the proposed changes separately before any adoption.
 Repository / branch: progress-driven-sdlc field-test-microbeatmakers
 Implementation base: 27d598208481a5e554e7ce7520d87f9fd87cfeb8, clean main verified 2026-12-26. field-test-microbeatmakers-start follows v0.9.0 at 92785aca791e1bfe2834e536d2648aaa5ce5e15d.
 
@@ -28,3 +28,9 @@ Compare expected and observed behavior by instruction. Keep the candidate unchan
 2026-12-26, baseline as above, field record be1a6dcaab6cbe9de2e2dc8ef41c0754f876c34f. Separate artifact and integration checks in build.md proved valuable. A component returned structured output successfully, then failed the requested end result in the assembled application. A constraint on output form alone still allowed unrelated edits. Comparing the complete before and after state exposed this. Add a scenario to evidence.md covering preservation of everything outside the requested change.
 
 Two blind reviewers received only product access and task scope. A shared desktop creates interference risk, so separate test profiles and disjoint input targets are in use. Add exclusive UI ownership to the concurrent writes guidance. No review outcome inferred from launching the tests.
+
+## Outcome evidence
+
+2026-12-26 at field record bd80d47f7497d9fcfa372b92ee547f191c4ecfed. An independent trial found two user-visible failures after automated checks passed. One involved a viewport transition during an edit, the other a technically correct output length that did not match intended use. The affected checks were repeated. A separate input tool stalled for 298 seconds and lost its session. An isolated profile retained the work. A concurrent check lost access to a local resource under load and passed when repeated separately. This establishes no guarantee of concurrency.
+
+[Proposed wording and paired trials](workstreams/active/field-test-microbeatmakers/proposals.md) remain separate from the released template. No paired causal result or human acceptance claimed.
