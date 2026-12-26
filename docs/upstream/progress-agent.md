@@ -52,3 +52,7 @@ Separate input profiles left a shared build directory. A running reviewer held a
 ## Percentiles and continuity
 
 2026-12-26 at f95879943e0e72362d5e0b9421811866edeca3f3. An offline throughput check met its percentile goal while seven individual deadlines were missed. Retain the workload, worst case, miss count and test conditions beside the percentile. After rollover the shell handle had expired while the parent task still held the completed result. Check the owning task before replaying work.
+
+## Names and test ownership
+
+2026-12-26 at 7505206614c221372ea07c6cf70b85c4bd6ef15c. An automated operator could not use an available option because only its internal code was supplied. Mapping every visible label to its stable identifier fixed the repeated trial. One failure simulator swallowed the test completion signal along with service requests. Limit interception to the intended request types. Include both checks in integration examples.
