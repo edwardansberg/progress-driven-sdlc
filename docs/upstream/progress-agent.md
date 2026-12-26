@@ -34,3 +34,11 @@ Two blind reviewers received only product access and task scope. A shared deskto
 2026-12-26 at field record bd80d47f7497d9fcfa372b92ee547f191c4ecfed. An independent trial found two user-visible failures after automated checks passed. One involved a viewport transition during an edit, the other a technically correct output length that did not match intended use. The affected checks were repeated. A separate input tool stalled for 298 seconds and lost its session. An isolated profile retained the work. A concurrent check lost access to a local resource under load and passed when repeated separately. This establishes no guarantee of concurrency.
 
 [Proposed wording and paired trials](workstreams/active/field-test-microbeatmakers/proposals.md) remain separate from the released template. No paired causal result or human acceptance claimed.
+
+## Resumption and verification scope
+
+2026-12-26 at ec19d0c10b08516761fa7b25bed43e6d2fc811a7. A context rollover lost the last branch switch acknowledgement. The session checks recovered the clean branch and both revision identifiers without replaying the operation. The active record correctly named the next goal. A scope correction during the preceding iteration invalidated one integration trial, while earlier unrelated results remained usable. Keep the scope of each check with the result.
+
+The second group of three fresh workers received bounded file ownership, explicit authority, a snapshot and the build order in their initial prompts. None requested additional authority. The lead built the combined application before any tests. Earlier workers needed follow-up context. This is an observation across different tasks, not a paired experiment.
+
+A structured operation changed the correct state while its prose described an adjacent position. Extend the independent observation trial to compare the visible summary with the actual change, including units and index origin.
