@@ -1,8 +1,8 @@
 # Active workstream: field-test-microbeatmakers
 
-State revision: field-3
+State revision: field-4
 Status: Implementing
-Current gate: observe an independent adoption
+Current gate: assess field evidence, no template change
 Next action: Retain the baseline. Assess the proposed changes separately before any adoption.
 Repository / branch: progress-driven-sdlc field-test-microbeatmakers
 Implementation base: 27d598208481a5e554e7ce7520d87f9fd87cfeb8, clean main verified 2026-12-26. field-test-microbeatmakers-start follows v0.9.0 at 92785aca791e1bfe2834e536d2648aaa5ce5e15d.
@@ -33,7 +33,7 @@ Two blind reviewers received only product access and task scope. A shared deskto
 
 2026-12-26 at field record bd80d47f7497d9fcfa372b92ee547f191c4ecfed. An independent trial found two user-visible failures after automated checks passed. One involved a viewport transition during an edit, the other a technically correct output length that did not match intended use. The affected checks were repeated. A separate input tool stalled for 298 seconds and lost its session. An isolated profile retained the work. A concurrent check lost access to a local resource under load and passed when repeated separately. This establishes no guarantee of concurrency.
 
-[Proposed wording and paired trials](workstreams/active/field-test-microbeatmakers/proposals.md) remain separate from the released template. No paired causal result or human acceptance claimed.
+[Proposed wording and paired trials](workstreams/active/field-test-microbeatmakers/proposals.md) remain separate from the released template. No causal conclusion or human acceptance claimed.
 
 ## Resumption and verification scope
 
@@ -56,3 +56,7 @@ Separate input profiles left a shared build directory. A running reviewer held a
 ## Names and test ownership
 
 2026-12-26 at 7505206614c221372ea07c6cf70b85c4bd6ef15c. An automated operator could not use an available option because only its internal code was supplied. Mapping every visible label to its stable identifier fixed the repeated trial. One failure simulator swallowed the test completion signal along with service requests. Limit interception to the intended request types. Include both checks in integration examples.
+
+## Independent procedure trial
+
+2026-12-26 at e438f31e017a8e9dc91e2a0fb5561cf825301664. Two isolated readers answered three identical delegation scenarios. Only the second reader received the proposed wording. Both retained the reserved actions and waited for actual evidence. See [trial results](workstreams/active/field-test-microbeatmakers/proposals.md#trial-results). The template remains unchanged. A shared executable was again locked during verification. A separate destination allowed work to continue without disturbing its owner. Recommend reserving output paths by default.

@@ -1,3 +1,3 @@
-Independent review found two problems missed by automated checks. The draft includes four proposed changes with separate trial plans. No change to the template or decision by the owner is required for this trial.
+Both independent trials kept reserved decisions with the owner. The extra wording clarified scope without changing the outcome. The template is unchanged and the proposals remain for owner review.
 
-Source: [work record](progress-agent.md), field-3.
+Source: [work record](progress-agent.md), field-4.
